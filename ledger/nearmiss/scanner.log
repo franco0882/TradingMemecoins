@@ -910,3 +910,15 @@
 2026-11-28T13:17:47-0500 SIGNAL B-shadow/B CLAUDIO AmtZAoGaLSjAKnAqfBQrMxuHEz3JpJQdZ5nzQD9Dpump mc=73451 liq=18363 m5=19045 regime:B_paused_in_COLD;age_basis=pool
 2026-11-28T13:17:47-0500 SIGNAL R-band/R Artcoin 85hVfih4zrm1WAnY3zWtBfEs9qfd8kuZfGeurAyHqWsB mc=265083 liq=51003 m5=13648 mcap_outside_R_range_300k-5M(below);event_unconfirmed(research must verify novel event+catalyst tree)
 2026-11-28T13:17:47-0500 RUN ok seen=129 new=6 closed=16 open=16 total=1411 calls={'gecko': 5, 'dex': 5, 'errors': 0, '429': 0} 14.7s
+2026-11-28T13:20:35-0500 SIGNAL FULL-PASS/A FSD V15 GEwhUpukDPnV4WqtGKEenK14s8djVGzTzkDmdXF1FceL mc=81118 liq=134085 m5=584276 none_quant(all A volume/liquidity/price gates pass); catalyst=unverified(<10min X event not checked)
+2026-11-28T13:20:35-0500 SIGNAL FULL-PASS/A RocketX FfX9KFKnvStDZDf6RqSbqzrF7XyE2CndiTRPRfJz6jDt mc=127201 liq=221759 m5=295856 none_quant(all A volume/liquidity/price gates pass); catalyst=unverified(<10min X event not checked)
+2026-11-28T13:20:35-0500 SIGNAL FULL-PASS/A Optimus GefuRMHXEgH2iw23DbXP8Vn6Hx3cGp234ivUErZZ2xj mc=61685 liq=109623 m5=261309 none_quant(all A volume/liquidity/price gates pass); catalyst=unverified(<10min X event not checked)
+2026-11-28T13:20:35-0500 SIGNAL FULL-PASS/A Memeball 9G9Ssh55SZEoniFjMrMefug9fBy67bUvHzWAxb5Ypump mc=2226941 liq=113239 m5=57745 none_quant(all A volume/liquidity/price gates pass); catalyst=unverified(<10min X event not checked)
+2026-11-28T13:20:35-0500 SIGNAL FULL-PASS/A 平头哥 J6cXGWpvD2axSaWzVg56RJMyJY4FyU6oybieQx6EvTEJ mc=23903 liq=30421 m5=55618 none_quant(all A volume/liquidity/price gates pass); catalyst=unverified(<10min X event not checked)
+2026-11-28T13:20:35-0500 SIGNAL B-shadow/B FSD V15 GEwhUpukDPnV4WqtGKEenK14s8djVGzTzkDmdXF1FceL mc=81118 liq=134085 m5=584276 regime:B_paused_in_COLD;age_basis=pool
+2026-11-28T13:20:35-0500 SIGNAL B-shadow/B RocketX FfX9KFKnvStDZDf6RqSbqzrF7XyE2CndiTRPRfJz6jDt mc=127201 liq=221759 m5=295856 regime:B_paused_in_COLD;age_basis=pool
+2026-11-28T13:20:35-0500 SIGNAL B-shadow/B Optimus GefuRMHXEgH2iw23DbXP8Vn6Hx3cGp234ivUErZZ2xj mc=61685 liq=109623 m5=261309 regime:B_paused_in_COLD;age_basis=pool
+2026-11-28T13:20:35-0500 SIGNAL B-shadow/B 平头哥 J6cXGWpvD2axSaWzVg56RJMyJY4FyU6oybieQx6EvTEJ mc=23903 liq=30421 m5=55618 regime:B_paused_in_COLD;age_basis=pool
+2026-11-28T13:20:35-0500 SIGNAL R-band/R TIMMY 6yiZmaeQSW3FUHYjqtzZFNSM6Xy4zJ89XeQRcg6mpump mc=136562 liq=25736 m5=2621 mcap_outside_R_range_300k-5M(below);event_unconfirmed(research must verify novel event+catalyst tree)
+2026-11-28T13:20:35-0500 SIGNAL R-band/R BABA BABANGA4JE7Kkam4nTrALAwAVgsNJUuFJnnkF7S16BZp mc=236696 liq=137738 m5=2492 mcap_outside_R_range_300k-5M(below);event_unconfirmed(research must verify novel event+catalyst tree)
+2026-11-28T13:20:35-0500 RUN ok seen=123 new=11 closed=0 open=27 total=1422 calls={'gecko': 5, 'dex': 5, 'errors': 0, '429': 0} 14.7s
