@@ -903,3 +903,10 @@
 2026-11-28T05:35:35-0500 SIGNAL R-band/R Optimus 3b71UijUNK5iVRCAeBRorB4A8Y3qErdAhMcoTX28gXS6 mc=103178 liq=161201 m5=522412 mcap_outside_R_range_300k-5M(below);event_unconfirmed(research must verify novel event+catalyst tree)
 2026-11-28T05:35:35-0500 SIGNAL R-band/R Mojave C661Svac3Npn3C4Y2KrjiGB3PVTv7jPKH5B5FQ7S7Utw mc=102205 liq=150745 m5=337838 mcap_outside_R_range_300k-5M(below);event_unconfirmed(research must verify novel event+catalyst tree)
 2026-11-28T05:35:35-0500 RUN ok seen=128 new=2 closed=3 open=26 total=1405 calls={'gecko': 5, 'dex': 5, 'errors': 0, '429': 0} 14.5s
+2026-11-28T13:17:47-0500 SIGNAL R-band/R RocketX FfX9KFKnvStDZDf6RqSbqzrF7XyE2CndiTRPRfJz6jDt mc=126577 liq=220502 m5=117450 mcap_outside_R_range_300k-5M(below);event_unconfirmed(research must verify novel event+catalyst tree)
+2026-11-28T13:17:47-0500 SIGNAL R-band/R Mona 4yMcTFoNjLauk3nVsFnkTojn1ZgtZwN1MKCs6hSVPQDy mc=131479 liq=206818 m5=104396 mcap_outside_R_range_300k-5M(below);event_unconfirmed(research must verify novel event+catalyst tree)
+2026-11-28T13:17:47-0500 SIGNAL A-nearmiss/A ZK6900 CQpb2WSz3GiS3geRyxukRrE1DyxxV8XBFwCaWuNwpump mc=57741 liq=16303 m5=40834 vol5m<50k;liq<30k;catalyst=unverified
+2026-11-28T13:17:47-0500 SIGNAL B-shadow/B ZK6900 CQpb2WSz3GiS3geRyxukRrE1DyxxV8XBFwCaWuNwpump mc=57741 liq=16303 m5=40834 regime:B_paused_in_COLD;age_basis=pool
+2026-11-28T13:17:47-0500 SIGNAL B-shadow/B CLAUDIO AmtZAoGaLSjAKnAqfBQrMxuHEz3JpJQdZ5nzQD9Dpump mc=73451 liq=18363 m5=19045 regime:B_paused_in_COLD;age_basis=pool
+2026-11-28T13:17:47-0500 SIGNAL R-band/R Artcoin 85hVfih4zrm1WAnY3zWtBfEs9qfd8kuZfGeurAyHqWsB mc=265083 liq=51003 m5=13648 mcap_outside_R_range_300k-5M(below);event_unconfirmed(research must verify novel event+catalyst tree)
+2026-11-28T13:17:47-0500 RUN ok seen=129 new=6 closed=16 open=16 total=1411 calls={'gecko': 5, 'dex': 5, 'errors': 0, '429': 0} 14.7s
