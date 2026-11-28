@@ -948,3 +948,12 @@
 2026-11-28T18:45:59-0500 SIGNAL A-nearmiss/A 23/5 8LgtRAv5dwZz6vMdn57rTPvGwYyFbaVKmyRYZgSJpump mc=56178 liq=16485 m5=124203 liq<30k;catalyst=unverified
 2026-11-28T18:45:59-0500 SIGNAL B-shadow/B 23/5 8LgtRAv5dwZz6vMdn57rTPvGwYyFbaVKmyRYZgSJpump mc=56178 liq=16485 m5=124203 regime:B_paused_in_COLD;age_basis=pool
 2026-11-28T18:45:59-0500 RUN ok seen=127 new=7 closed=0 open=25 total=1443 calls={'gecko': 7, 'dex': 5, 'errors': 0, '429': 2} 38.6s
+2026-11-28T18:50:34-0500 SIGNAL FULL-PASS/A USAID H8c9Nv87Fc4LpeC9wZEQZ5cH74dqxvUnXaEtF1jjibeF mc=647768 liq=138039 m5=334243 none_quant(all A volume/liquidity/price gates pass); catalyst=unverified(<10min X event not checked)
+2026-11-28T18:50:34-0500 SIGNAL FULL-PASS/A ZOTH BW6WWF12sM4ULaG3rdW7diYWHc7UNsEvUbqxiW6qHskm mc=1264145 liq=131741 m5=160770 none_quant(all A volume/liquidity/price gates pass); catalyst=unverified(<10min X event not checked)
+2026-11-28T18:50:34-0500 SIGNAL A-nearmiss/A Fortnite 2 DD9hoSGDT1zaHtjM4o3h8FEZWBjy7Qxw3p8DkNfSRizT mc=89285 liq=17201 m5=197427 liq<30k;catalyst=unverified
+2026-11-28T18:50:34-0500 SIGNAL B-shadow/B Fortnite 2 DD9hoSGDT1zaHtjM4o3h8FEZWBjy7Qxw3p8DkNfSRizT mc=89285 liq=17201 m5=197427 regime:B_paused_in_COLD;age_basis=pool
+2026-11-28T18:50:34-0500 SIGNAL A-nearmiss/A FIX6900 A8MyYW6diXrmg6mBmrX76dAqe8s194utgiAwww8Bpump mc=61054 liq=20724 m5=81765 liq<30k;catalyst=unverified
+2026-11-28T18:50:34-0500 SIGNAL B-shadow/B FIX6900 A8MyYW6diXrmg6mBmrX76dAqe8s194utgiAwww8Bpump mc=61054 liq=20724 m5=81765 regime:B_paused_in_COLD;age_basis=pool
+2026-11-28T18:50:34-0500 SIGNAL A-nearmiss/A SpaceXCoin 89NQD8mYN7XYStS4eQPtvWTrAZcb3Vw6PWZBC7MRdHMn mc=33393 liq=39496 m5=30357 vol5m<50k;catalyst=unverified
+2026-11-28T18:50:34-0500 SIGNAL B-shadow/B SpaceXCoin 89NQD8mYN7XYStS4eQPtvWTrAZcb3Vw6PWZBC7MRdHMn mc=33393 liq=39496 m5=30357 regime:B_paused_in_COLD;age_basis=pool
+2026-11-28T18:50:34-0500 RUN ok seen=129 new=8 closed=3 open=30 total=1451 calls={'gecko': 5, 'dex': 5, 'errors': 0, '429': 0} 14.6s
