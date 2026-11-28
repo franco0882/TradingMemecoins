@@ -926,3 +926,8 @@
 2026-11-28T13:25:36-0500 SIGNAL R-band/R BABOON B8bkqfwkisTKcEQHpVZp5YeH5Wii2GWzjRiK4f7Cpump mc=205930 liq=33543 m5=7414 mcap_outside_R_range_300k-5M(below);event_unconfirmed(research must verify novel event+catalyst tree)
 2026-11-28T13:25:36-0500 RUN ok seen=120 new=2 closed=2 open=27 total=1424 calls={'gecko': 5, 'dex': 5, 'errors': 0, '429': 0} 15.2s
 2026-11-28T13:30:35-0500 RUN ok seen=120 new=0 closed=1 open=26 total=1424 calls={'gecko': 5, 'dex': 5, 'errors': 0, '429': 0} 14.8s
+2026-11-28T13:35:35-0500 SIGNAL FULL-PASS/A Artcoin 12zJtovgM48DNya9bMyfYy7Kh17pBDbeu9Y8gpRQaLkm mc=55984 liq=96455 m5=290114 none_quant(all A volume/liquidity/price gates pass); catalyst=unverified(<10min X event not checked)
+2026-11-28T13:35:35-0500 SIGNAL B-shadow/B Artcoin 12zJtovgM48DNya9bMyfYy7Kh17pBDbeu9Y8gpRQaLkm mc=55984 liq=96455 m5=290114 regime:B_paused_in_COLD;age_basis=pool
+2026-11-28T13:35:35-0500 SIGNAL A-nearmiss/A wNEAR 3ZLekZYq2qkZiSpnSvabjit34tUkjSwD1JFuW9as9wBG mc=8185069 liq=942796 m5=28671 vol5m<50k;catalyst=unverified
+2026-11-28T13:35:35-0500 SIGNAL R-band/R wNEAR 3ZLekZYq2qkZiSpnSvabjit34tUkjSwD1JFuW9as9wBG mc=8185069 liq=942796 m5=28671 mcap_outside_R_range_300k-5M(above);event_unconfirmed(research must verify novel event+catalyst tree)
+2026-11-28T13:35:35-0500 RUN ok seen=122 new=4 closed=4 open=26 total=1428 calls={'gecko': 5, 'dex': 5, 'errors': 0, '429': 0} 14.6s
