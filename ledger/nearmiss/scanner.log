@@ -922,3 +922,6 @@
 2026-11-28T13:20:35-0500 SIGNAL R-band/R TIMMY 6yiZmaeQSW3FUHYjqtzZFNSM6Xy4zJ89XeQRcg6mpump mc=136562 liq=25736 m5=2621 mcap_outside_R_range_300k-5M(below);event_unconfirmed(research must verify novel event+catalyst tree)
 2026-11-28T13:20:35-0500 SIGNAL R-band/R BABA BABANGA4JE7Kkam4nTrALAwAVgsNJUuFJnnkF7S16BZp mc=236696 liq=137738 m5=2492 mcap_outside_R_range_300k-5M(below);event_unconfirmed(research must verify novel event+catalyst tree)
 2026-11-28T13:20:35-0500 RUN ok seen=123 new=11 closed=0 open=27 total=1422 calls={'gecko': 5, 'dex': 5, 'errors': 0, '429': 0} 14.7s
+2026-11-28T13:25:36-0500 SIGNAL A-nearmiss/A BRUH PgFtGGquvnv2zEkjG2N2QPvBTBrafuExGYEqahRpump mc=13473091 liq=294560 m5=38241 vol5m<50k;catalyst=unverified
+2026-11-28T13:25:36-0500 SIGNAL R-band/R BABOON B8bkqfwkisTKcEQHpVZp5YeH5Wii2GWzjRiK4f7Cpump mc=205930 liq=33543 m5=7414 mcap_outside_R_range_300k-5M(below);event_unconfirmed(research must verify novel event+catalyst tree)
+2026-11-28T13:25:36-0500 RUN ok seen=120 new=2 closed=2 open=27 total=1424 calls={'gecko': 5, 'dex': 5, 'errors': 0, '429': 0} 15.2s
