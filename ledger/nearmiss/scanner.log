@@ -931,3 +931,12 @@
 2026-11-28T13:35:35-0500 SIGNAL A-nearmiss/A wNEAR 3ZLekZYq2qkZiSpnSvabjit34tUkjSwD1JFuW9as9wBG mc=8185069 liq=942796 m5=28671 vol5m<50k;catalyst=unverified
 2026-11-28T13:35:35-0500 SIGNAL R-band/R wNEAR 3ZLekZYq2qkZiSpnSvabjit34tUkjSwD1JFuW9as9wBG mc=8185069 liq=942796 m5=28671 mcap_outside_R_range_300k-5M(above);event_unconfirmed(research must verify novel event+catalyst tree)
 2026-11-28T13:35:35-0500 RUN ok seen=122 new=4 closed=4 open=26 total=1428 calls={'gecko': 5, 'dex': 5, 'errors': 0, '429': 0} 14.6s
+2026-11-28T18:44:40-0500 SIGNAL R-band/R GTAVI 9W2VdyRegVNmFEpQrekjFCqPAcJaVpE1d8pmcGatp5zq mc=244859 liq=151853 m5=326826 mcap_outside_R_range_300k-5M(below);event_unconfirmed(research must verify novel event+catalyst tree)
+2026-11-28T18:44:40-0500 SIGNAL R-band/R NINE 5XLd1gTd8TLQwUf83JZDNyACdE9jzBrbtiTrF5K83FEo mc=129573 liq=227541 m5=272556 mcap_outside_R_range_300k-5M(below);event_unconfirmed(research must verify novel event+catalyst tree)
+2026-11-28T18:44:40-0500 SIGNAL B-shadow/B QUANT HtQ7fr1ZsWGARKwrdqeSctHXoatHxt9vXbP8AZFHAqTK mc=124446 liq=20578 m5=198487 regime:B_paused_in_COLD;age_basis=pool
+2026-11-28T18:44:40-0500 SIGNAL R-band/R QUANT HtQ7fr1ZsWGARKwrdqeSctHXoatHxt9vXbP8AZFHAqTK mc=124446 liq=20578 m5=198487 mcap_outside_R_range_300k-5M(below);event_unconfirmed(research must verify novel event+catalyst tree)
+2026-11-28T18:44:40-0500 SIGNAL R-band/R Fortnite2 Ht6NzHQ2fhsbV8DFBEGuQcWRoTroNcuLrhY8JdNU4wvw mc=119291 liq=25020 m5=43153 mcap_outside_R_range_300k-5M(below);event_unconfirmed(research must verify novel event+catalyst tree)
+2026-11-28T18:44:40-0500 SIGNAL R-band/R CEO FfpFYBVWHHHmAvh67A1xrQxZNGvURSvMzUjyFNPfLoat mc=264254 liq=89275 m5=2893 mcap_outside_R_range_300k-5M(below);event_unconfirmed(research must verify novel event+catalyst tree)
+2026-11-28T18:44:40-0500 SIGNAL R-band/R mihao 4CxjZyMNoF1p6eXHXHv1TWpS2X47CuUmLwtGe18spump mc=6509599 liq=330324 m5=1689 mcap_outside_R_range_300k-5M(above);event_unconfirmed(research must verify novel event+catalyst tree)
+2026-11-28T18:44:40-0500 SIGNAL R-band/R Artcoin HnRPNwcYZFhsuRg5ChqdBEUR7DLx1XrGXdYkuSBqpump mc=111576 liq=27449 m5=1165 mcap_outside_R_range_300k-5M(below);event_unconfirmed(research must verify novel event+catalyst tree)
+2026-11-28T18:44:40-0500 RUN ok seen=131 new=8 closed=16 open=18 total=1436 calls={'gecko': 5, 'dex': 5, 'errors': 0, '429': 0} 14.6s
