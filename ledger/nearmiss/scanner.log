@@ -940,3 +940,11 @@
 2026-11-28T18:44:40-0500 SIGNAL R-band/R mihao 4CxjZyMNoF1p6eXHXHv1TWpS2X47CuUmLwtGe18spump mc=6509599 liq=330324 m5=1689 mcap_outside_R_range_300k-5M(above);event_unconfirmed(research must verify novel event+catalyst tree)
 2026-11-28T18:44:40-0500 SIGNAL R-band/R Artcoin HnRPNwcYZFhsuRg5ChqdBEUR7DLx1XrGXdYkuSBqpump mc=111576 liq=27449 m5=1165 mcap_outside_R_range_300k-5M(below);event_unconfirmed(research must verify novel event+catalyst tree)
 2026-11-28T18:44:40-0500 RUN ok seen=131 new=8 closed=16 open=18 total=1436 calls={'gecko': 5, 'dex': 5, 'errors': 0, '429': 0} 14.6s
+2026-11-28T18:45:59-0500 SIGNAL FULL-PASS/A MoonBoy DxyomBqwLyXKJVtbuZxoY6ScDfiV4bT3E27WK94CQLb7 mc=89293 liq=144622 m5=722660 none_quant(all A volume/liquidity/price gates pass); catalyst=unverified(<10min X event not checked)
+2026-11-28T18:45:59-0500 SIGNAL FULL-PASS/A GTAVI 9W2VdyRegVNmFEpQrekjFCqPAcJaVpE1d8pmcGatp5zq mc=248726 liq=152275 m5=403897 none_quant(all A volume/liquidity/price gates pass); catalyst=unverified(<10min X event not checked)
+2026-11-28T18:45:59-0500 SIGNAL FULL-PASS/A MoonBoy DwTW8hyUXoBNNC79uPMQAkDiUoLPqzUbprfaUNd7Pwu4 mc=404018 liq=116612 m5=319801 none_quant(all A volume/liquidity/price gates pass); catalyst=unverified(<10min X event not checked)
+2026-11-28T18:45:59-0500 SIGNAL B-shadow/B MoonBoy DxyomBqwLyXKJVtbuZxoY6ScDfiV4bT3E27WK94CQLb7 mc=89293 liq=144622 m5=722660 regime:B_paused_in_COLD;age_basis=pool
+2026-11-28T18:45:59-0500 SIGNAL B-shadow/B Fortnite2 7oufqZ3TdiP8rixSZiZPNSQLX5BEYYEKr3gMK13tDz5U mc=80482 liq=44272 m5=351505 regime:B_paused_in_COLD;age_basis=pool
+2026-11-28T18:45:59-0500 SIGNAL A-nearmiss/A 23/5 8LgtRAv5dwZz6vMdn57rTPvGwYyFbaVKmyRYZgSJpump mc=56178 liq=16485 m5=124203 liq<30k;catalyst=unverified
+2026-11-28T18:45:59-0500 SIGNAL B-shadow/B 23/5 8LgtRAv5dwZz6vMdn57rTPvGwYyFbaVKmyRYZgSJpump mc=56178 liq=16485 m5=124203 regime:B_paused_in_COLD;age_basis=pool
+2026-11-28T18:45:59-0500 RUN ok seen=127 new=7 closed=0 open=25 total=1443 calls={'gecko': 7, 'dex': 5, 'errors': 0, '429': 2} 38.6s
