@@ -984,3 +984,9 @@
 2026-11-28T23:00:35-0500 SIGNAL B-shadow/B MoonBoy B2JYUtRvJxu9sZSEZbAz2BhKTEg4p6we3tqVe5JYcm6a mc=21826 liq=23234 m5=78486 regime:B_paused_in_COLD;age_basis=pool
 2026-11-28T23:00:35-0500 SIGNAL B-shadow/B peanooh 4XQBx2V5SQK5LPhYGwDEgM5LCFBiGgA1H1aU68eRpump mc=120505 liq=24489 m5=39931 regime:B_paused_in_COLD;age_basis=pool
 2026-11-28T23:00:35-0500 RUN ok seen=134 new=3 closed=0 open=25 total=1474 calls={'gecko': 5, 'dex': 5, 'errors': 0, '429': 0} 14.6s
+2026-11-28T23:05:35-0500 SIGNAL FULL-PASS/A ELON DXZANQJLLWTAcUnLK7QmH5Hk414TnUocWBB9CLCNciDM mc=77435 liq=126917 m5=376036 none_quant(all A volume/liquidity/price gates pass); catalyst=unverified(<10min X event not checked)
+2026-11-28T23:05:35-0500 SIGNAL FULL-PASS/A JINGWA 4RVCXrpKE9jq9t1vUfELpe6f2skc2ZKsu4963knboeBA mc=128375 liq=223239 m5=330618 none_quant(all A volume/liquidity/price gates pass); catalyst=unverified(<10min X event not checked)
+2026-11-28T23:05:35-0500 SIGNAL B-shadow/B ELON DXZANQJLLWTAcUnLK7QmH5Hk414TnUocWBB9CLCNciDM mc=77435 liq=126917 m5=376036 regime:B_paused_in_COLD;age_basis=pool
+2026-11-28T23:05:35-0500 SIGNAL B-shadow/B JINGWA 4RVCXrpKE9jq9t1vUfELpe6f2skc2ZKsu4963knboeBA mc=128375 liq=223239 m5=330618 regime:B_paused_in_COLD;age_basis=pool
+2026-11-28T23:05:35-0500 SIGNAL B-shadow/B MICROAI J33ZvtB6aesAR2JPLin4eVZUL9qoyJKoa7h35LUAtySz mc=80876 liq=67802 m5=28992 regime:B_paused_in_COLD;age_basis=pool
+2026-11-28T23:05:35-0500 RUN ok seen=131 new=5 closed=2 open=28 total=1479 calls={'gecko': 5, 'dex': 5, 'errors': 0, '429': 0} 14.6s
