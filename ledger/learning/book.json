@@ -6,7 +6,7 @@
  "positions": [],
  "next_id": 150,
  "created_et": "2026-11-18T15:40:35-0500",
- "updated_et": "2026-11-28T23:15:35-0500",
+ "updated_et": "2026-11-29T07:58:07-0500",
  "open_count": 0,
  "open_ids": [],
  "bankroll_sol": 0.072679,
@@ -25,7 +25,7 @@
   "reentry_cooldown_h": 6
  },
  "watch_mode": "off",
- "last_run_t": 1795925735.7294514,
+ "last_run_t": 1795957087.8479488,
  "f_realized_pnl_sol": -0.229904,
  "f_bankroll_sol": 0.770096,
  "f_start_bankroll": 1.0,
@@ -43,7 +43,7 @@
   "clone_minlen": 4
  },
  "bandit": {
-  "updated_et": "2026-11-28T23:15:35-0500",
+  "updated_et": "2026-11-29T07:58:07-0500",
   "method": "thompson_gaussian_clean_net_pct",
   "min_share": 0.15,
   "min_cap": 3,
@@ -52,48 +52,48 @@
     "n_clean": 11,
     "post_mean": -8.24,
     "post_sd": 6.93,
-    "p_best": 0.918,
-    "share": 0.793,
+    "p_best": 0.916,
+    "share": 0.792,
     "day_cap": 24
    },
    "A-NEARMISS": {
     "n_clean": 14,
     "post_mean": -24.02,
     "post_sd": 9.18,
-    "p_best": 0.082,
-    "share": 0.207,
+    "p_best": 0.084,
+    "share": 0.208,
     "day_cap": 6
    },
    "A-FULLPASS-F": {
     "n_clean": 5,
     "post_mean": -1.07,
     "post_sd": 9.45,
-    "p_best": 0.988,
-    "share": 0.841,
+    "p_best": 0.99,
+    "share": 0.843,
     "day_cap": 25
    },
    "A-NEARMISS-F": {
     "n_clean": 6,
     "post_mean": -35.09,
     "post_sd": 12.12,
-    "p_best": 0.013,
-    "share": 0.159,
+    "p_best": 0.011,
+    "share": 0.157,
     "day_cap": 5
    },
    "A-FULLPASS-V4": {
     "n_clean": 1,
     "post_mean": 9.0,
     "post_sd": 14.43,
-    "p_best": 0.506,
-    "share": 0.505,
+    "p_best": 0.494,
+    "share": 0.496,
     "day_cap": 15
    },
    "A-NEARMISS-V4": {
     "n_clean": 1,
     "post_mean": 9.0,
     "post_sd": 14.43,
-    "p_best": 0.493,
-    "share": 0.495,
+    "p_best": 0.506,
+    "share": 0.504,
     "day_cap": 15
    }
   }

@@ -1000,3 +1000,14 @@
 2026-11-28T23:15:35-0500 SIGNAL A-nearmiss/A ANTFUN CWZ6BsdnjkDVTGkmL6bGbJXXig6ceef12KvyGQW14cMt mc=15116976 liq=9979816 m5=39396 vol5m<50k;catalyst=unverified
 2026-11-28T23:15:35-0500 SIGNAL R-band/R MICROAI J33ZvtB6aesAR2JPLin4eVZUL9qoyJKoa7h35LUAtySz mc=100911 liq=76828 m5=16128 mcap_outside_R_range_300k-5M(below);event_unconfirmed(research must verify novel event+catalyst tree)
 2026-11-28T23:15:35-0500 RUN ok seen=135 new=2 closed=0 open=36 total=1487 calls={'gecko': 5, 'dex': 5, 'errors': 0, '429': 0} 14.6s
+2026-11-29T07:58:07-0500 SIGNAL FULL-PASS/A RocketX 9LSTBY2a8nfgL113xsQUWRDjjjtw6YTgaVBdX8wT1u2g mc=92628 liq=169559 m5=405125 none_quant(all A volume/liquidity/price gates pass); catalyst=unverified(<10min X event not checked)
+2026-11-29T07:58:07-0500 SIGNAL FULL-PASS/A TESLASI BqgyEAaWTbbSEaY8nJ6dsFEMh1jtCAKQk472AqcqWmyd mc=128107 liq=158319 m5=294872 none_quant(all A volume/liquidity/price gates pass); catalyst=unverified(<10min X event not checked)
+2026-11-29T07:58:07-0500 SIGNAL B-shadow/B RocketX 9LSTBY2a8nfgL113xsQUWRDjjjtw6YTgaVBdX8wT1u2g mc=92628 liq=169559 m5=405125 regime:B_paused_in_COLD;age_basis=pool
+2026-11-29T07:58:07-0500 SIGNAL B-shadow/B TESLASI BqgyEAaWTbbSEaY8nJ6dsFEMh1jtCAKQk472AqcqWmyd mc=128107 liq=158319 m5=294872 regime:B_paused_in_COLD;age_basis=pool
+2026-11-29T07:58:07-0500 SIGNAL R-band/R TESLASI BqgyEAaWTbbSEaY8nJ6dsFEMh1jtCAKQk472AqcqWmyd mc=128107 liq=158319 m5=294872 mcap_outside_R_range_300k-5M(below);event_unconfirmed(research must verify novel event+catalyst tree)
+2026-11-29T07:58:07-0500 SIGNAL A-nearmiss/A 1$ 2EvTk2GXoqufTJFhD1sHEsZZG2WATRMbkhFGePVXsDS1 mc=164803 liq=22706 m5=181767 liq<30k;catalyst=unverified
+2026-11-29T07:58:07-0500 SIGNAL R-band/R 1$ 2EvTk2GXoqufTJFhD1sHEsZZG2WATRMbkhFGePVXsDS1 mc=164803 liq=22706 m5=181767 mcap_outside_R_range_300k-5M(below);event_unconfirmed(research must verify novel event+catalyst tree)
+2026-11-29T07:58:07-0500 SIGNAL R-band/R 羊来 HL4QA9cxvCB43TvHiUzFKmKCXmYEZDqHjQCBVVWCUWEz mc=111300 liq=23478 m5=35292 mcap_outside_R_range_300k-5M(below);event_unconfirmed(research must verify novel event+catalyst tree)
+2026-11-29T07:58:07-0500 SIGNAL R-band/R 凌龙 FcNhZdWvpxN4cmaxdQSu1yVf18himz28TcUw8orZ1avF mc=111954 liq=23895 m5=3021 mcap_outside_R_range_300k-5M(below);event_unconfirmed(research must verify novel event+catalyst tree)
+2026-11-29T07:58:07-0500 SIGNAL R-band/R 草根时代 4iBK8tKyCdCYkqRo51bXzjxCB7vrkTNyCgKqohqy5sfL mc=195228 liq=35280 m5=0 mcap_outside_R_range_300k-5M(below);event_unconfirmed(research must verify novel event+catalyst tree)
+2026-11-29T07:58:07-0500 RUN ok seen=140 new=10 closed=20 open=26 total=1497 calls={'gecko': 5, 'dex': 5, 'errors': 0, '429': 0} 14.7s
