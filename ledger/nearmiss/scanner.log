@@ -1043,3 +1043,13 @@
 2026-11-29T16:09:31-0500 SIGNAL R-band/R KarenBench 6wypr7QfYzmN3aQ7JnCXLgBWCQZDJ2uGGHuw3Kq7pump mc=5519696 liq=180609 m5=2986 mcap_outside_R_range_300k-5M(above);event_unconfirmed(research must verify novel event+catalyst tree)
 2026-11-29T16:09:31-0500 SIGNAL R-band/R SI DEW9dSN6QpWyNthphCpMmAbZP1Q4cEKR9xQXAri98WDP mc=9183101 liq=379469 m5=78 mcap_outside_R_range_300k-5M(above);event_unconfirmed(research must verify novel event+catalyst tree)
 2026-11-29T16:09:31-0500 RUN ok seen=131 new=10 closed=21 open=27 total=1524 calls={'gecko': 5, 'dex': 5, 'errors': 0, '429': 0} 14.7s
+2026-11-29T16:10:59-0500 SIGNAL FULL-PASS/A Optimus EScmwWbwsc6SUSf7SGMc9bJXWY2F28Et1FcF3toky6sk mc=80312 liq=135386 m5=589930 none_quant(all A volume/liquidity/price gates pass); catalyst=unverified(<10min X event not checked)
+2026-11-29T16:10:59-0500 SIGNAL FULL-PASS/A JENSEN ZeKpt3PBnfBixyEWRpq8bxYibYsa3tPP8iFo459X9sf mc=468684 liq=159688 m5=421530 none_quant(all A volume/liquidity/price gates pass); catalyst=unverified(<10min X event not checked)
+2026-11-29T16:10:59-0500 SIGNAL FULL-PASS/A SOLBRO 5GXZhYhx3NCrwgRrxgrZzZMrGidz4BaXPK7GKy8K15L mc=47077 liq=82410 m5=322356 none_quant(all A volume/liquidity/price gates pass); catalyst=unverified(<10min X event not checked)
+2026-11-29T16:10:59-0500 SIGNAL FULL-PASS/A AVREN 4VcrBmxZRYkWgKiaBXb3DwzLRoGsyh4iBdBcipWjpSEs mc=152343 liq=217394 m5=302504 none_quant(all A volume/liquidity/price gates pass); catalyst=unverified(<10min X event not checked)
+2026-11-29T16:10:59-0500 SIGNAL FULL-PASS/A XTEN 6xZ3zNozJfvkpjmzwyPwekZFbbzsMVxryHhyUevoeJPH mc=1352014 liq=120426 m5=177998 none_quant(all A volume/liquidity/price gates pass); catalyst=unverified(<10min X event not checked)
+2026-11-29T16:10:59-0500 SIGNAL B-shadow/B Optimus EScmwWbwsc6SUSf7SGMc9bJXWY2F28Et1FcF3toky6sk mc=80312 liq=135386 m5=589930 regime:B_paused_in_COLD;age_basis=pool
+2026-11-29T16:10:59-0500 SIGNAL B-shadow/B SOLBRO 5GXZhYhx3NCrwgRrxgrZzZMrGidz4BaXPK7GKy8K15L mc=47077 liq=82410 m5=322356 regime:B_paused_in_COLD;age_basis=pool
+2026-11-29T16:10:59-0500 SIGNAL A-nearmiss/A Artcoin HnRPNwcYZFhsuRg5ChqdBEUR7DLx1XrGXdYkuSBqpump mc=172068 liq=35302 m5=48979 vol5m<50k;catalyst=unverified
+2026-11-29T16:10:59-0500 SIGNAL R-band/R Artcoin HnRPNwcYZFhsuRg5ChqdBEUR7DLx1XrGXdYkuSBqpump mc=172068 liq=35302 m5=48979 mcap_outside_R_range_300k-5M(below);event_unconfirmed(research must verify novel event+catalyst tree)
+2026-11-29T16:10:59-0500 RUN ok seen=121 new=9 closed=0 open=36 total=1533 calls={'gecko': 7, 'dex': 5, 'errors': 0, '429': 2} 38.8s
