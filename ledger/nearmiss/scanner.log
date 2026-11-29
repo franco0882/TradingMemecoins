@@ -1053,3 +1053,11 @@
 2026-11-29T16:10:59-0500 SIGNAL A-nearmiss/A Artcoin HnRPNwcYZFhsuRg5ChqdBEUR7DLx1XrGXdYkuSBqpump mc=172068 liq=35302 m5=48979 vol5m<50k;catalyst=unverified
 2026-11-29T16:10:59-0500 SIGNAL R-band/R Artcoin HnRPNwcYZFhsuRg5ChqdBEUR7DLx1XrGXdYkuSBqpump mc=172068 liq=35302 m5=48979 mcap_outside_R_range_300k-5M(below);event_unconfirmed(research must verify novel event+catalyst tree)
 2026-11-29T16:10:59-0500 RUN ok seen=121 new=9 closed=0 open=36 total=1533 calls={'gecko': 7, 'dex': 5, 'errors': 0, '429': 2} 38.8s
+2026-11-29T16:15:35-0500 SIGNAL FULL-PASS/A Fortnite2 4KjMCUV1k8DzbRZHwZQcHMTAFPqGLHhm5SAS9PGiNsbe mc=113853 liq=181789 m5=639767 none_quant(all A volume/liquidity/price gates pass); catalyst=unverified(<10min X event not checked)
+2026-11-29T16:15:35-0500 SIGNAL FULL-PASS/A STEADY EtQamFHtwcmG8QYdnEA3xPHxNA5TMxPg8kCxdNHB9r8E mc=842142 liq=200040 m5=159533 none_quant(all A volume/liquidity/price gates pass); catalyst=unverified(<10min X event not checked)
+2026-11-29T16:15:35-0500 SIGNAL B-shadow/B Fortnite2 4KjMCUV1k8DzbRZHwZQcHMTAFPqGLHhm5SAS9PGiNsbe mc=113853 liq=181789 m5=639767 regime:B_paused_in_COLD;age_basis=pool
+2026-11-29T16:15:35-0500 SIGNAL B-shadow/B SOLBRO Cz4KaDDUhp4ZwQPfHCac2xZDJV9t8uPxaFUUWGxbqwWf mc=39940 liq=38403 m5=264813 regime:B_paused_in_COLD;age_basis=pool
+2026-11-29T16:15:35-0500 SIGNAL R-band/R SOLBRO EjkiPN2QuicFHrUQDsANkH3G3ehFg9ZiaLKSjmBw46S2 mc=104406 liq=18424 m5=184027 mcap_outside_R_range_300k-5M(below);event_unconfirmed(research must verify novel event+catalyst tree)
+2026-11-29T16:15:35-0500 SIGNAL B-shadow/B PINKJAK 2EWn5QxVawzPfFtmWe5jDKyFGA7k4TpNFHFwB3ztpump mc=110300 liq=24261 m5=170185 regime:B_paused_in_COLD;age_basis=pool
+2026-11-29T16:15:35-0500 SIGNAL R-band/R SOLBRO 6gVckzCi6Yjcwv76DyGUjrs8VMhdpKigBHStX62ZiBEH mc=191693 liq=30867 m5=140824 mcap_outside_R_range_300k-5M(below);event_unconfirmed(research must verify novel event+catalyst tree)
+2026-11-29T16:15:35-0500 RUN ok seen=123 new=7 closed=0 open=43 total=1540 calls={'gecko': 5, 'dex': 5, 'errors': 0, '429': 0} 15.0s
