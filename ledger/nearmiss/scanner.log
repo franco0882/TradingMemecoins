@@ -980,3 +980,7 @@
 2026-11-28T22:58:48-0500 SIGNAL R-band/R peanooh 4XQBx2V5SQK5LPhYGwDEgM5LCFBiGgA1H1aU68eRpump mc=123385 liq=23950 m5=21250 mcap_outside_R_range_300k-5M(below);event_unconfirmed(research must verify novel event+catalyst tree)
 2026-11-28T22:58:48-0500 SIGNAL R-band/R BITGOIN 6XGHv8KvqJg5Kekr8zydwmpHrJhWSARJZKJNTHJ97UyQ mc=266266 liq=37053 m5=2318 mcap_outside_R_range_300k-5M(below);event_unconfirmed(research must verify novel event+catalyst tree)
 2026-11-28T22:58:48-0500 RUN ok seen=135 new=6 closed=14 open=22 total=1471 calls={'gecko': 5, 'dex': 5, 'errors': 0, '429': 0} 14.5s
+2026-11-28T23:00:35-0500 SIGNAL A-nearmiss/A MoonBoy B2JYUtRvJxu9sZSEZbAz2BhKTEg4p6we3tqVe5JYcm6a mc=21826 liq=23234 m5=78486 liq<30k;catalyst=unverified
+2026-11-28T23:00:35-0500 SIGNAL B-shadow/B MoonBoy B2JYUtRvJxu9sZSEZbAz2BhKTEg4p6we3tqVe5JYcm6a mc=21826 liq=23234 m5=78486 regime:B_paused_in_COLD;age_basis=pool
+2026-11-28T23:00:35-0500 SIGNAL B-shadow/B peanooh 4XQBx2V5SQK5LPhYGwDEgM5LCFBiGgA1H1aU68eRpump mc=120505 liq=24489 m5=39931 regime:B_paused_in_COLD;age_basis=pool
+2026-11-28T23:00:35-0500 RUN ok seen=134 new=3 closed=0 open=25 total=1474 calls={'gecko': 5, 'dex': 5, 'errors': 0, '429': 0} 14.6s
