@@ -990,3 +990,10 @@
 2026-11-28T23:05:35-0500 SIGNAL B-shadow/B JINGWA 4RVCXrpKE9jq9t1vUfELpe6f2skc2ZKsu4963knboeBA mc=128375 liq=223239 m5=330618 regime:B_paused_in_COLD;age_basis=pool
 2026-11-28T23:05:35-0500 SIGNAL B-shadow/B MICROAI J33ZvtB6aesAR2JPLin4eVZUL9qoyJKoa7h35LUAtySz mc=80876 liq=67802 m5=28992 regime:B_paused_in_COLD;age_basis=pool
 2026-11-28T23:05:35-0500 RUN ok seen=131 new=5 closed=2 open=28 total=1479 calls={'gecko': 5, 'dex': 5, 'errors': 0, '429': 0} 14.6s
+2026-11-28T23:10:35-0500 SIGNAL FULL-PASS/A JINGWA AcUKeTyzaWoikJcBkLQHfiJc2s4rvyUSXfL2omxSJga mc=57967 liq=104355 m5=395001 none_quant(all A volume/liquidity/price gates pass); catalyst=unverified(<10min X event not checked)
+2026-11-28T23:10:35-0500 SIGNAL B-shadow/B JINGWA AcUKeTyzaWoikJcBkLQHfiJc2s4rvyUSXfL2omxSJga mc=57967 liq=104355 m5=395001 regime:B_paused_in_COLD;age_basis=pool
+2026-11-28T23:10:35-0500 SIGNAL R-band/R copycat HPiUPdLYr1s6kQ8pwb93MYUbpigj98FNCSANK6v9GE9w mc=103037 liq=153720 m5=358356 mcap_outside_R_range_300k-5M(below);event_unconfirmed(research must verify novel event+catalyst tree)
+2026-11-28T23:10:35-0500 SIGNAL B-shadow/B Duckcat DPqy7MDfshQWpzdtwK5FnHNXkNcopmYdYRuLGSsG3zZf mc=71094 liq=63928 m5=29961 regime:B_paused_in_COLD;age_basis=pool
+2026-11-28T23:10:35-0500 SIGNAL A-nearmiss/A Fortnite2 9xuzzpTWvH7iDhKUoNNtGTmTxRehYKaEvn88M6EtpE1K mc=79064 liq=48919 m5=28298 vol5m<50k;catalyst=unverified
+2026-11-28T23:10:35-0500 SIGNAL B-shadow/B Fortnite2 9xuzzpTWvH7iDhKUoNNtGTmTxRehYKaEvn88M6EtpE1K mc=79064 liq=48919 m5=28298 regime:B_paused_in_COLD;age_basis=pool
+2026-11-28T23:10:35-0500 RUN ok seen=134 new=6 closed=0 open=34 total=1485 calls={'gecko': 5, 'dex': 5, 'errors': 0, '429': 0} 14.6s
