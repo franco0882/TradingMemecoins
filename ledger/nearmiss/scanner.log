@@ -997,3 +997,6 @@
 2026-11-28T23:10:35-0500 SIGNAL A-nearmiss/A Fortnite2 9xuzzpTWvH7iDhKUoNNtGTmTxRehYKaEvn88M6EtpE1K mc=79064 liq=48919 m5=28298 vol5m<50k;catalyst=unverified
 2026-11-28T23:10:35-0500 SIGNAL B-shadow/B Fortnite2 9xuzzpTWvH7iDhKUoNNtGTmTxRehYKaEvn88M6EtpE1K mc=79064 liq=48919 m5=28298 regime:B_paused_in_COLD;age_basis=pool
 2026-11-28T23:10:35-0500 RUN ok seen=134 new=6 closed=0 open=34 total=1485 calls={'gecko': 5, 'dex': 5, 'errors': 0, '429': 0} 14.6s
+2026-11-28T23:15:35-0500 SIGNAL A-nearmiss/A ANTFUN CWZ6BsdnjkDVTGkmL6bGbJXXig6ceef12KvyGQW14cMt mc=15116976 liq=9979816 m5=39396 vol5m<50k;catalyst=unverified
+2026-11-28T23:15:35-0500 SIGNAL R-band/R MICROAI J33ZvtB6aesAR2JPLin4eVZUL9qoyJKoa7h35LUAtySz mc=100911 liq=76828 m5=16128 mcap_outside_R_range_300k-5M(below);event_unconfirmed(research must verify novel event+catalyst tree)
+2026-11-28T23:15:35-0500 RUN ok seen=135 new=2 closed=0 open=36 total=1487 calls={'gecko': 5, 'dex': 5, 'errors': 0, '429': 0} 14.6s
