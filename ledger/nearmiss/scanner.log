@@ -1099,3 +1099,10 @@
 2026-11-29T21:50:35-0500 RUN ok seen=127 new=5 closed=1 open=36 total=1571 calls={'gecko': 5, 'dex': 5, 'errors': 0, '429': 0} 14.7s
 2026-11-29T21:55:35-0500 SIGNAL B-shadow/B HEPE HypWz898g3NkrHrGtVAeHDUgmBssCv2rc1h7Yx9Kpump mc=52946 liq=15432 m5=23937 regime:B_paused_in_COLD;age_basis=pool
 2026-11-29T21:55:35-0500 RUN ok seen=127 new=1 closed=1 open=36 total=1572 calls={'gecko': 5, 'dex': 5, 'errors': 0, '429': 0} 14.8s
+2026-11-29T22:00:35-0500 SIGNAL A-nearmiss/A TikTok BKVXruuMohz1okg8GNAuJpFe2akincYCxJoEWpf9KCRH mc=17327 liq=23168 m5=264381 liq<30k;catalyst=unverified
+2026-11-29T22:00:35-0500 SIGNAL B-shadow/B TikTok BKVXruuMohz1okg8GNAuJpFe2akincYCxJoEWpf9KCRH mc=17327 liq=23168 m5=264381 regime:B_paused_in_COLD;age_basis=pool
+2026-11-29T22:00:35-0500 SIGNAL B-shadow/B PNC AjLd4CDE3K8L5AaSvqgb8BbeD1fsYiw3tn7M7VHJpump mc=122138 liq=24711 m5=32348 regime:B_paused_in_COLD;age_basis=pool
+2026-11-29T22:00:35-0500 SIGNAL A-nearmiss/A HEPE HypWz898g3NkrHrGtVAeHDUgmBssCv2rc1h7Yx9Kpump mc=60029 liq=16906 m5=28863 vol5m<50k;liq<30k;catalyst=unverified
+2026-11-29T22:00:35-0500 SIGNAL B-shadow/B Snowball 8bWsSvTYoJeSjQYSfUCZ4cqjbMZcv88dPd8csk4zCb5z mc=85276 liq=70460 m5=27030 regime:B_paused_in_COLD;age_basis=pool
+2026-11-29T22:00:35-0500 SIGNAL B-shadow/B Instagram  6QLbK2hMLStw3JNCRUKEUyLqUFC5V2r6gMqSGcoopump mc=61736 liq=16637 m5=16902 regime:B_paused_in_COLD;age_basis=pool
+2026-11-29T22:00:35-0500 RUN ok seen=125 new=6 closed=3 open=39 total=1578 calls={'gecko': 5, 'dex': 5, 'errors': 0, '429': 0} 14.7s
