@@ -1073,3 +1073,19 @@
 2026-11-29T16:25:35-0500 SIGNAL B-shadow/B SOLBRO 9x43znMkmaiju1HPHpcmwcsQ36YsAjcHwNa11oABe8Zr mc=84743 liq=17330 m5=189708 regime:B_paused_in_COLD;age_basis=pool
 2026-11-29T16:25:35-0500 SIGNAL R-band/R Fortnite2 Ht6NzHQ2fhsbV8DFBEGuQcWRoTroNcuLrhY8JdNU4wvw mc=292681 liq=43909 m5=8526 mcap_outside_R_range_300k-5M(below);event_unconfirmed(research must verify novel event+catalyst tree)
 2026-11-29T16:25:35-0500 RUN ok seen=124 new=6 closed=3 open=46 total=1550 calls={'gecko': 5, 'dex': 5, 'errors': 0, '429': 0} 14.6s
+2026-11-29T21:41:38-0500 SIGNAL FULL-PASS/A TikTok Epwq5N5sGg9ZvCxVCgnZkDBpRZZj7LBJfpdudkadV1Nf mc=95335 liq=148396 m5=638046 none_quant(all A volume/liquidity/price gates pass); catalyst=unverified(<10min X event not checked)
+2026-11-29T21:41:38-0500 SIGNAL FULL-PASS/A JINGWA 8jLrV3M5h3RyM1JG2MmCmkVxVxbjBVWYvLsDDpDaiQG mc=68396 liq=119056 m5=429625 none_quant(all A volume/liquidity/price gates pass); catalyst=unverified(<10min X event not checked)
+2026-11-29T21:41:38-0500 SIGNAL FULL-PASS/A JINGWA MR15c1PqX4bmcvYYAcPAwc682HrKYjakfyti3NbtwV3 mc=66391 liq=113890 m5=399725 none_quant(all A volume/liquidity/price gates pass); catalyst=unverified(<10min X event not checked)
+2026-11-29T21:41:38-0500 SIGNAL FULL-PASS/A XTEN 2fQ7TSYQ3HoRzQkyV5yVNQWLjARqtkH5fsqtfFNa6G6m mc=521377 liq=137515 m5=229072 none_quant(all A volume/liquidity/price gates pass); catalyst=unverified(<10min X event not checked)
+2026-11-29T21:41:38-0500 SIGNAL B-shadow/B TikTok Epwq5N5sGg9ZvCxVCgnZkDBpRZZj7LBJfpdudkadV1Nf mc=95335 liq=148396 m5=638046 regime:B_paused_in_COLD;age_basis=pool
+2026-11-29T21:41:38-0500 SIGNAL B-shadow/B JINGWA 8jLrV3M5h3RyM1JG2MmCmkVxVxbjBVWYvLsDDpDaiQG mc=68396 liq=119056 m5=429625 regime:B_paused_in_COLD;age_basis=pool
+2026-11-29T21:41:38-0500 SIGNAL B-shadow/B JINGWA MR15c1PqX4bmcvYYAcPAwc682HrKYjakfyti3NbtwV3 mc=66391 liq=113890 m5=399725 regime:B_paused_in_COLD;age_basis=pool
+2026-11-29T21:41:38-0500 SIGNAL R-band/R TikTok 2ivZ5tAGejZ8kABgEN22jNcFeXBZ64MSfFdYV8MFiTTK mc=272077 liq=38735 m5=176657 mcap_outside_R_range_300k-5M(below);event_unconfirmed(research must verify novel event+catalyst tree)
+2026-11-29T21:41:38-0500 SIGNAL R-band/R JINGWA GinhtxEPCDaP8KEjWPhZ5KVngA2sKPwYz6JsGfjQBiCo mc=152500 liq=212779 m5=77912 mcap_outside_R_range_300k-5M(below);event_unconfirmed(research must verify novel event+catalyst tree)
+2026-11-29T21:41:38-0500 SIGNAL A-nearmiss/A BRUH PgFtGGquvnv2zEkjG2N2QPvBTBrafuExGYEqahRpump mc=15334988 liq=322549 m5=37366 vol5m<50k;catalyst=unverified
+2026-11-29T21:41:38-0500 SIGNAL R-band/R GTA 6 Coin 9zguXCyNUWVFDtfLttYoLHh9ch7yRCN4giQs1DeZ3ZB9 mc=163813 liq=156671 m5=36802 mcap_outside_R_range_300k-5M(below);event_unconfirmed(research must verify novel event+catalyst tree)
+2026-11-29T21:41:38-0500 SIGNAL A-nearmiss/A PNC AjLd4CDE3K8L5AaSvqgb8BbeD1fsYiw3tn7M7VHJpump mc=167174 liq=29081 m5=33706 vol5m<50k;liq<30k;catalyst=unverified
+2026-11-29T21:41:38-0500 SIGNAL R-band/R PNC AjLd4CDE3K8L5AaSvqgb8BbeD1fsYiw3tn7M7VHJpump mc=167174 liq=29081 m5=33706 mcap_outside_R_range_300k-5M(below);event_unconfirmed(research must verify novel event+catalyst tree)
+2026-11-29T21:41:38-0500 SIGNAL R-band/R fuck 4tE4fQb2C4pFRG4H3SrfjKY3kUkEWUqN5GETbrrLpump mc=199476 liq=33892 m5=12861 mcap_outside_R_range_300k-5M(below);event_unconfirmed(research must verify novel event+catalyst tree)
+2026-11-29T21:41:38-0500 SIGNAL R-band/R MoonJak AUDb2U3FS2QVd986GArQJDuua3neTjiQShz84Lh6pump mc=280607 liq=37773 m5=1047 mcap_outside_R_range_300k-5M(below);event_unconfirmed(research must verify novel event+catalyst tree)
+2026-11-29T21:41:38-0500 RUN ok seen=128 new=15 closed=29 open=32 total=1565 calls={'gecko': 5, 'dex': 5, 'errors': 0, '429': 0} 14.6s
