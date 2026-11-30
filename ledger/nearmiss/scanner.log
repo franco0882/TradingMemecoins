@@ -1089,3 +1089,5 @@
 2026-11-29T21:41:38-0500 SIGNAL R-band/R fuck 4tE4fQb2C4pFRG4H3SrfjKY3kUkEWUqN5GETbrrLpump mc=199476 liq=33892 m5=12861 mcap_outside_R_range_300k-5M(below);event_unconfirmed(research must verify novel event+catalyst tree)
 2026-11-29T21:41:38-0500 SIGNAL R-band/R MoonJak AUDb2U3FS2QVd986GArQJDuua3neTjiQShz84Lh6pump mc=280607 liq=37773 m5=1047 mcap_outside_R_range_300k-5M(below);event_unconfirmed(research must verify novel event+catalyst tree)
 2026-11-29T21:41:38-0500 RUN ok seen=128 new=15 closed=29 open=32 total=1565 calls={'gecko': 5, 'dex': 5, 'errors': 0, '429': 0} 14.6s
+2026-11-29T21:45:35-0500 SIGNAL B-shadow/B Peepleware 9zb9J8bePzGzuJdA57PpUpVqMbNSoGhCUrFoN3Y3pump mc=39076 liq=15734 m5=10731 regime:B_paused_in_COLD;age_basis=pool
+2026-11-29T21:45:35-0500 RUN ok seen=126 new=1 closed=1 open=32 total=1566 calls={'gecko': 5, 'dex': 5, 'errors': 0, '429': 0} 14.6s
