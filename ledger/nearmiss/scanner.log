@@ -1106,3 +1106,14 @@
 2026-11-29T22:00:35-0500 SIGNAL B-shadow/B Snowball 8bWsSvTYoJeSjQYSfUCZ4cqjbMZcv88dPd8csk4zCb5z mc=85276 liq=70460 m5=27030 regime:B_paused_in_COLD;age_basis=pool
 2026-11-29T22:00:35-0500 SIGNAL B-shadow/B Instagram  6QLbK2hMLStw3JNCRUKEUyLqUFC5V2r6gMqSGcoopump mc=61736 liq=16637 m5=16902 regime:B_paused_in_COLD;age_basis=pool
 2026-11-29T22:00:35-0500 RUN ok seen=125 new=6 closed=3 open=39 total=1578 calls={'gecko': 5, 'dex': 5, 'errors': 0, '429': 0} 14.7s
+2026-11-30T07:20:17-0500 SIGNAL FULL-PASS/A JINGWA Ls53ncajN9TLJhFbwxeCQkXFEkD4sPToRg5k1gZ9k8m mc=53028 liq=92801 m5=421448 none_quant(all A volume/liquidity/price gates pass); catalyst=unverified(<10min X event not checked)
+2026-11-30T07:20:17-0500 SIGNAL B-shadow/B JINGWA Ls53ncajN9TLJhFbwxeCQkXFEkD4sPToRg5k1gZ9k8m mc=53028 liq=92801 m5=421448 regime:B_paused_in_COLD;age_basis=pool
+2026-11-30T07:20:17-0500 SIGNAL R-band/R JINGWA 5xUgnvKj3PCHtQHfNS22Sdq6gVLXPmFX5RyYXoFCDmnU mc=119697 liq=210375 m5=399881 mcap_outside_R_range_300k-5M(below);event_unconfirmed(research must verify novel event+catalyst tree)
+2026-11-30T07:20:17-0500 SIGNAL R-band/R MITO 2vBypC7T7MdCoSMAM46fPBHq4NaehE6N4MeXHyocAL2j mc=202835 liq=153353 m5=373430 mcap_outside_R_range_300k-5M(below);event_unconfirmed(research must verify novel event+catalyst tree)
+2026-11-30T07:20:17-0500 SIGNAL R-band/R ABR RjX9B4fsxJWtbJEgxqKtkHW6PDUwMAUHjhrVXbZMszm mc=157405 liq=168872 m5=370582 mcap_outside_R_range_300k-5M(below);event_unconfirmed(research must verify novel event+catalyst tree)
+2026-11-30T07:20:17-0500 SIGNAL R-band/R GTA 6 Coin Ai3DDMz3Jdft9dn9Mh81RzfJGw8oKT9u9UDhYTPDZqjh mc=280388 liq=156312 m5=317563 mcap_outside_R_range_300k-5M(below);event_unconfirmed(research must verify novel event+catalyst tree)
+2026-11-30T07:20:17-0500 SIGNAL R-band/R 69420 E6qDdayasgRYwZhbLmzE7JNnmSGYffofLvKtM2wdJRkf mc=211669 liq=27582 m5=84790 mcap_outside_R_range_300k-5M(below);event_unconfirmed(research must verify novel event+catalyst tree)
+2026-11-30T07:20:17-0500 SIGNAL R-band/R swarms 74SBV4zDXxTRgv1pEMoECskKBkZHc2yGPnc7GYVepump mc=8178693 liq=1258150 m5=15915 mcap_outside_R_range_300k-5M(above);event_unconfirmed(research must verify novel event+catalyst tree)
+2026-11-30T07:20:17-0500 SIGNAL R-band/R ANTS ejrz94zR4A2ScS8LdvRaQih2xUxaE2ydreqUNKmpump mc=125407 liq=31132 m5=3704 mcap_outside_R_range_300k-5M(below);event_unconfirmed(research must verify novel event+catalyst tree)
+2026-11-30T07:20:17-0500 SIGNAL R-band/R Arkham 6tZtRiQxbZrBwP1GWeMUez8RZ9V9H3NnKW1MEUoUTD7U mc=108105 liq=98719 m5=0 mcap_outside_R_range_300k-5M(below);event_unconfirmed(research must verify novel event+catalyst tree)
+2026-11-30T07:20:17-0500 RUN ok seen=131 new=10 closed=22 open=27 total=1588 calls={'gecko': 5, 'dex': 4, 'errors': 0, '429': 0} 13.4s
