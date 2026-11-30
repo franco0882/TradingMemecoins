@@ -1122,3 +1122,6 @@
 2026-11-30T07:25:34-0500 SIGNAL FULL-PASS/A Arkham CqksXc7ZSqWmxs6vDUXZ8XwHtiiLc3GZ9X1HMrew8tbh mc=38258 liq=51465 m5=342337 none_quant(all A volume/liquidity/price gates pass); catalyst=unverified(<10min X event not checked)
 2026-11-30T07:25:34-0500 SIGNAL B-shadow/B Arkham CqksXc7ZSqWmxs6vDUXZ8XwHtiiLc3GZ9X1HMrew8tbh mc=38258 liq=51465 m5=342337 regime:B_paused_in_COLD;age_basis=pool
 2026-11-30T07:25:34-0500 RUN ok seen=116 new=4 closed=1 open=30 total=1592 calls={'gecko': 5, 'dex': 4, 'errors': 0, '429': 0} 13.4s
+2026-11-30T07:30:34-0500 SIGNAL B-shadow/B XSTR AYjZuRK1sdEBE4NhvsD9vrh4FCJVyTWnjvBJGLUtpump mc=119203 liq=23582 m5=33094 regime:B_paused_in_COLD;age_basis=pool
+2026-11-30T07:30:34-0500 SIGNAL R-band/R XSTR AYjZuRK1sdEBE4NhvsD9vrh4FCJVyTWnjvBJGLUtpump mc=119203 liq=23582 m5=33094 mcap_outside_R_range_300k-5M(below);event_unconfirmed(research must verify novel event+catalyst tree)
+2026-11-30T07:30:34-0500 RUN ok seen=118 new=2 closed=0 open=32 total=1594 calls={'gecko': 5, 'dex': 4, 'errors': 0, '429': 0} 13.5s
