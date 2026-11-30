@@ -1097,3 +1097,5 @@
 2026-11-29T21:50:35-0500 SIGNAL B-shadow/B JINGWA MXWjaY6CpyNsp8d1jHcpBgdHcxEF9iisserZU9nZbpR mc=58530 liq=102437 m5=349205 regime:B_paused_in_COLD;age_basis=pool
 2026-11-29T21:50:35-0500 SIGNAL R-band/R Commotitty CoEw3jmo3MRUcqMUPGLwdJEuStR9wwQV3knU8Fs4pump mc=286781 liq=37740 m5=6610 mcap_outside_R_range_300k-5M(below);event_unconfirmed(research must verify novel event+catalyst tree)
 2026-11-29T21:50:35-0500 RUN ok seen=127 new=5 closed=1 open=36 total=1571 calls={'gecko': 5, 'dex': 5, 'errors': 0, '429': 0} 14.7s
+2026-11-29T21:55:35-0500 SIGNAL B-shadow/B HEPE HypWz898g3NkrHrGtVAeHDUgmBssCv2rc1h7Yx9Kpump mc=52946 liq=15432 m5=23937 regime:B_paused_in_COLD;age_basis=pool
+2026-11-29T21:55:35-0500 RUN ok seen=127 new=1 closed=1 open=36 total=1572 calls={'gecko': 5, 'dex': 5, 'errors': 0, '429': 0} 14.8s
