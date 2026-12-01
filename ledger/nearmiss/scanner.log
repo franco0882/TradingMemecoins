@@ -1148,3 +1148,4 @@
 2026-11-30T21:50:38-0500 SIGNAL R-band/R POKEMON 7RB3gyjrSowQbVTYaKvJTJN4JngQ49oR8NqAQYxRhSpr mc=101601 liq=166458 m5=626486 mcap_outside_R_range_300k-5M(below);event_unconfirmed(research must verify novel event+catalyst tree)
 2026-11-30T21:50:38-0500 SIGNAL R-band/R FOMO 99nJzLzRCNqLuNvf133gnipNPiN8DefK2uyHLCZ33Jg8 mc=103583 liq=157090 m5=280513 mcap_outside_R_range_300k-5M(below);event_unconfirmed(research must verify novel event+catalyst tree)
 2026-11-30T21:50:38-0500 RUN ok seen=120 new=2 closed=0 open=18 total=1612 calls={'gecko': 5, 'dex': 5, 'errors': 0, '429': 0} 18.3s
+2026-11-30T21:55:34-0500 RUN ok seen=119 new=0 closed=1 open=17 total=1612 calls={'gecko': 5, 'dex': 5, 'errors': 0, '429': 0} 14.5s
