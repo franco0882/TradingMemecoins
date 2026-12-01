@@ -1165,3 +1165,8 @@
 2026-12-01T14:55:35-0500 SIGNAL FULL-PASS/A CLAUDIA 2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM mc=16452915 liq=641264 m5=55029 none_quant(all A volume/liquidity/price gates pass); catalyst=unverified(<10min X event not checked)
 2026-12-01T14:55:35-0500 SIGNAL R-band/R BAG 4g7EmE4EnfiGde11HjPA3C4t8WKR4oW6VDcezP4aqhr4 mc=103940 liq=23216 m5=12792 mcap_outside_R_range_300k-5M(below);event_unconfirmed(research must verify novel event+catalyst tree)
 2026-12-01T14:55:35-0500 RUN ok seen=116 new=3 closed=0 open=21 total=1626 calls={'gecko': 5, 'dex': 5, 'errors': 0, '429': 0} 14.8s
+2026-12-01T15:00:36-0500 SIGNAL FULL-PASS/A KAI 3MXns4F3j36bn3LJ8jXUC51dQgCGtbZ9r3RWp7PYAkrk mc=104459 liq=177269 m5=636981 none_quant(all A volume/liquidity/price gates pass); catalyst=unverified(<10min X event not checked)
+2026-12-01T15:00:36-0500 SIGNAL FULL-PASS/A ANSEM 9cRCn9rGT8V2imeM2BaKs13yhMEais3ruM3rPvTGpump mc=19065123 liq=790652 m5=54866 none_quant(all A volume/liquidity/price gates pass); catalyst=unverified(<10min X event not checked)
+2026-12-01T15:00:36-0500 SIGNAL B-shadow/B KAI 3MXns4F3j36bn3LJ8jXUC51dQgCGtbZ9r3RWp7PYAkrk mc=104459 liq=177269 m5=636981 regime:B_paused_in_COLD;age_basis=pool
+2026-12-01T15:00:36-0500 SIGNAL R-band/R charity 8qe7mX3Dt9ZdYe4NrizF9s6bvpVj2CDJ9N9FZGdXpump mc=103589 liq=24972 m5=118879 mcap_outside_R_range_300k-5M(below);event_unconfirmed(research must verify novel event+catalyst tree)
+2026-12-01T15:00:36-0500 RUN ok seen=115 new=4 closed=2 open=23 total=1630 calls={'gecko': 5, 'dex': 5, 'errors': 0, '429': 0} 15.4s
