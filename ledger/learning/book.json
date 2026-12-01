@@ -20,7 +20,7 @@
    "low": 0.017188750210011053,
    "trailing": false,
    "gap": 0,
-   "n": 1,
+   "n": 2,
    "trade_id": "L0155",
    "mint": "2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM",
    "symbol": "CLAUDIA",
@@ -42,21 +42,22 @@
    "done_tps": [],
    "stop": 0.016246477329,
    "peak": 0.01911350274,
-   "low": 0.01911350274,
+   "low": 0.01898694025926909,
    "trailing": false,
    "gap": 0,
-   "n": 0,
+   "n": 1,
    "trade_id": "L0156",
    "mint": "9cRCn9rGT8V2imeM2BaKs13yhMEais3ruM3rPvTGpump",
    "symbol": "ANSEM",
    "strategy": "A-FULLPASS-V4",
    "entry_liq": 790652.0,
-   "pool": "FnzKY6x7entQ1eR3D225dQyT7ybfka4PskBMQhb8L3CC"
+   "pool": "FnzKY6x7entQ1eR3D225dQyT7ybfka4PskBMQhb8L3CC",
+   "rug_strikes": 0
   }
  ],
  "next_id": 157,
  "created_et": "2026-11-18T15:40:35-0500",
- "updated_et": "2026-12-01T15:00:36-0500",
+ "updated_et": "2026-12-01T15:05:34-0500",
  "open_count": 0,
  "open_ids": [],
  "bankroll_sol": 0.072679,
@@ -75,7 +76,7 @@
   "reentry_cooldown_h": 6
  },
  "watch_mode": "off",
- "last_run_t": 1796155236.54153,
+ "last_run_t": 1796155534.9424295,
  "f_realized_pnl_sol": -0.229904,
  "f_bankroll_sol": 0.770096,
  "f_start_bankroll": 1.0,
@@ -93,7 +94,7 @@
   "clone_minlen": 4
  },
  "bandit": {
-  "updated_et": "2026-12-01T15:00:36-0500",
+  "updated_et": "2026-12-01T15:05:34-0500",
   "method": "thompson_gaussian_clean_net_pct",
   "min_share": 0.15,
   "min_cap": 3,
@@ -163,7 +164,7 @@
    "L0155",
    "L0156"
   ],
-  "unrealized_pnl_sol": -0.001766,
+  "unrealized_pnl_sol": -0.001653,
   "deployed_sol": 0.046582,
   "closed_total": 21,
   "trades_total": 23,

@@ -1170,3 +1170,4 @@
 2026-12-01T15:00:36-0500 SIGNAL B-shadow/B KAI 3MXns4F3j36bn3LJ8jXUC51dQgCGtbZ9r3RWp7PYAkrk mc=104459 liq=177269 m5=636981 regime:B_paused_in_COLD;age_basis=pool
 2026-12-01T15:00:36-0500 SIGNAL R-band/R charity 8qe7mX3Dt9ZdYe4NrizF9s6bvpVj2CDJ9N9FZGdXpump mc=103589 liq=24972 m5=118879 mcap_outside_R_range_300k-5M(below);event_unconfirmed(research must verify novel event+catalyst tree)
 2026-12-01T15:00:36-0500 RUN ok seen=115 new=4 closed=2 open=23 total=1630 calls={'gecko': 5, 'dex': 5, 'errors': 0, '429': 0} 15.4s
+2026-12-01T15:05:34-0500 RUN ok seen=115 new=0 closed=1 open=22 total=1630 calls={'gecko': 5, 'dex': 5, 'errors': 0, '429': 0} 14.6s
