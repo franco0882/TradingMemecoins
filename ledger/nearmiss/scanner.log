@@ -1132,3 +1132,11 @@
 2026-11-30T07:35:34-0500 SIGNAL A-nearmiss/A FMUSK ARmqQyKJUS9cnNXs8h79asuCmwQXDudZg7reeK1nJjxQ mc=25964 liq=43871 m5=35367 vol5m<50k;catalyst=unverified
 2026-11-30T07:35:34-0500 SIGNAL B-shadow/B FMUSK ARmqQyKJUS9cnNXs8h79asuCmwQXDudZg7reeK1nJjxQ mc=25964 liq=43871 m5=35367 regime:B_paused_in_COLD;age_basis=pool
 2026-11-30T07:35:34-0500 RUN ok seen=121 new=6 closed=2 open=36 total=1600 calls={'gecko': 5, 'dex': 4, 'errors': 0, '429': 0} 13.4s
+2026-11-30T21:37:17-0500 SIGNAL FULL-PASS/A JINGWA EAbQ3Y3P7JeezVsMHvMWhpuWcu4TEMsu3qqKy8w2FoMz mc=117918 liq=210423 m5=581508 none_quant(all A volume/liquidity/price gates pass); catalyst=unverified(<10min X event not checked)
+2026-11-30T21:37:17-0500 SIGNAL B-shadow/B JINGWA EAbQ3Y3P7JeezVsMHvMWhpuWcu4TEMsu3qqKy8w2FoMz mc=117918 liq=210423 m5=581508 regime:B_paused_in_COLD;age_basis=pool
+2026-11-30T21:37:17-0500 SIGNAL R-band/R JINGWA EAbQ3Y3P7JeezVsMHvMWhpuWcu4TEMsu3qqKy8w2FoMz mc=117918 liq=210423 m5=581508 mcap_outside_R_range_300k-5M(below);event_unconfirmed(research must verify novel event+catalyst tree)
+2026-11-30T21:37:17-0500 SIGNAL R-band/R MONA FnQ2XJudtw89eZaVtL72oLkpXCRx8kPLvMbM1g6N4Ffu mc=176157 liq=178227 m5=481491 mcap_outside_R_range_300k-5M(below);event_unconfirmed(research must verify novel event+catalyst tree)
+2026-11-30T21:37:17-0500 SIGNAL R-band/R PEGE 3SGauSDD9jduJyAnsCHk4x3ssE1DXRn8vFePCmhSpump mc=160420 liq=28685 m5=39359 mcap_outside_R_range_300k-5M(below);event_unconfirmed(research must verify novel event+catalyst tree)
+2026-11-30T21:37:17-0500 SIGNAL R-band/R LMSM 8i7J5P5uix5qEaaWFBaTZJFFrpCh3uNt2SHxiZFfpump mc=167390 liq=30987 m5=10836 mcap_outside_R_range_300k-5M(below);event_unconfirmed(research must verify novel event+catalyst tree)
+2026-11-30T21:37:17-0500 SIGNAL R-band/R swarms 74SBV4zDXxTRgv1pEMoECskKBkZHc2yGPnc7GYVepump mc=7497195 liq=1235037 m5=4915 mcap_outside_R_range_300k-5M(above);event_unconfirmed(research must verify novel event+catalyst tree)
+2026-11-30T21:37:17-0500 RUN ok seen=134 new=7 closed=28 open=15 total=1607 calls={'gecko': 5, 'dex': 5, 'errors': 0, '429': 0} 14.5s
