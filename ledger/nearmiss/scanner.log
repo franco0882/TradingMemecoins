@@ -1140,3 +1140,4 @@
 2026-11-30T21:37:17-0500 SIGNAL R-band/R LMSM 8i7J5P5uix5qEaaWFBaTZJFFrpCh3uNt2SHxiZFfpump mc=167390 liq=30987 m5=10836 mcap_outside_R_range_300k-5M(below);event_unconfirmed(research must verify novel event+catalyst tree)
 2026-11-30T21:37:17-0500 SIGNAL R-band/R swarms 74SBV4zDXxTRgv1pEMoECskKBkZHc2yGPnc7GYVepump mc=7497195 liq=1235037 m5=4915 mcap_outside_R_range_300k-5M(above);event_unconfirmed(research must verify novel event+catalyst tree)
 2026-11-30T21:37:17-0500 RUN ok seen=134 new=7 closed=28 open=15 total=1607 calls={'gecko': 5, 'dex': 5, 'errors': 0, '429': 0} 14.5s
+2026-11-30T21:40:36-0500 RUN ok seen=120 new=0 closed=0 open=15 total=1607 calls={'gecko': 5, 'dex': 5, 'errors': 0, '429': 0} 14.9s
