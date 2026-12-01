@@ -1161,3 +1161,7 @@
 2026-12-01T14:52:56-0500 SIGNAL R-band/R DELIA 3gZmTYQwXBLj9cH1DCbH6xrv2xchP7DvpwoxnLx1z3q6 mc=163968 liq=31903 m5=378 mcap_outside_R_range_300k-5M(below);event_unconfirmed(research must verify novel event+catalyst tree)
 2026-12-01T14:52:56-0500 SIGNAL R-band/R MUSK4 ysPp2Bt2j2UQu2tZwtSJz7JxyrmQ8GJcNJE5NyDoS5a mc=148800 liq=26036 m5=152 mcap_outside_R_range_300k-5M(below);event_unconfirmed(research must verify novel event+catalyst tree)
 2026-12-01T14:52:56-0500 RUN ok seen=119 new=11 closed=10 open=18 total=1623 calls={'gecko': 5, 'dex': 5, 'errors': 0, '429': 0} 14.6s
+2026-12-01T14:55:35-0500 SIGNAL FULL-PASS/A MOTES 3DsmNMjJRvMjcsSCa1EmSkNZ8eyKppcYrmMJwazt33NL mc=155665 liq=254430 m5=115492 none_quant(all A volume/liquidity/price gates pass); catalyst=unverified(<10min X event not checked)
+2026-12-01T14:55:35-0500 SIGNAL FULL-PASS/A CLAUDIA 2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM mc=16452915 liq=641264 m5=55029 none_quant(all A volume/liquidity/price gates pass); catalyst=unverified(<10min X event not checked)
+2026-12-01T14:55:35-0500 SIGNAL R-band/R BAG 4g7EmE4EnfiGde11HjPA3C4t8WKR4oW6VDcezP4aqhr4 mc=103940 liq=23216 m5=12792 mcap_outside_R_range_300k-5M(below);event_unconfirmed(research must verify novel event+catalyst tree)
+2026-12-01T14:55:35-0500 RUN ok seen=116 new=3 closed=0 open=21 total=1626 calls={'gecko': 5, 'dex': 5, 'errors': 0, '429': 0} 14.8s
