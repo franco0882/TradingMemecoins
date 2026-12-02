@@ -1185,3 +1185,4 @@
 2026-12-02T10:50:11-0500 SIGNAL B-shadow/B pumpv2 9jNEeuEN9Q1AEuZz5CZnvFz8ZBFr8t8gvhLHds2Fpump mc=61934 liq=17383 m5=42507 regime:B_paused_in_COLD;age_basis=pool
 2026-12-02T10:50:11-0500 SIGNAL A-nearmiss/A Jellykit As3rxG4S3zAfWiKfxdJmZNP2YERkif94yio9MZ7Jpump mc=560173 liq=62693 m5=25582 vol5m<50k;catalyst=unverified
 2026-12-02T10:50:11-0500 RUN ok seen=124 new=7 closed=17 open=16 total=1642 calls={'gecko': 5, 'dex': 5, 'errors': 0, '429': 0} 14.8s
+2026-12-02T10:55:35-0500 RUN ok seen=115 new=0 closed=2 open=14 total=1642 calls={'gecko': 5, 'dex': 5, 'errors': 0, '429': 0} 14.6s
