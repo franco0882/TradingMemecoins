@@ -1188,3 +1188,10 @@
 2026-12-02T10:55:35-0500 RUN ok seen=115 new=0 closed=2 open=14 total=1642 calls={'gecko': 5, 'dex': 5, 'errors': 0, '429': 0} 14.6s
 2026-12-02T11:00:35-0500 SIGNAL A-nearmiss/A MU MUxEsUKSMACyw5fZf68wxf5FLnZVhtU9CwH8uNNGay1 mc=4987770 liq=2794756 m5=46198 vol5m<50k;catalyst=unverified
 2026-12-02T11:00:35-0500 RUN ok seen=114 new=1 closed=0 open=15 total=1643 calls={'gecko': 5, 'dex': 5, 'errors': 0, '429': 0} 14.6s
+2026-12-02T11:05:34-0500 SIGNAL FULL-PASS/A Warren DcMhZeMs35UjrP3ZcTaup4LHQxhJtrtax9WK4ooTxhnV mc=117029 liq=145654 m5=665170 none_quant(all A volume/liquidity/price gates pass); catalyst=unverified(<10min X event not checked)
+2026-12-02T11:05:34-0500 SIGNAL B-shadow/B Warren DcMhZeMs35UjrP3ZcTaup4LHQxhJtrtax9WK4ooTxhnV mc=117029 liq=145654 m5=665170 regime:B_paused_in_COLD;age_basis=pool
+2026-12-02T11:05:34-0500 SIGNAL R-band/R Warren DcMhZeMs35UjrP3ZcTaup4LHQxhJtrtax9WK4ooTxhnV mc=117029 liq=145654 m5=665170 mcap_outside_R_range_300k-5M(below);event_unconfirmed(research must verify novel event+catalyst tree)
+2026-12-02T11:05:34-0500 SIGNAL A-nearmiss/A VINE 6AJcP7wuLwmRYLBNbi825wgguaPsWzPBEHcHndpRpump mc=8310589 liq=1403158 m5=38585 vol5m<50k;catalyst=unverified
+2026-12-02T11:05:34-0500 SIGNAL A-nearmiss/A Warren F48FcVZSX7yj17mN8ig4GQKY6gM4QK3gzRgxTrTegam4 mc=705308 liq=95189 m5=27487 vol5m<50k;catalyst=unverified
+2026-12-02T11:05:34-0500 SIGNAL B-shadow/B AICOIN 7cCDK5WV2qgdNgSeVhVnJSFeyD4EwyTJdh2nsNhMpump mc=70671 liq=18785 m5=21513 regime:B_paused_in_COLD;age_basis=pool
+2026-12-02T11:05:34-0500 RUN ok seen=118 new=6 closed=2 open=19 total=1649 calls={'gecko': 5, 'dex': 5, 'errors': 0, '429': 0} 14.6s
