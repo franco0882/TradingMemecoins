@@ -1222,3 +1222,5 @@
 2026-12-03T12:45:35-0500 SIGNAL R-band/R q/acc HZaqG2tQp82rWueMWVAAvsVdHZh1GUXzbKFqBAdLpump mc=118723 liq=25362 m5=11679 mcap_outside_R_range_300k-5M(below);event_unconfirmed(research must verify novel event+catalyst tree)
 2026-12-03T12:45:35-0500 SIGNAL B-shadow/B QLM 9LGBWgXvAQTXirZ6RgpTe8YexwpXYVHXF7uWHJzDpump mc=102119 liq=21627 m5=10443 regime:B_paused_in_COLD;age_basis=pool
 2026-12-03T12:45:35-0500 RUN ok seen=111 new=3 closed=1 open=27 total=1672 calls={'gecko': 5, 'dex': 5, 'errors': 0, '429': 0} 14.6s
+2026-12-03T12:50:35-0500 SIGNAL FULL-PASS/A QI 8TiMkgvsrat9tM2esko8zVTt99LZLpefUM4SnZaziXaQ mc=1977569 liq=158824 m5=75671 none_quant(all A volume/liquidity/price gates pass); catalyst=unverified(<10min X event not checked)
+2026-12-03T12:50:35-0500 RUN ok seen=112 new=1 closed=2 open=26 total=1673 calls={'gecko': 5, 'dex': 5, 'errors': 0, '429': 0} 14.6s
