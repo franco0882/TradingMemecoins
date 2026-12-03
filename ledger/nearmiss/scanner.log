@@ -1195,3 +1195,13 @@
 2026-12-02T11:05:34-0500 SIGNAL A-nearmiss/A Warren F48FcVZSX7yj17mN8ig4GQKY6gM4QK3gzRgxTrTegam4 mc=705308 liq=95189 m5=27487 vol5m<50k;catalyst=unverified
 2026-12-02T11:05:34-0500 SIGNAL B-shadow/B AICOIN 7cCDK5WV2qgdNgSeVhVnJSFeyD4EwyTJdh2nsNhMpump mc=70671 liq=18785 m5=21513 regime:B_paused_in_COLD;age_basis=pool
 2026-12-02T11:05:34-0500 RUN ok seen=118 new=6 closed=2 open=19 total=1649 calls={'gecko': 5, 'dex': 5, 'errors': 0, '429': 0} 14.6s
+2026-12-03T12:32:58-0500 SIGNAL B-shadow/B SQL B2hcnpjxy68KAmUqZW3ijHfcwmkgkW3i6iEmGZoG5y3x mc=85217 liq=21069 m5=23262 regime:B_paused_in_COLD;age_basis=pool
+2026-12-03T12:32:58-0500 SIGNAL R-band/R QBTC DkFDnFWQotBeCi5nGqg4S8D2xpYYCEY1hAJTXN4kpump mc=152607 liq=27121 m5=15221 mcap_outside_R_range_300k-5M(below);event_unconfirmed(research must verify novel event+catalyst tree)
+2026-12-03T12:32:58-0500 SIGNAL R-band/R LMEOW 5PHwxowi88MhRLtHcVvCHBDaQK1uJhRzarrVC2PXn9LG mc=132173 liq=32967 m5=6682 mcap_outside_R_range_300k-5M(below);event_unconfirmed(research must verify novel event+catalyst tree)
+2026-12-03T12:32:58-0500 SIGNAL R-band/R IBM BMKdM4yUxX12moFqVk195k7coMbaybd4RUKCUdm7D1Sk mc=131691 liq=98180 m5=3462 mcap_outside_R_range_300k-5M(below);event_unconfirmed(research must verify novel event+catalyst tree)
+2026-12-03T12:32:58-0500 SIGNAL R-band/R LMEOW 7y1ug8Sroy5pjCw1mLcAKDZ1CY38FKFf4Cfp8rjDpump mc=150046 liq=26568 m5=892 mcap_outside_R_range_300k-5M(below);event_unconfirmed(research must verify novel event+catalyst tree)
+2026-12-03T12:32:58-0500 SIGNAL R-band/R JOB 9Pq7aLAbhDG2tTnS22cm6kuysZVcZpLFE368HWuypump mc=5209654 liq=261567 m5=535 mcap_outside_R_range_300k-5M(above);event_unconfirmed(research must verify novel event+catalyst tree)
+2026-12-03T12:32:58-0500 SIGNAL R-band/R S-CLAUDIA BWabxsjy6CuB27AQ5F877XXnZjb2q6fwttMhezWjpump mc=116686 liq=25100 m5=521 mcap_outside_R_range_300k-5M(below);event_unconfirmed(research must verify novel event+catalyst tree)
+2026-12-03T12:32:58-0500 SIGNAL R-band/R QUBT QUBTAD8C9bMU9LvmMNgKPhrmBGbHvxpu6vfWQtThxxw mc=103709 liq=100479 m5=13 mcap_outside_R_range_300k-5M(below);event_unconfirmed(research must verify novel event+catalyst tree)
+2026-12-03T12:32:58-0500 SIGNAL R-band/R PASCAL 3Zday93LZu3JbmDBuJLrCF7VVDq6qb9v3PPEBMwUAdc2 mc=112461 liq=180153 m5=10 mcap_outside_R_range_300k-5M(below);event_unconfirmed(research must verify novel event+catalyst tree)
+2026-12-03T12:32:58-0500 RUN ok seen=118 new=9 closed=13 open=15 total=1658 calls={'gecko': 5, 'dex': 5, 'errors': 0, '429': 0} 14.6s
