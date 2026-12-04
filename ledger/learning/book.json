@@ -16,22 +16,23 @@
    "realized": 0.0,
    "done_tps": [],
    "stop": 0.00239660782615,
-   "peak": 0.002819538619,
+   "peak": 0.002877820153230414,
    "low": 0.002819538619,
    "trailing": false,
    "gap": 0,
-   "n": 0,
+   "n": 1,
    "trade_id": "L0161",
    "mint": "CM65K38bqGePYkNQBjGRRDYMhyxgh9xTQg2HPQTFpump",
    "symbol": "Pois",
    "strategy": "A-NEARMISS-V4",
    "entry_liq": 148938.0,
-   "pool": "3qCiZdvg6GeU9jr3f57het9FDVuKej4zv5ZeJhmDmpXL"
+   "pool": "3qCiZdvg6GeU9jr3f57het9FDVuKej4zv5ZeJhmDmpXL",
+   "rug_strikes": 0
   }
  ],
  "next_id": 162,
  "created_et": "2026-11-18T15:40:35-0500",
- "updated_et": "2026-12-04T04:20:35-0500",
+ "updated_et": "2026-12-04T04:25:35-0500",
  "open_count": 0,
  "open_ids": [],
  "bankroll_sol": 0.072679,
@@ -50,7 +51,7 @@
   "reentry_cooldown_h": 6
  },
  "watch_mode": "off",
- "last_run_t": 1796376035.032676,
+ "last_run_t": 1796376335.478116,
  "f_realized_pnl_sol": -0.229904,
  "f_bankroll_sol": 0.770096,
  "f_start_bankroll": 1.0,
@@ -68,7 +69,7 @@
   "clone_minlen": 4
  },
  "bandit": {
-  "updated_et": "2026-12-04T04:20:35-0500",
+  "updated_et": "2026-12-04T04:25:35-0500",
   "method": "thompson_gaussian_clean_net_pct",
   "min_share": 0.15,
   "min_cap": 3,
@@ -137,7 +138,7 @@
   "open_ids": [
    "L0161"
   ],
-  "unrealized_pnl_sol": -0.000666,
+  "unrealized_pnl_sol": -0.000206,
   "deployed_sol": 0.02219,
   "closed_total": 27,
   "trades_total": 28,
