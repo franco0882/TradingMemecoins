@@ -1236,3 +1236,8 @@
 2026-12-04T04:16:30-0500 SIGNAL R-band/R JOB 9Pq7aLAbhDG2tTnS22cm6kuysZVcZpLFE368HWuypump mc=5420607 liq=265933 m5=10108 mcap_outside_R_range_300k-5M(above);event_unconfirmed(research must verify novel event+catalyst tree)
 2026-12-04T04:16:30-0500 SIGNAL R-band/R ACT GJAFwWjJ3vnTsrQVabjBVK2TYB1YtRCQXRDfDgUnpump mc=7514821 liq=1043360 m5=5830 mcap_outside_R_range_300k-5M(above);event_unconfirmed(research must verify novel event+catalyst tree)
 2026-12-04T04:16:30-0500 RUN ok seen=122 new=11 closed=16 open=21 total=1684 calls={'gecko': 5, 'dex': 5, 'errors': 0, '429': 0} 14.6s
+2026-12-04T04:20:35-0500 SIGNAL FULL-PASS/A AFTERHOURS AhxByGUuQgLvexqbZ5FfqbFbfYBq3mtnv4W2CJm8gqNU mc=84092 liq=127461 m5=711075 none_quant(all A volume/liquidity/price gates pass); catalyst=unverified(<10min X event not checked)
+2026-12-04T04:20:35-0500 SIGNAL B-shadow/B AFTERHOURS AhxByGUuQgLvexqbZ5FfqbFbfYBq3mtnv4W2CJm8gqNU mc=84092 liq=127461 m5=711075 regime:B_paused_in_COLD;age_basis=pool
+2026-12-04T04:20:35-0500 SIGNAL R-band/R Pois 6i131rpfv9eq8cdBe1tkFkFt6FD5uDyUaab8E73xGx1k mc=201505 liq=33661 m5=73393 mcap_outside_R_range_300k-5M(below);event_unconfirmed(research must verify novel event+catalyst tree)
+2026-12-04T04:20:35-0500 SIGNAL A-nearmiss/A Pois CM65K38bqGePYkNQBjGRRDYMhyxgh9xTQg2HPQTFpump mc=2832657 liq=148938 m5=48966 vol5m<50k;catalyst=unverified
+2026-12-04T04:20:35-0500 RUN ok seen=112 new=4 closed=0 open=25 total=1688 calls={'gecko': 5, 'dex': 5, 'errors': 0, '429': 0} 14.6s
