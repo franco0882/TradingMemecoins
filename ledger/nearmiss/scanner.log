@@ -1276,3 +1276,7 @@
 2026-12-04T13:15:35-0500 SIGNAL B-shadow/B ANSEM 37BC5bxsejGPqLEuDhtLuGjzGiF2ZsmQeWhKVt8wpump mc=126585 liq=25177 m5=12428 regime:B_paused_in_COLD;age_basis=pool
 2026-12-04T13:15:35-0500 SIGNAL R-band/R ANSEM 37BC5bxsejGPqLEuDhtLuGjzGiF2ZsmQeWhKVt8wpump mc=126585 liq=25177 m5=12428 mcap_outside_R_range_300k-5M(below);event_unconfirmed(research must verify novel event+catalyst tree)
 2026-12-04T13:15:35-0500 RUN ok seen=120 new=2 closed=0 open=27 total=1718 calls={'gecko': 5, 'dex': 5, 'errors': 0, '429': 0} 14.6s
+2026-12-04T13:20:35-0500 SIGNAL FULL-PASS/A neet Ce2gx9KGXJ6C9Mp5b5x1sn9Mg87JwEbrQby4Zqo3pump mc=17911644 liq=1091608 m5=50322 none_quant(all A volume/liquidity/price gates pass); catalyst=unverified(<10min X event not checked)
+2026-12-04T13:20:35-0500 SIGNAL A-nearmiss/A Jesus 4nudep46jxo3zfFX17dtVGDSrw2PGGHuVioxXLbypump mc=999063 liq=75032 m5=49208 vol5m<50k;catalyst=unverified
+2026-12-04T13:20:35-0500 SIGNAL R-band/R CLAUDIA 2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM mc=8300009 liq=435342 m5=18135 mcap_outside_R_range_300k-5M(above);event_unconfirmed(research must verify novel event+catalyst tree)
+2026-12-04T13:20:35-0500 RUN ok seen=121 new=3 closed=1 open=29 total=1721 calls={'gecko': 5, 'dex': 5, 'errors': 0, '429': 0} 14.7s
