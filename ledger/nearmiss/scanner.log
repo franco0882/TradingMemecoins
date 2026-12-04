@@ -1273,3 +1273,6 @@
 2026-12-04T13:10:35-0500 SIGNAL B-shadow/B XIAO DVpwoMTV7teTwrBG1UiDcn8QBfGwuQ1ZaUdV2MNxFQ1a mc=94945 liq=166933 m5=455304 regime:B_paused_in_COLD;age_basis=pool
 2026-12-04T13:10:35-0500 SIGNAL R-band/R DAMIEN DH13TS4TWbiQfiFgdPQEKEo9QFH7jsegN58cyCfDpump mc=157192 liq=25896 m5=8595 mcap_outside_R_range_300k-5M(below);event_unconfirmed(research must verify novel event+catalyst tree)
 2026-12-04T13:10:35-0500 RUN ok seen=121 new=10 closed=0 open=25 total=1716 calls={'gecko': 5, 'dex': 5, 'errors': 0, '429': 0} 14.6s
+2026-12-04T13:15:35-0500 SIGNAL B-shadow/B ANSEM 37BC5bxsejGPqLEuDhtLuGjzGiF2ZsmQeWhKVt8wpump mc=126585 liq=25177 m5=12428 regime:B_paused_in_COLD;age_basis=pool
+2026-12-04T13:15:35-0500 SIGNAL R-band/R ANSEM 37BC5bxsejGPqLEuDhtLuGjzGiF2ZsmQeWhKVt8wpump mc=126585 liq=25177 m5=12428 mcap_outside_R_range_300k-5M(below);event_unconfirmed(research must verify novel event+catalyst tree)
+2026-12-04T13:15:35-0500 RUN ok seen=120 new=2 closed=0 open=27 total=1718 calls={'gecko': 5, 'dex': 5, 'errors': 0, '429': 0} 14.6s
