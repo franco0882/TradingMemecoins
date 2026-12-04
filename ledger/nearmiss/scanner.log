@@ -1245,3 +1245,12 @@
 2026-12-04T04:25:35-0500 SIGNAL R-band/R BLZ CcaUrVN1u48hnyqaCHB3rDBRk95BVgwyd5LiSr3xmuEr mc=102355 liq=170028 m5=379143 mcap_outside_R_range_300k-5M(below);event_unconfirmed(research must verify novel event+catalyst tree)
 2026-12-04T04:25:35-0500 SIGNAL R-band/R Pois 46vESzLw9XtjGWbif4Tryxb8GMEFcGFqDVYis9j1AiTM mc=101941 liq=23113 m5=19012 mcap_outside_R_range_300k-5M(below);event_unconfirmed(research must verify novel event+catalyst tree)
 2026-12-04T04:25:35-0500 RUN ok seen=111 new=3 closed=3 open=25 total=1691 calls={'gecko': 5, 'dex': 5, 'errors': 0, '429': 0} 14.6s
+2026-12-04T04:30:35-0500 SIGNAL FULL-PASS/A BLZ CcaUrVN1u48hnyqaCHB3rDBRk95BVgwyd5LiSr3xmuEr mc=104430 liq=173471 m5=576033 none_quant(all A volume/liquidity/price gates pass); catalyst=unverified(<10min X event not checked)
+2026-12-04T04:30:35-0500 SIGNAL FULL-PASS/A QRL BFgS3M1tzoFxPGqtBy2uEvBFNJz8khgjE5VJ3N32ddne mc=88703 liq=143243 m5=495623 none_quant(all A volume/liquidity/price gates pass); catalyst=unverified(<10min X event not checked)
+2026-12-04T04:30:35-0500 SIGNAL B-shadow/B BLZ CcaUrVN1u48hnyqaCHB3rDBRk95BVgwyd5LiSr3xmuEr mc=104430 liq=173471 m5=576033 regime:B_paused_in_COLD;age_basis=pool
+2026-12-04T04:30:35-0500 SIGNAL R-band/R MEEBO 998nsFRGNfby288zcKTcLt1iYNQoF5DnpbkiKFaALMGd mc=142123 liq=184109 m5=509164 mcap_outside_R_range_300k-5M(below);event_unconfirmed(research must verify novel event+catalyst tree)
+2026-12-04T04:30:35-0500 SIGNAL B-shadow/B QRL BFgS3M1tzoFxPGqtBy2uEvBFNJz8khgjE5VJ3N32ddne mc=88703 liq=143243 m5=495623 regime:B_paused_in_COLD;age_basis=pool
+2026-12-04T04:30:35-0500 SIGNAL B-shadow/B Pois 46vESzLw9XtjGWbif4Tryxb8GMEFcGFqDVYis9j1AiTM mc=124371 liq=25923 m5=29397 regime:B_paused_in_COLD;age_basis=pool
+2026-12-04T04:30:35-0500 SIGNAL A-nearmiss/A QRL 5KQYjAp6KojmT3nM7o4ZwtJHxCFSgS1zEVz7thomUk3m mc=29876 liq=40413 m5=26063 vol5m<50k;catalyst=unverified
+2026-12-04T04:30:35-0500 SIGNAL B-shadow/B QRL 5KQYjAp6KojmT3nM7o4ZwtJHxCFSgS1zEVz7thomUk3m mc=29876 liq=40413 m5=26063 regime:B_paused_in_COLD;age_basis=pool
+2026-12-04T04:30:35-0500 RUN ok seen=114 new=8 closed=4 open=29 total=1699 calls={'gecko': 5, 'dex': 5, 'errors': 0, '429': 0} 14.6s
