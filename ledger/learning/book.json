@@ -3,35 +3,10 @@
  "reserve": 0.05,
  "size_sol": 0.025,
  "realized_pnl_sol": -0.927321,
- "positions": [
-  {
-   "row_id": "L0160",
-   "lane": "A",
-   "entry": 0.002053147916,
-   "t0": 1796320235.5877795,
-   "exit": "TP30_S15_T30",
-   "size": 0.022354,
-   "explore": 0,
-   "rem": 1.0,
-   "realized": 0.0,
-   "done_tps": [],
-   "stop": 0.0017451757286,
-   "peak": 0.002053147916,
-   "low": 0.002053147916,
-   "trailing": false,
-   "gap": 0,
-   "n": 0,
-   "trade_id": "L0160",
-   "mint": "8TiMkgvsrat9tM2esko8zVTt99LZLpefUM4SnZaziXaQ",
-   "symbol": "QI",
-   "strategy": "A-FULLPASS-V4",
-   "entry_liq": 158824.0,
-   "pool": "cb4GFRgEitfu5qtxfRMiqzsaVPwgbD3HEor4cs2jFpn"
-  }
- ],
+ "positions": [],
  "next_id": 161,
  "created_et": "2026-11-18T15:40:35-0500",
- "updated_et": "2026-12-03T12:50:35-0500",
+ "updated_et": "2026-12-04T04:16:30-0500",
  "open_count": 0,
  "open_ids": [],
  "bankroll_sol": 0.072679,
@@ -50,7 +25,7 @@
   "reentry_cooldown_h": 6
  },
  "watch_mode": "off",
- "last_run_t": 1796320235.5877795,
+ "last_run_t": 1796375790.6516402,
  "f_realized_pnl_sol": -0.229904,
  "f_bankroll_sol": 0.770096,
  "f_start_bankroll": 1.0,
@@ -60,7 +35,7 @@
  "f_deployed_sol": 0.0,
  "f_closed_total": 39,
  "f_trades_total": 39,
- "open_count_total": 1,
+ "open_count_total": 0,
  "filter": {
   "liq_mcap_max": 0.5,
   "vol1h_liq_max": 20.0,
@@ -68,7 +43,7 @@
   "clone_minlen": 4
  },
  "bandit": {
-  "updated_et": "2026-12-03T12:50:35-0500",
+  "updated_et": "2026-12-04T04:16:30-0500",
   "method": "thompson_gaussian_clean_net_pct",
   "min_share": 0.15,
   "min_cap": 3,
@@ -77,48 +52,48 @@
     "n_clean": 11,
     "post_mean": -8.24,
     "post_sd": 6.93,
-    "p_best": 0.918,
-    "share": 0.793,
+    "p_best": 0.906,
+    "share": 0.784,
     "day_cap": 24
    },
    "A-NEARMISS": {
     "n_clean": 14,
     "post_mean": -24.02,
     "post_sd": 9.18,
-    "p_best": 0.082,
-    "share": 0.207,
+    "p_best": 0.094,
+    "share": 0.216,
     "day_cap": 6
    },
    "A-FULLPASS-F": {
     "n_clean": 5,
     "post_mean": -1.07,
     "post_sd": 9.45,
-    "p_best": 0.983,
-    "share": 0.838,
+    "p_best": 0.986,
+    "share": 0.84,
     "day_cap": 25
    },
    "A-NEARMISS-F": {
     "n_clean": 6,
     "post_mean": -35.09,
     "post_sd": 12.12,
-    "p_best": 0.017,
-    "share": 0.162,
+    "p_best": 0.015,
+    "share": 0.16,
     "day_cap": 5
    },
    "A-FULLPASS-V4": {
     "n_clean": 1,
     "post_mean": 9.0,
     "post_sd": 14.43,
-    "p_best": 0.636,
-    "share": 0.596,
+    "p_best": 0.628,
+    "share": 0.59,
     "day_cap": 18
    },
    "A-NEARMISS-V4": {
     "n_clean": 2,
     "post_mean": 0.46,
     "post_sd": 18.44,
-    "p_best": 0.363,
-    "share": 0.404,
+    "p_best": 0.372,
+    "share": 0.41,
     "day_cap": 12
    }
   }
@@ -128,18 +103,16 @@
  "x_start_bankroll": 1.0,
  "x_open_ids": [],
  "variants": {},
- "v4_realized_pnl_sol": -0.105838,
+ "v4_realized_pnl_sol": -0.112412,
  "v4": {
   "since_et": "2026-11-23T16:11:03-0500",
   "start_bankroll": 1.0,
-  "realized_pnl_sol": -0.105838,
-  "bankroll_sol": 0.894162,
-  "open_ids": [
-   "L0160"
-  ],
-  "unrealized_pnl_sol": -0.000671,
-  "deployed_sol": 0.022354,
-  "closed_total": 26,
+  "realized_pnl_sol": -0.112412,
+  "bankroll_sol": 0.887588,
+  "open_ids": [],
+  "unrealized_pnl_sol": 0,
+  "deployed_sol": 0,
+  "closed_total": 27,
   "trades_total": 27,
   "exit": "TP30_S15_T30",
   "min_age_h": 6.0,
