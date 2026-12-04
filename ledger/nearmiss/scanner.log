@@ -1280,3 +1280,5 @@
 2026-12-04T13:20:35-0500 SIGNAL A-nearmiss/A Jesus 4nudep46jxo3zfFX17dtVGDSrw2PGGHuVioxXLbypump mc=999063 liq=75032 m5=49208 vol5m<50k;catalyst=unverified
 2026-12-04T13:20:35-0500 SIGNAL R-band/R CLAUDIA 2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM mc=8300009 liq=435342 m5=18135 mcap_outside_R_range_300k-5M(above);event_unconfirmed(research must verify novel event+catalyst tree)
 2026-12-04T13:20:35-0500 RUN ok seen=121 new=3 closed=1 open=29 total=1721 calls={'gecko': 5, 'dex': 5, 'errors': 0, '429': 0} 14.7s
+2026-12-04T13:25:35-0500 SIGNAL R-band/R XIAO DVpwoMTV7teTwrBG1UiDcn8QBfGwuQ1ZaUdV2MNxFQ1a mc=100210 liq=175331 m5=413174 mcap_outside_R_range_300k-5M(below);event_unconfirmed(research must verify novel event+catalyst tree)
+2026-12-04T13:25:35-0500 RUN ok seen=121 new=1 closed=7 open=23 total=1722 calls={'gecko': 5, 'dex': 5, 'errors': 0, '429': 0} 14.6s
