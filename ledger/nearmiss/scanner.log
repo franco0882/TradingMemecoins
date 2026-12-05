@@ -1368,3 +1368,4 @@
 2026-12-05T18:30:34-0500 SIGNAL A-nearmiss/A EET 7KJsCRb37c3KagUw9tvRydXcKTXKpkQvPYgZEG51pump mc=116013 liq=23435 m5=32281 vol5m<50k;liq<30k;catalyst=unverified
 2026-12-05T18:30:34-0500 SIGNAL B-shadow/B EET 7KJsCRb37c3KagUw9tvRydXcKTXKpkQvPYgZEG51pump mc=116013 liq=23435 m5=32281 regime:B_paused_in_COLD;age_basis=pool
 2026-12-05T18:30:34-0500 RUN ok seen=122 new=4 closed=2 open=37 total=1790 calls={'gecko': 5, 'dex': 5, 'errors': 0, '429': 0} 14.5s
+2026-12-05T18:35:35-0500 RUN ok seen=123 new=0 closed=2 open=35 total=1790 calls={'gecko': 5, 'dex': 5, 'errors': 0, '429': 0} 14.7s
