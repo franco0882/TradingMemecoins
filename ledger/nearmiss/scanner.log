@@ -1338,3 +1338,6 @@
 2026-12-05T12:35:35-0500 SIGNAL R-band/R QUANTONK 2z2dXiCVk4e6Y7zE7bNZhTBQK66AsUF2SqXqVko9pump mc=155412 liq=24597 m5=4604 mcap_outside_R_range_300k-5M(below);event_unconfirmed(research must verify novel event+catalyst tree)
 2026-12-05T12:35:35-0500 RUN ok seen=107 new=3 closed=0 open=20 total=1764 calls={'gecko': 5, 'dex': 5, 'errors': 0, '429': 0} 14.7s
 2026-12-05T12:40:34-0500 RUN ok seen=106 new=0 closed=0 open=20 total=1764 calls={'gecko': 5, 'dex': 5, 'errors': 0, '429': 0} 14.6s
+2026-12-05T12:45:35-0500 SIGNAL B-shadow/B PERP Dsbamie6Ln8NwtcvH2GsBEwe1AicJX2RKSDeNRR5pump mc=102292 liq=19396 m5=13478 regime:B_paused_in_COLD;age_basis=pool
+2026-12-05T12:45:35-0500 SIGNAL R-band/R PERP Dsbamie6Ln8NwtcvH2GsBEwe1AicJX2RKSDeNRR5pump mc=102292 liq=19396 m5=13478 mcap_outside_R_range_300k-5M(below);event_unconfirmed(research must verify novel event+catalyst tree)
+2026-12-05T12:45:35-0500 RUN ok seen=104 new=2 closed=2 open=20 total=1766 calls={'gecko': 5, 'dex': 5, 'errors': 0, '429': 0} 14.6s

@@ -1,5 +1,5 @@
 {
- "updated_et": "2026-12-05T12:40:34-0500",
+ "updated_et": "2026-12-05T12:45:35-0500",
  "positions": [
   {
    "row_id": "NM1795028435-ERiM8N-R",
@@ -136,7 +136,7 @@
    "realized": 0.0,
    "tp_done": [],
    "stop_px": 0.0043758,
-   "peak": 0.009490301302207939,
+   "peak": 0.009527488922901648,
    "low": 0.007293,
    "trailing": false,
    "reached_10": true
@@ -164,38 +164,10 @@
    "realized": 0.0,
    "tp_done": [],
    "stop_px": 0.006243200000000001,
-   "peak": 0.009490301302207939,
+   "peak": 0.009527488922901648,
    "low": 0.007804,
    "trailing": false,
    "reached_10": true
-  },
-  {
-   "row_id": "NM1796491643-G7vQWu-A",
-   "lane": "A",
-   "entry": 0.050093950635518004,
-   "t0": 1796491643.8134103,
-   "rem": 1.0,
-   "realized": 0.0,
-   "tp_done": [],
-   "stop_px": 0.040075160508414406,
-   "peak": 0.050093950635518004,
-   "low": 0.04977742281130569,
-   "trailing": false,
-   "reached_10": false
-  },
-  {
-   "row_id": "NM1796491643-SPCXxc-A",
-   "lane": "A",
-   "entry": 131.2555939573027,
-   "t0": 1796491643.8134103,
-   "rem": 1.0,
-   "realized": 0.0,
-   "tp_done": [],
-   "stop_px": 105.00447516584217,
-   "peak": 131.94310444245306,
-   "low": 131.2555939573027,
-   "trailing": false,
-   "reached_10": false
   },
   {
    "row_id": "NM1796491643-Dfh5Dz-R",
@@ -220,7 +192,7 @@
    "realized": 0.0,
    "tp_done": [],
    "stop_px": 0.005689324885952356,
-   "peak": 0.009490301302207939,
+   "peak": 0.009527488922901648,
    "low": 0.009352920177329534,
    "trailing": false,
    "reached_10": false
@@ -277,7 +249,35 @@
    "tp_done": [],
    "stop_px": 9.324000000000001e-05,
    "peak": 0.0001565,
-   "low": 0.0001554,
+   "low": 0.0001369,
+   "trailing": false,
+   "reached_10": false
+  },
+  {
+   "row_id": "NM1796492735-Dsbami-B",
+   "lane": "B",
+   "entry": 0.0001023,
+   "t0": 1796492735.3350728,
+   "rem": 1.0,
+   "realized": 0.0,
+   "tp_done": [],
+   "stop_px": 7.161e-05,
+   "peak": 0.0001023,
+   "low": 0.0001023,
+   "trailing": false,
+   "reached_10": false
+  },
+  {
+   "row_id": "NM1796492735-Dsbami-R",
+   "lane": "R",
+   "entry": 0.0001023,
+   "t0": 1796492735.3350728,
+   "rem": 1.0,
+   "realized": 0.0,
+   "tp_done": [],
+   "stop_px": 6.138e-05,
+   "peak": 0.0001023,
+   "low": 0.0001023,
    "trailing": false,
    "reached_10": false
   }
