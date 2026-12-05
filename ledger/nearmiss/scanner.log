@@ -1290,3 +1290,5 @@
 2026-12-04T19:55:35-0500 SIGNAL R-band/R ACT GJAFwWjJ3vnTsrQVabjBVK2TYB1YtRCQXRDfDgUnpump mc=6915770 liq=923961 m5=13615 mcap_outside_R_range_300k-5M(above);event_unconfirmed(research must verify novel event+catalyst tree)
 2026-12-04T19:55:35-0500 SIGNAL B-shadow/B Tom 3RgEEW3pRicrCPXLw27KWJBzhr11Bg7eWaDZqU42pump mc=63025 liq=15134 m5=10086 regime:B_paused_in_COLD;age_basis=pool
 2026-12-04T19:55:35-0500 RUN ok seen=123 new=3 closed=0 open=17 total=1728 calls={'gecko': 5, 'dex': 5, 'errors': 0, '429': 0} 14.9s
+2026-12-04T20:00:34-0500 SIGNAL R-band/R pippin Dfh5DzRgSvvCFDoYc2ciTkMrbDfRKybA4SoFbPmApump mc=9123776 liq=2133101 m5=2713 mcap_outside_R_range_300k-5M(above);event_unconfirmed(research must verify novel event+catalyst tree)
+2026-12-04T20:00:35-0500 RUN ok seen=124 new=1 closed=0 open=18 total=1729 calls={'gecko': 5, 'dex': 5, 'errors': 0, '429': 0} 14.9s

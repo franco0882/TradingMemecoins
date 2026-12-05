@@ -17,10 +17,10 @@
    "done_tps": [],
    "stop": 111.34545224499999,
    "peak": 130.9946497,
-   "low": 130.48601335506444,
+   "low": 130.09669237458434,
    "trailing": false,
    "gap": 0,
-   "n": 1,
+   "n": 2,
    "trade_id": "L0163",
    "mint": "SPCXxcqXj6e5dJDVNovHN8744zkbhM2bYudU45BimGb",
    "symbol": "SPCX",
@@ -32,7 +32,7 @@
  ],
  "next_id": 164,
  "created_et": "2026-11-18T15:40:35-0500",
- "updated_et": "2026-12-04T19:55:35-0500",
+ "updated_et": "2026-12-04T20:00:34-0500",
  "open_count": 0,
  "open_ids": [],
  "bankroll_sol": 0.072679,
@@ -51,7 +51,7 @@
   "reentry_cooldown_h": 6
  },
  "watch_mode": "off",
- "last_run_t": 1796432135.4593043,
+ "last_run_t": 1796432434.9826097,
  "f_realized_pnl_sol": -0.229904,
  "f_bankroll_sol": 0.770096,
  "f_start_bankroll": 1.0,
@@ -69,7 +69,7 @@
   "clone_minlen": 4
  },
  "bandit": {
-  "updated_et": "2026-12-04T19:55:35-0500",
+  "updated_et": "2026-12-04T20:00:34-0500",
   "method": "thompson_gaussian_clean_net_pct",
   "min_share": 0.15,
   "min_cap": 3,
@@ -138,7 +138,7 @@
   "open_ids": [
    "L0163"
   ],
-  "unrealized_pnl_sol": -0.000746,
+  "unrealized_pnl_sol": -0.000812,
   "deployed_sol": 0.022007,
   "closed_total": 29,
   "trades_total": 30,
