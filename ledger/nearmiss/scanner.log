@@ -1331,3 +1331,5 @@
 2026-12-05T12:27:23-0500 SIGNAL R-band/R pippin Dfh5DzRgSvvCFDoYc2ciTkMrbDfRKybA4SoFbPmApump mc=9102493 liq=2143551 m5=2169 mcap_outside_R_range_300k-5M(above);event_unconfirmed(research must verify novel event+catalyst tree)
 2026-12-05T12:27:23-0500 SIGNAL R-band/R ACT GJAFwWjJ3vnTsrQVabjBVK2TYB1YtRCQXRDfDgUnpump mc=8977048 liq=1056865 m5=1631 mcap_outside_R_range_300k-5M(above);event_unconfirmed(research must verify novel event+catalyst tree)
 2026-12-05T12:27:23-0500 RUN ok seen=113 new=6 closed=22 open=18 total=1760 calls={'gecko': 5, 'dex': 5, 'errors': 0, '429': 0} 14.7s
+2026-12-05T12:30:35-0500 SIGNAL R-band/R FEPE 5pw5jABqGauY2eM34yij1UxvX2r1HGtkqyWRuZF9pump mc=267867 liq=32681 m5=3363 mcap_outside_R_range_300k-5M(below);event_unconfirmed(research must verify novel event+catalyst tree)
+2026-12-05T12:30:35-0500 RUN ok seen=107 new=1 closed=2 open=17 total=1761 calls={'gecko': 5, 'dex': 5, 'errors': 0, '429': 0} 14.8s
