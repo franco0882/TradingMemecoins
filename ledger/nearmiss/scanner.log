@@ -1286,3 +1286,7 @@
 2026-12-04T19:53:18-0500 SIGNAL A-nearmiss/A SPCX SPCXxcqXj6e5dJDVNovHN8744zkbhM2bYudU45BimGb mc=14447787 liq=2384979 m5=44958 vol5m<50k;catalyst=unverified
 2026-12-04T19:53:18-0500 SIGNAL R-band/R swarms 74SBV4zDXxTRgv1pEMoECskKBkZHc2yGPnc7GYVepump mc=5239003 liq=909731 m5=225 mcap_outside_R_range_300k-5M(above);event_unconfirmed(research must verify novel event+catalyst tree)
 2026-12-04T19:53:18-0500 RUN ok seen=130 new=3 closed=12 open=14 total=1725 calls={'gecko': 5, 'dex': 5, 'errors': 0, '429': 0} 14.5s
+2026-12-04T19:55:35-0500 SIGNAL FULL-PASS/A SPCX SPCXxcqXj6e5dJDVNovHN8744zkbhM2bYudU45BimGb mc=14407284 liq=2379861 m5=51332 none_quant(all A volume/liquidity/price gates pass); catalyst=unverified(<10min X event not checked)
+2026-12-04T19:55:35-0500 SIGNAL R-band/R ACT GJAFwWjJ3vnTsrQVabjBVK2TYB1YtRCQXRDfDgUnpump mc=6915770 liq=923961 m5=13615 mcap_outside_R_range_300k-5M(above);event_unconfirmed(research must verify novel event+catalyst tree)
+2026-12-04T19:55:35-0500 SIGNAL B-shadow/B Tom 3RgEEW3pRicrCPXLw27KWJBzhr11Bg7eWaDZqU42pump mc=63025 liq=15134 m5=10086 regime:B_paused_in_COLD;age_basis=pool
+2026-12-04T19:55:35-0500 RUN ok seen=123 new=3 closed=0 open=17 total=1728 calls={'gecko': 5, 'dex': 5, 'errors': 0, '429': 0} 14.9s
