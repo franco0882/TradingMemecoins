@@ -1431,3 +1431,7 @@
 2026-12-06T16:30:34-0500 SIGNAL B-shadow/B QRL KTscXHsEQHaRMGcgGuVr79pGugq6B7hCMsnSMJmiis3 mc=59381 liq=103203 m5=240264 regime:B_paused_in_COLD;age_basis=pool
 2026-12-06T16:30:34-0500 SIGNAL B-shadow/B Houseshare G5bAWEGsnzi2Vqr8y7fcd16L8N8k1dJUvxVXPT8e7mXN mc=35101 liq=28260 m5=40826 regime:B_paused_in_COLD;age_basis=pool
 2026-12-06T16:30:34-0500 RUN ok seen=135 new=10 closed=2 open=41 total=1839 calls={'gecko': 5, 'dex': 5, 'errors': 0, '429': 0} 14.6s
+2026-12-06T16:35:35-0500 SIGNAL R-band/R USBITCOIN Djwu5WsiWnCs5YNJnvWJU4KDBarhw9opvHEgsNrtGnw2 mc=102206 liq=157290 m5=519111 mcap_outside_R_range_300k-5M(below);event_unconfirmed(research must verify novel event+catalyst tree)
+2026-12-06T16:35:35-0500 SIGNAL A-nearmiss/A qrBTC DfXxGVgxPz2gLP4cya65bLNRVC2WSBXsGCeRYYiDpump mc=968732 liq=70330 m5=32840 vol5m<50k;catalyst=unverified
+2026-12-06T16:35:35-0500 SIGNAL R-band/R NYSE FZn8YubMe7q8GKQGB4SKr4gPxYczi2v7asu4sxnWpump mc=107300 liq=21871 m5=6382 mcap_outside_R_range_300k-5M(below);event_unconfirmed(research must verify novel event+catalyst tree)
+2026-12-06T16:35:35-0500 RUN ok seen=133 new=3 closed=3 open=41 total=1842 calls={'gecko': 5, 'dex': 5, 'errors': 0, '429': 0} 14.5s
