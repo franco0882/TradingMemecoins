@@ -1379,3 +1379,4 @@
 2026-12-05T23:10:16-0500 SIGNAL R-band/R RBLX RBLXDGRD64AtRamHMFVcjqne3Ar7NLWtFtYNtsrf1cE mc=181669 liq=106267 m5=2213 mcap_outside_R_range_300k-5M(below);event_unconfirmed(research must verify novel event+catalyst tree)
 2026-12-05T23:10:16-0500 SIGNAL R-band/R ACT GJAFwWjJ3vnTsrQVabjBVK2TYB1YtRCQXRDfDgUnpump mc=9589364 liq=1116692 m5=1957 mcap_outside_R_range_300k-5M(above);event_unconfirmed(research must verify novel event+catalyst tree)
 2026-12-05T23:10:16-0500 RUN ok seen=132 new=6 closed=25 open=17 total=1798 calls={'gecko': 5, 'dex': 5, 'errors': 0, '429': 0} 14.8s
+2026-12-05T23:15:35-0500 RUN ok seen=123 new=0 closed=0 open=17 total=1798 calls={'gecko': 5, 'dex': 5, 'errors': 0, '429': 0} 14.6s
