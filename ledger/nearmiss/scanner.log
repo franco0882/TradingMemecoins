@@ -1386,3 +1386,8 @@
 2026-12-05T23:25:35-0500 SIGNAL FULL-PASS/A Blep 1zN8MwDMy5vCxYrMRPThJ7u1KhY7v7J5CJbYaB5LrZc mc=105779 liq=179259 m5=491098 none_quant(all A volume/liquidity/price gates pass); catalyst=unverified(<10min X event not checked)
 2026-12-05T23:25:35-0500 SIGNAL B-shadow/B Blep 1zN8MwDMy5vCxYrMRPThJ7u1KhY7v7J5CJbYaB5LrZc mc=105779 liq=179259 m5=491098 regime:B_paused_in_COLD;age_basis=pool
 2026-12-05T23:25:35-0500 RUN ok seen=125 new=2 closed=0 open=20 total=1802 calls={'gecko': 5, 'dex': 5, 'errors': 0, '429': 0} 14.6s
+2026-12-06T08:22:17-0500 SIGNAL R-band/R MOTES 93pAajAZPK5qYC5SvwKcb2uJ7xEm8p2cW6VmAyy2VqYr mc=100737 liq=133930 m5=145943 mcap_outside_R_range_300k-5M(below);event_unconfirmed(research must verify novel event+catalyst tree)
+2026-12-06T08:22:17-0500 SIGNAL R-band/R Blip 2V1VcRwbu9qpdfApnZ8iMwX8dTjZJK8eRy55jR5Upump mc=235302 liq=40091 m5=27562 mcap_outside_R_range_300k-5M(below);event_unconfirmed(research must verify novel event+catalyst tree)
+2026-12-06T08:22:17-0500 SIGNAL R-band/R AVA DKu9kykSfbN5LBfFXtNNDPaX35o4Fv6vJ9FKk7pZpump mc=8948749 liq=1003553 m5=3392 mcap_outside_R_range_300k-5M(above);event_unconfirmed(research must verify novel event+catalyst tree)
+2026-12-06T08:22:17-0500 SIGNAL R-band/R pippin Dfh5DzRgSvvCFDoYc2ciTkMrbDfRKybA4SoFbPmApump mc=9526457 liq=2275041 m5=1939 mcap_outside_R_range_300k-5M(above);event_unconfirmed(research must verify novel event+catalyst tree)
+2026-12-06T08:22:17-0500 RUN ok seen=113 new=4 closed=5 open=19 total=1806 calls={'gecko': 5, 'dex': 5, 'errors': 0, '429': 0} 14.7s
