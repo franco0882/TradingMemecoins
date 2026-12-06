@@ -1420,3 +1420,14 @@
 2026-12-06T16:25:34-0500 SIGNAL R-band/R MEMESTONK CqsfiKuJmC3TFFgM4uN3frQ6cphP2TMP5yXUbHpipump mc=282218 liq=49919 m5=6259 mcap_outside_R_range_300k-5M(below);event_unconfirmed(research must verify novel event+catalyst tree)
 2026-12-06T16:25:34-0500 SIGNAL R-band/R MRVL MRVLSjkR2ceUBukujaD3xCyHP1H3B2SzpsNTZF546jo mc=193147 liq=63055 m5=170 mcap_outside_R_range_300k-5M(below);event_unconfirmed(research must verify novel event+catalyst tree)
 2026-12-06T16:25:34-0500 RUN ok seen=132 new=3 closed=0 open=33 total=1829 calls={'gecko': 5, 'dex': 5, 'errors': 0, '429': 0} 14.5s
+2026-12-06T16:30:34-0500 SIGNAL FULL-PASS/A QRL 8dw2dqFVrurgDq3xiVT6uoZzJuGLqxVLBHMbjFgeRHGD mc=55727 liq=82864 m5=596819 none_quant(all A volume/liquidity/price gates pass); catalyst=unverified(<10min X event not checked)
+2026-12-06T16:30:34-0500 SIGNAL FULL-PASS/A LAURA DXmvYMAbsjaCwjV8DiWmtsajk7G5ysBMjoDSqs5imLy mc=63418 liq=110614 m5=546111 none_quant(all A volume/liquidity/price gates pass); catalyst=unverified(<10min X event not checked)
+2026-12-06T16:30:34-0500 SIGNAL FULL-PASS/A LILPEPE F2v8kGRK1pCQRJ5pT1ggLrrMiXrVXpKxzRXSvynDRiNT mc=69565 liq=119380 m5=459952 none_quant(all A volume/liquidity/price gates pass); catalyst=unverified(<10min X event not checked)
+2026-12-06T16:30:34-0500 SIGNAL FULL-PASS/A QRL KTscXHsEQHaRMGcgGuVr79pGugq6B7hCMsnSMJmiis3 mc=59381 liq=103203 m5=240264 none_quant(all A volume/liquidity/price gates pass); catalyst=unverified(<10min X event not checked)
+2026-12-06T16:30:34-0500 SIGNAL FULL-PASS/A LAURA 3D4uB96U3ieoC6VcscDDSq1LmikkgsiRqujfNYvhpump mc=268565 liq=45628 m5=50077 none_quant(all A volume/liquidity/price gates pass); catalyst=unverified(<10min X event not checked)
+2026-12-06T16:30:34-0500 SIGNAL B-shadow/B QRL 8dw2dqFVrurgDq3xiVT6uoZzJuGLqxVLBHMbjFgeRHGD mc=55727 liq=82864 m5=596819 regime:B_paused_in_COLD;age_basis=pool
+2026-12-06T16:30:34-0500 SIGNAL B-shadow/B LAURA DXmvYMAbsjaCwjV8DiWmtsajk7G5ysBMjoDSqs5imLy mc=63418 liq=110614 m5=546111 regime:B_paused_in_COLD;age_basis=pool
+2026-12-06T16:30:34-0500 SIGNAL B-shadow/B LILPEPE F2v8kGRK1pCQRJ5pT1ggLrrMiXrVXpKxzRXSvynDRiNT mc=69565 liq=119380 m5=459952 regime:B_paused_in_COLD;age_basis=pool
+2026-12-06T16:30:34-0500 SIGNAL B-shadow/B QRL KTscXHsEQHaRMGcgGuVr79pGugq6B7hCMsnSMJmiis3 mc=59381 liq=103203 m5=240264 regime:B_paused_in_COLD;age_basis=pool
+2026-12-06T16:30:34-0500 SIGNAL B-shadow/B Houseshare G5bAWEGsnzi2Vqr8y7fcd16L8N8k1dJUvxVXPT8e7mXN mc=35101 liq=28260 m5=40826 regime:B_paused_in_COLD;age_basis=pool
+2026-12-06T16:30:34-0500 RUN ok seen=135 new=10 closed=2 open=41 total=1839 calls={'gecko': 5, 'dex': 5, 'errors': 0, '429': 0} 14.6s
