@@ -1435,3 +1435,5 @@
 2026-12-06T16:35:35-0500 SIGNAL A-nearmiss/A qrBTC DfXxGVgxPz2gLP4cya65bLNRVC2WSBXsGCeRYYiDpump mc=968732 liq=70330 m5=32840 vol5m<50k;catalyst=unverified
 2026-12-06T16:35:35-0500 SIGNAL R-band/R NYSE FZn8YubMe7q8GKQGB4SKr4gPxYczi2v7asu4sxnWpump mc=107300 liq=21871 m5=6382 mcap_outside_R_range_300k-5M(below);event_unconfirmed(research must verify novel event+catalyst tree)
 2026-12-06T16:35:35-0500 RUN ok seen=133 new=3 closed=3 open=41 total=1842 calls={'gecko': 5, 'dex': 5, 'errors': 0, '429': 0} 14.5s
+2026-12-06T16:40:35-0500 SIGNAL B-shadow/B LAURA BdmzKT8rNZeJUEeAPZyVKvzheyr5HkkZrA15PLUsETCH mc=83861 liq=23681 m5=12708 regime:B_paused_in_COLD;age_basis=pool
+2026-12-06T16:40:35-0500 RUN ok seen=130 new=1 closed=3 open=39 total=1843 calls={'gecko': 5, 'dex': 5, 'errors': 0, '429': 0} 14.7s
