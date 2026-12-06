@@ -1380,3 +1380,6 @@
 2026-12-05T23:10:16-0500 SIGNAL R-band/R ACT GJAFwWjJ3vnTsrQVabjBVK2TYB1YtRCQXRDfDgUnpump mc=9589364 liq=1116692 m5=1957 mcap_outside_R_range_300k-5M(above);event_unconfirmed(research must verify novel event+catalyst tree)
 2026-12-05T23:10:16-0500 RUN ok seen=132 new=6 closed=25 open=17 total=1798 calls={'gecko': 5, 'dex': 5, 'errors': 0, '429': 0} 14.8s
 2026-12-05T23:15:35-0500 RUN ok seen=123 new=0 closed=0 open=17 total=1798 calls={'gecko': 5, 'dex': 5, 'errors': 0, '429': 0} 14.6s
+2026-12-05T23:20:35-0500 SIGNAL A-nearmiss/A MEMESTONK CqsfiKuJmC3TFFgM4uN3frQ6cphP2TMP5yXUbHpipump mc=2974535 liq=119438 m5=48409 vol5m<50k;catalyst=unverified
+2026-12-05T23:20:35-0500 SIGNAL R-band/R TENDIES 7xJyitSgMkx9uM9Wxsc5bukhXaeRah7W4LwkL3nWkbH5 mc=294425 liq=34695 m5=3905 mcap_outside_R_range_300k-5M(below);event_unconfirmed(research must verify novel event+catalyst tree)
+2026-12-05T23:20:35-0500 RUN ok seen=125 new=2 closed=1 open=18 total=1800 calls={'gecko': 5, 'dex': 5, 'errors': 0, '429': 0} 14.6s
