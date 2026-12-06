@@ -1397,3 +1397,6 @@
 2026-12-06T08:30:36-0500 RUN ok seen=115 new=1 closed=1 open=20 total=1808 calls={'gecko': 5, 'dex': 5, 'errors': 0, '429': 0} 14.7s
 2026-12-06T08:35:35-0500 SIGNAL FULL-PASS/A QTC 6DAMZWdk54gYpQj5zcfGJx7WFB7WdS4jPeCr4qmVFJjy mc=1272868 liq=129558 m5=308694 none_quant(all A volume/liquidity/price gates pass); catalyst=unverified(<10min X event not checked)
 2026-12-06T08:35:35-0500 RUN ok seen=113 new=1 closed=0 open=21 total=1809 calls={'gecko': 5, 'dex': 5, 'errors': 0, '429': 0} 14.9s
+2026-12-06T08:40:35-0500 SIGNAL FULL-PASS/A Blip 2V1VcRwbu9qpdfApnZ8iMwX8dTjZJK8eRy55jR5Upump mc=136336 liq=31911 m5=106013 none_quant(all A volume/liquidity/price gates pass); catalyst=unverified(<10min X event not checked)
+2026-12-06T08:40:35-0500 SIGNAL B-shadow/B Blip 2V1VcRwbu9qpdfApnZ8iMwX8dTjZJK8eRy55jR5Upump mc=136336 liq=31911 m5=106013 regime:B_paused_in_COLD;age_basis=pool
+2026-12-06T08:40:35-0500 RUN ok seen=115 new=2 closed=1 open=22 total=1811 calls={'gecko': 5, 'dex': 5, 'errors': 0, '429': 0} 14.7s
