@@ -1485,3 +1485,7 @@
 2026-12-07T07:20:36-0500 SIGNAL B-shadow/B AINEX 2dwwKGBMPemsnUaAgxVcf9EFosp5c7uAFDyi1jAaB57o mc=96514 liq=161190 m5=514146 regime:B_paused_in_COLD;age_basis=pool
 2026-12-07T07:20:36-0500 SIGNAL B-shadow/B ICE 3BtV6woZEkPPP8XMF5kfkqDHF7pFrKcHKu2hZjUNxbb7 mc=20315 liq=33600 m5=12266 regime:B_paused_in_COLD;age_basis=pool
 2026-12-07T07:20:36-0500 RUN ok seen=120 new=5 closed=2 open=25 total=1882 calls={'gecko': 5, 'dex': 5, 'errors': 0, '429': 0} 15.4s
+2026-12-07T07:25:35-0500 SIGNAL FULL-PASS/A TESLASI 2goU2WFBJ5WjKv5gPjMDMQzvz3nkkERS5ZPaKZmcr1ug mc=108393 liq=175717 m5=83164 none_quant(all A volume/liquidity/price gates pass); catalyst=unverified(<10min X event not checked)
+2026-12-07T07:25:35-0500 SIGNAL FULL-PASS/A SPCX SPCXxcqXj6e5dJDVNovHN8744zkbhM2bYudU45BimGb mc=14245605 liq=2323381 m5=52318 none_quant(all A volume/liquidity/price gates pass); catalyst=unverified(<10min X event not checked)
+2026-12-07T07:25:35-0500 SIGNAL B-shadow/B ELSA DjENPp7LWnedxg5U9CoZDavWSyUBSjHEKqMQHnQocUhu mc=21775 liq=33504 m5=23075 regime:B_paused_in_COLD;age_basis=pool
+2026-12-07T07:25:35-0500 RUN ok seen=120 new=3 closed=1 open=27 total=1885 calls={'gecko': 5, 'dex': 5, 'errors': 0, '429': 0} 14.7s
