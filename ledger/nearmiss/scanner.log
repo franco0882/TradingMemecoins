@@ -1453,3 +1453,6 @@
 2026-12-06T21:45:35-0500 SIGNAL B-shadow/B BITCOINER CKwQRjstPx26hpUQ4smZHAPziNTemFERyMq5qiwhpump mc=70519 liq=17626 m5=38735 regime:B_paused_in_COLD;age_basis=pool
 2026-12-06T21:45:35-0500 RUN ok seen=119 new=2 closed=4 open=25 total=1856 calls={'gecko': 5, 'dex': 5, 'errors': 0, '429': 0} 14.9s
 2026-12-06T21:50:35-0500 RUN ok seen=120 new=0 closed=0 open=25 total=1856 calls={'gecko': 5, 'dex': 5, 'errors': 0, '429': 0} 14.6s
+2026-12-06T21:55:35-0500 SIGNAL FULL-PASS/A QBTC FgfJudkg9oJJLxCN2Pu4jBvbBk9ndQcTxJuLrJ61NoX mc=44970 liq=79279 m5=190344 none_quant(all A volume/liquidity/price gates pass); catalyst=unverified(<10min X event not checked)
+2026-12-06T21:55:35-0500 SIGNAL B-shadow/B QBTC FgfJudkg9oJJLxCN2Pu4jBvbBk9ndQcTxJuLrJ61NoX mc=44970 liq=79279 m5=190344 regime:B_paused_in_COLD;age_basis=pool
+2026-12-06T21:55:35-0500 RUN ok seen=121 new=2 closed=4 open=23 total=1858 calls={'gecko': 5, 'dex': 5, 'errors': 0, '429': 0} 14.6s
