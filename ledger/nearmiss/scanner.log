@@ -1475,3 +1475,7 @@
 2026-12-07T07:10:35-0500 SIGNAL FULL-PASS/A QRL F4Ji4ZVMTUAX85W3gxxW4D2rzX1AbYgiT24bb4fiLsdN mc=246657 liq=88230 m5=121801 none_quant(all A volume/liquidity/price gates pass); catalyst=unverified(<10min X event not checked)
 2026-12-07T07:10:35-0500 SIGNAL B-shadow/B Grok Uni DCJnFyRuJybqHc95J6nwswfEcfoJQqrWAUWjB4iPTujv mc=73676 liq=121122 m5=513518 regime:B_paused_in_COLD;age_basis=pool
 2026-12-07T07:10:35-0500 RUN ok seen=121 new=3 closed=2 open=25 total=1874 calls={'gecko': 5, 'dex': 5, 'errors': 0, '429': 0} 14.9s
+2026-12-07T07:15:35-0500 SIGNAL FULL-PASS/A QBTC FBAwxRshtMBrDck8xZB8hqnkJzKp8Fi72kxxLC7PUyEk mc=321433 liq=99414 m5=343435 none_quant(all A volume/liquidity/price gates pass); catalyst=unverified(<10min X event not checked)
+2026-12-07T07:15:35-0500 SIGNAL R-band/R GYAT 91Nq6nJzGHPBoTxP4XxwxXmo3z8WnUrkdjr8XXN3pump mc=101795 liq=21106 m5=50799 mcap_outside_R_range_300k-5M(below);event_unconfirmed(research must verify novel event+catalyst tree)
+2026-12-07T07:15:35-0500 SIGNAL B-shadow/B VANTYX GEM61n7uV7LmATKjooQvD656gHbzYwCYpFnw9YfnzAFk mc=31210 liq=36025 m5=14465 regime:B_paused_in_COLD;age_basis=pool
+2026-12-07T07:15:35-0500 RUN ok seen=120 new=3 closed=6 open=22 total=1877 calls={'gecko': 5, 'dex': 5, 'errors': 0, '429': 0} 14.6s
