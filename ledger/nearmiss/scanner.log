@@ -1456,3 +1456,7 @@
 2026-12-06T21:55:35-0500 SIGNAL FULL-PASS/A QBTC FgfJudkg9oJJLxCN2Pu4jBvbBk9ndQcTxJuLrJ61NoX mc=44970 liq=79279 m5=190344 none_quant(all A volume/liquidity/price gates pass); catalyst=unverified(<10min X event not checked)
 2026-12-06T21:55:35-0500 SIGNAL B-shadow/B QBTC FgfJudkg9oJJLxCN2Pu4jBvbBk9ndQcTxJuLrJ61NoX mc=44970 liq=79279 m5=190344 regime:B_paused_in_COLD;age_basis=pool
 2026-12-06T21:55:35-0500 RUN ok seen=121 new=2 closed=4 open=23 total=1858 calls={'gecko': 5, 'dex': 5, 'errors': 0, '429': 0} 14.6s
+2026-12-06T22:00:35-0500 SIGNAL FULL-PASS/A LAURA GtqiyfddaRcBEmnfyBjxoJfiMkrQuqU8qoCPsnXLao2Z mc=113293 liq=186109 m5=179626 none_quant(all A volume/liquidity/price gates pass); catalyst=unverified(<10min X event not checked)
+2026-12-06T22:00:35-0500 SIGNAL B-shadow/B LAURA GtqiyfddaRcBEmnfyBjxoJfiMkrQuqU8qoCPsnXLao2Z mc=113293 liq=186109 m5=179626 regime:B_paused_in_COLD;age_basis=pool
+2026-12-06T22:00:35-0500 SIGNAL R-band/R BITCOINER BvWYdGyeukF5B3hmiscENruTBfHXqrGfYKTYySJngzyc mc=137910 liq=20790 m5=109457 mcap_outside_R_range_300k-5M(below);event_unconfirmed(research must verify novel event+catalyst tree)
+2026-12-06T22:00:35-0500 RUN ok seen=119 new=3 closed=2 open=24 total=1861 calls={'gecko': 5, 'dex': 5, 'errors': 0, '429': 0} 14.6s
