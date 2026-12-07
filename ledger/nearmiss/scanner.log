@@ -1449,3 +1449,6 @@
 2026-12-06T21:41:57-0500 SIGNAL R-band/R LAURA HaPNBJRytrx27CxZAppiFPbP5JAHzSXHAXfiHKhhpump mc=5323360 liq=158260 m5=26518 mcap_outside_R_range_300k-5M(above);event_unconfirmed(research must verify novel event+catalyst tree)
 2026-12-06T21:41:57-0500 SIGNAL R-band/R Satoshi Dg4VzLyJzKvXfbqYmPd9CEPsEMWtMWwyYJUJUKVNkLvy mc=236832 liq=42431 m5=9145 mcap_outside_R_range_300k-5M(below);event_unconfirmed(research must verify novel event+catalyst tree)
 2026-12-06T21:41:57-0500 RUN ok seen=128 new=11 closed=23 open=27 total=1854 calls={'gecko': 5, 'dex': 5, 'errors': 0, '429': 0} 14.7s
+2026-12-06T21:45:35-0500 SIGNAL A-nearmiss/A BITCOINER CKwQRjstPx26hpUQ4smZHAPziNTemFERyMq5qiwhpump mc=70519 liq=17626 m5=38735 vol5m<50k;liq<30k;catalyst=unverified
+2026-12-06T21:45:35-0500 SIGNAL B-shadow/B BITCOINER CKwQRjstPx26hpUQ4smZHAPziNTemFERyMq5qiwhpump mc=70519 liq=17626 m5=38735 regime:B_paused_in_COLD;age_basis=pool
+2026-12-06T21:45:35-0500 RUN ok seen=119 new=2 closed=4 open=25 total=1856 calls={'gecko': 5, 'dex': 5, 'errors': 0, '429': 0} 14.9s
