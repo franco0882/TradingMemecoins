@@ -1452,3 +1452,4 @@
 2026-12-06T21:45:35-0500 SIGNAL A-nearmiss/A BITCOINER CKwQRjstPx26hpUQ4smZHAPziNTemFERyMq5qiwhpump mc=70519 liq=17626 m5=38735 vol5m<50k;liq<30k;catalyst=unverified
 2026-12-06T21:45:35-0500 SIGNAL B-shadow/B BITCOINER CKwQRjstPx26hpUQ4smZHAPziNTemFERyMq5qiwhpump mc=70519 liq=17626 m5=38735 regime:B_paused_in_COLD;age_basis=pool
 2026-12-06T21:45:35-0500 RUN ok seen=119 new=2 closed=4 open=25 total=1856 calls={'gecko': 5, 'dex': 5, 'errors': 0, '429': 0} 14.9s
+2026-12-06T21:50:35-0500 RUN ok seen=120 new=0 closed=0 open=25 total=1856 calls={'gecko': 5, 'dex': 5, 'errors': 0, '429': 0} 14.6s
