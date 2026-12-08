@@ -1518,3 +1518,8 @@
 2026-12-08T07:26:36-0500 SIGNAL R-band/R ALM 2kNPPJxmmCPSZNE48wHYZhuiPTdJ3xNNjdpBL7qikBzU mc=123023 liq=21521 m5=9029 mcap_outside_R_range_300k-5M(below);event_unconfirmed(research must verify novel event+catalyst tree)
 2026-12-08T07:26:36-0500 SIGNAL R-band/R ANT ANTBTZQ1EUuTxUs3tfeampxdqTWPHmwyJmcWj4xoAyNe mc=5708591 liq=650043 m5=6924 mcap_outside_R_range_300k-5M(above);event_unconfirmed(research must verify novel event+catalyst tree)
 2026-12-08T07:26:36-0500 RUN ok seen=121 new=6 closed=15 open=13 total=1908 calls={'gecko': 5, 'dex': 4, 'errors': 0, '429': 0} 13.4s
+2026-12-08T07:30:34-0500 SIGNAL R-band/R STRN P4asCbwfds3stH1Qj2G7PzHti1zX6UxPTiiVqae635z mc=121103 liq=172299 m5=374808 mcap_outside_R_range_300k-5M(below);event_unconfirmed(research must verify novel event+catalyst tree)
+2026-12-08T07:30:34-0500 SIGNAL R-band/R GRINDOOR HebauSrhg2LqS1RGrP6mnXKDTYnUgJhJE1nUPiWQpump mc=293737 liq=63767 m5=8379 mcap_outside_R_range_300k-5M(below);event_unconfirmed(research must verify novel event+catalyst tree)
+2026-12-08T07:30:34-0500 SIGNAL R-band/R Blip 4BzqscubYo2b3JMHnAU7vZMgV3v6qLMqGmpq8RRyH7KD mc=5673790 liq=19630 m5=6576 mcap_outside_R_range_300k-5M(above);event_unconfirmed(research must verify novel event+catalyst tree)
+2026-12-08T07:30:34-0500 SIGNAL R-band/R URANUS H23JNBNuqta89icum8DBu7m6LYwMj6xqosEQqywhjxQF mc=296503 liq=36250 m5=2905 mcap_outside_R_range_300k-5M(below);event_unconfirmed(research must verify novel event+catalyst tree)
+2026-12-08T07:30:34-0500 RUN ok seen=114 new=4 closed=0 open=17 total=1912 calls={'gecko': 5, 'dex': 4, 'errors': 0, '429': 0} 13.5s
