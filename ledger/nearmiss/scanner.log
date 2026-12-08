@@ -1509,3 +1509,5 @@
 2026-12-07T21:05:35-0500 SIGNAL B-shadow/B BackPay AmccE7WyaKWiKeGdJQTAygrKWerVQ3CJfk3UxBv2C7BT mc=75580 liq=110181 m5=230222 regime:B_paused_in_COLD;age_basis=pool
 2026-12-07T21:05:35-0500 SIGNAL B-shadow/B Speed AToW6dESK7WYpwyNc8eeyBX6hskim95VkA8iUxZTQ88h mc=73369 liq=111868 m5=228408 regime:B_paused_in_COLD;age_basis=pool
 2026-12-07T21:05:35-0500 RUN ok seen=116 new=4 closed=2 open=21 total=1901 calls={'gecko': 5, 'dex': 5, 'errors': 0, '429': 0} 14.7s
+2026-12-07T21:10:35-0500 SIGNAL B-shadow/B Jerkbot 48c1ij1ZQMYZYYza6TKLwnYrVyeab1pdwY7UG9Nupump mc=59680 liq=15122 m5=19136 regime:B_paused_in_COLD;age_basis=pool
+2026-12-07T21:10:35-0500 RUN ok seen=113 new=1 closed=0 open=22 total=1902 calls={'gecko': 5, 'dex': 5, 'errors': 0, '429': 0} 14.6s
