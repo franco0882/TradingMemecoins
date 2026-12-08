@@ -1571,3 +1571,4 @@
 2026-12-08T18:50:35-0500 SIGNAL A-nearmiss/A INU 3nW1jVy1nqMbpE4NWEsqyfRRzKsamLomY1zhYCTM1pg1 mc=29750 liq=33680 m5=32170 vol5m<50k;catalyst=unverified
 2026-12-08T18:50:35-0500 SIGNAL B-shadow/B INU 3nW1jVy1nqMbpE4NWEsqyfRRzKsamLomY1zhYCTM1pg1 mc=29750 liq=33680 m5=32170 regime:B_paused_in_COLD;age_basis=pool
 2026-12-08T18:50:35-0500 RUN ok seen=124 new=4 closed=9 open=27 total=1954 calls={'gecko': 5, 'dex': 5, 'errors': 0, '429': 0} 14.5s
+2026-12-08T18:55:35-0500 RUN ok seen=126 new=0 closed=3 open=24 total=1954 calls={'gecko': 5, 'dex': 5, 'errors': 0, '429': 0} 14.6s
