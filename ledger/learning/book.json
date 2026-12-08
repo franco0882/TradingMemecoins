@@ -16,11 +16,11 @@
    "realized": 0.0,
    "done_tps": [],
    "stop": 98.85002631,
-   "peak": 116.2941486,
+   "peak": 116.36258985191881,
    "low": 116.21282002756482,
    "trailing": false,
    "gap": 0,
-   "n": 1,
+   "n": 2,
    "trade_id": "L0170",
    "mint": "ANTBTZQ1EUuTxUs3tfeampxdqTWPHmwyJmcWj4xoAyNe",
    "symbol": "ANT",
@@ -32,7 +32,7 @@
  ],
  "next_id": 171,
  "created_et": "2026-11-18T15:40:35-0500",
- "updated_et": "2026-12-08T07:40:34-0500",
+ "updated_et": "2026-12-08T07:45:33-0500",
  "open_count": 0,
  "open_ids": [],
  "bankroll_sol": 0.072679,
@@ -51,7 +51,7 @@
   "reentry_cooldown_h": 6
  },
  "watch_mode": "off",
- "last_run_t": 1796733634.4693415,
+ "last_run_t": 1796733933.8861444,
  "f_realized_pnl_sol": -0.229904,
  "f_bankroll_sol": 0.770096,
  "f_start_bankroll": 1.0,
@@ -69,7 +69,7 @@
   "clone_minlen": 4
  },
  "bandit": {
-  "updated_et": "2026-12-08T07:40:34-0500",
+  "updated_et": "2026-12-08T07:45:33-0500",
   "method": "thompson_gaussian_clean_net_pct",
   "min_share": 0.15,
   "min_cap": 3,
@@ -138,7 +138,7 @@
   "open_ids": [
    "L0170"
   ],
-  "unrealized_pnl_sol": -0.000668,
+  "unrealized_pnl_sol": -0.00064,
   "deployed_sol": 0.021763,
   "closed_total": 36,
   "trades_total": 37,
