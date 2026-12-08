@@ -1495,3 +1495,6 @@
 2026-12-07T20:53:18-0500 SIGNAL R-band/R ballhog 3fWp9A3QXU5kkCSGPNazezMJ7ze99W15NKTbiST8pump mc=203159 liq=29783 m5=29926 mcap_outside_R_range_300k-5M(below);event_unconfirmed(research must verify novel event+catalyst tree)
 2026-12-07T20:53:18-0500 SIGNAL R-band/R AVA DKu9kykSfbN5LBfFXtNNDPaX35o4Fv6vJ9FKk7pZpump mc=7994156 liq=954583 m5=568 mcap_outside_R_range_300k-5M(above);event_unconfirmed(research must verify novel event+catalyst tree)
 2026-12-07T20:53:18-0500 RUN ok seen=126 new=5 closed=19 open=13 total=1890 calls={'gecko': 5, 'dex': 5, 'errors': 0, '429': 0} 14.7s
+2026-12-07T20:55:35-0500 SIGNAL FULL-PASS/A Poppy DaWb95DfaEGxaDCuhKzwkpKxpTByNuEC3MeqUb3ndbZ mc=59089 liq=102663 m5=523184 none_quant(all A volume/liquidity/price gates pass); catalyst=unverified(<10min X event not checked)
+2026-12-07T20:55:35-0500 SIGNAL B-shadow/B Poppy DaWb95DfaEGxaDCuhKzwkpKxpTByNuEC3MeqUb3ndbZ mc=59089 liq=102663 m5=523184 regime:B_paused_in_COLD;age_basis=pool
+2026-12-07T20:55:35-0500 RUN ok seen=116 new=2 closed=0 open=15 total=1892 calls={'gecko': 5, 'dex': 5, 'errors': 0, '429': 0} 14.6s
