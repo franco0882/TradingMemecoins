@@ -1618,3 +1618,7 @@
 2026-12-09T18:15:35-0500 SIGNAL R-band/R bonk SnsJYYnDSQNG4ECzjeAG43NXLAUfGdFXNzXyMKC4ta2 mc=101170 liq=153704 m5=224960 mcap_outside_R_range_300k-5M(below);event_unconfirmed(research must verify novel event+catalyst tree)
 2026-12-09T18:15:35-0500 SIGNAL A-nearmiss/A SPCX SPCXxcqXj6e5dJDVNovHN8744zkbhM2bYudU45BimGb mc=14818376 liq=2549852 m5=32217 vol5m<50k;catalyst=unverified
 2026-12-09T18:15:35-0500 RUN ok seen=131 new=2 closed=0 open=24 total=1991 calls={'gecko': 5, 'dex': 5, 'errors': 0, '429': 0} 14.7s
+2026-12-09T18:20:35-0500 SIGNAL FULL-PASS/A Patchup DSKrnoSUzeLVTDAQN34pGzHfDc1fy9ceDJKSmVfWRmHP mc=89654 liq=136865 m5=205407 none_quant(all A volume/liquidity/price gates pass); catalyst=unverified(<10min X event not checked)
+2026-12-09T18:20:35-0500 SIGNAL FULL-PASS/A TOGI 4iSNNTTfM76LXroemHjUietNPqwWXeUvtZdVzxmTVrqL mc=96291 liq=134685 m5=203600 none_quant(all A volume/liquidity/price gates pass); catalyst=unverified(<10min X event not checked)
+2026-12-09T18:20:35-0500 SIGNAL B-shadow/B TOGI 4iSNNTTfM76LXroemHjUietNPqwWXeUvtZdVzxmTVrqL mc=96291 liq=134685 m5=203600 regime:B_paused_in_COLD;age_basis=pool
+2026-12-09T18:20:35-0500 RUN ok seen=132 new=3 closed=3 open=24 total=1994 calls={'gecko': 5, 'dex': 5, 'errors': 0, '429': 0} 14.7s
