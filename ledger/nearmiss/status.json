@@ -1,24 +1,22 @@
 {
- "last_run_et": "2026-12-09T18:05:30-0500",
- "duration_s": 14.6,
+ "last_run_et": "2026-12-09T18:10:35-0500",
+ "duration_s": 14.7,
  "calls": {
   "gecko": 5,
   "dex": 5,
   "errors": 0,
   "429": 0
  },
- "tokens_seen": 135,
- "new_rows": 12,
+ "tokens_seen": 132,
+ "new_rows": 1,
  "new_by_class": {
-  "FULL-PASS/A": 3,
-  "R-band/R": 7,
-  "B-shadow/B": 2
+  "B-shadow/B": 1
  },
  "skipped_by_cap": 0,
- "closed_this_run": 14,
- "rows_total": 1988,
- "open_positions": 23,
- "closed_total": 1965,
+ "closed_this_run": 2,
+ "rows_total": 1989,
+ "open_positions": 22,
+ "closed_total": 1967,
  "errors_this_run": 0,
- "pid": 2930
+ "pid": 3128
 }

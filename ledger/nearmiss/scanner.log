@@ -1613,3 +1613,5 @@
 2026-12-09T18:05:30-0500 SIGNAL R-band/R ANT ANTBTZQ1EUuTxUs3tfeampxdqTWPHmwyJmcWj4xoAyNe mc=5854959 liq=260543 m5=12010 mcap_outside_R_range_300k-5M(above);event_unconfirmed(research must verify novel event+catalyst tree)
 2026-12-09T18:05:30-0500 SIGNAL R-band/R Starknet 3TGn9f96ebkZ4URBSt3gZX5X6wLn1ARZarE4qsZYRiDH mc=192982 liq=224641 m5=0 mcap_outside_R_range_300k-5M(below);event_unconfirmed(research must verify novel event+catalyst tree)
 2026-12-09T18:05:30-0500 RUN ok seen=135 new=12 closed=14 open=23 total=1988 calls={'gecko': 5, 'dex': 5, 'errors': 0, '429': 0} 14.6s
+2026-12-09T18:10:35-0500 SIGNAL B-shadow/B $1 AevQraDZtzR9LWxZcmJMiKGqHHWW9JMbfy4ihqpNpump mc=40956 liq=18519 m5=16377 regime:B_paused_in_COLD;age_basis=pool
+2026-12-09T18:10:35-0500 RUN ok seen=132 new=1 closed=2 open=22 total=1989 calls={'gecko': 5, 'dex': 5, 'errors': 0, '429': 0} 14.7s
