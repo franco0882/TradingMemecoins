@@ -1591,3 +1591,10 @@
 2026-12-09T03:00:35-0500 RUN ok seen=120 new=0 closed=2 open=22 total=1968 calls={'gecko': 5, 'dex': 5, 'errors': 0, '429': 0} 14.6s
 2026-12-09T03:05:35-0500 SIGNAL B-shadow/B ®️ Edwhka1DBYNuem5Vg96C2qWj3KdGTDFtmGcDXYepump mc=124983 liq=31439 m5=17996 regime:B_paused_in_COLD;age_basis=pool
 2026-12-09T03:05:35-0500 RUN ok seen=119 new=1 closed=3 open=20 total=1969 calls={'gecko': 5, 'dex': 5, 'errors': 0, '429': 0} 14.6s
+2026-12-09T03:10:35-0500 SIGNAL FULL-PASS/A HATCAT 9XPEDCWXhfPQkmqhjP8TEcRj7TbYC9hZ2hPJg85NkKJZ mc=125833 liq=150500 m5=505564 none_quant(all A volume/liquidity/price gates pass); catalyst=unverified(<10min X event not checked)
+2026-12-09T03:10:35-0500 SIGNAL B-shadow/B HATCAT 9XPEDCWXhfPQkmqhjP8TEcRj7TbYC9hZ2hPJg85NkKJZ mc=125833 liq=150500 m5=505564 regime:B_paused_in_COLD;age_basis=pool
+2026-12-09T03:10:35-0500 SIGNAL R-band/R GTA 7 VII 9Mwbw22Fh4ipbjsuzdtvK5LZaBJTDY9qsdECqF7eZoB2 mc=260307 liq=169776 m5=249332 mcap_outside_R_range_300k-5M(below);event_unconfirmed(research must verify novel event+catalyst tree)
+2026-12-09T03:10:35-0500 SIGNAL A-nearmiss/A ®️ 5JxfdHdpVkEScdm3jqNoHpMj1je5z4jYNLBRAWnXnVFo mc=13697 liq=19097 m5=25888 vol5m<50k;liq<30k;catalyst=unverified
+2026-12-09T03:10:35-0500 SIGNAL B-shadow/B QRL gspT3fwoPNEDQtGvj5yZJvdjA7uPwYM18vccwnQAzDD mc=25769 liq=32114 m5=21025 regime:B_paused_in_COLD;age_basis=pool
+2026-12-09T03:10:35-0500 SIGNAL R-band/R BITCAT EiM3h4mnZR9xuWysArnUSJoR577gWNxDfY2QLFTYpump mc=233915 liq=33013 m5=11234 mcap_outside_R_range_300k-5M(below);event_unconfirmed(research must verify novel event+catalyst tree)
+2026-12-09T03:10:35-0500 RUN ok seen=119 new=6 closed=1 open=25 total=1975 calls={'gecko': 5, 'dex': 5, 'errors': 0, '429': 0} 14.6s
