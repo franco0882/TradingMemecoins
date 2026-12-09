@@ -1589,3 +1589,5 @@
 2026-12-09T02:57:01-0500 SIGNAL B-shadow/B LDR 63SErNtBMa4oM2P2QFFu62YTzuNQCtxwBufH5rLHpump mc=74510 liq=17367 m5=12554 regime:B_paused_in_COLD;age_basis=pool
 2026-12-09T02:57:01-0500 RUN ok seen=126 new=12 closed=9 open=24 total=1968 calls={'gecko': 5, 'dex': 5, 'errors': 0, '429': 0} 14.6s
 2026-12-09T03:00:35-0500 RUN ok seen=120 new=0 closed=2 open=22 total=1968 calls={'gecko': 5, 'dex': 5, 'errors': 0, '429': 0} 14.6s
+2026-12-09T03:05:35-0500 SIGNAL B-shadow/B ®️ Edwhka1DBYNuem5Vg96C2qWj3KdGTDFtmGcDXYepump mc=124983 liq=31439 m5=17996 regime:B_paused_in_COLD;age_basis=pool
+2026-12-09T03:05:35-0500 RUN ok seen=119 new=1 closed=3 open=20 total=1969 calls={'gecko': 5, 'dex': 5, 'errors': 0, '429': 0} 14.6s
