@@ -1693,3 +1693,10 @@
 2026-12-11T16:20:35-0500 SIGNAL FULL-PASS/A SPCX SPCXxcqXj6e5dJDVNovHN8744zkbhM2bYudU45BimGb mc=15331415 liq=2624976 m5=88836 none_quant(all A volume/liquidity/price gates pass); catalyst=unverified(<10min X event not checked)
 2026-12-11T16:20:35-0500 SIGNAL FULL-PASS/A CALYPSO FecKHJGmYN5MsvmSxoue8ri4VeJWMCfyiz8jrtgSpump mc=501363 liq=45459 m5=82574 none_quant(all A volume/liquidity/price gates pass); catalyst=unverified(<10min X event not checked)
 2026-12-11T16:20:35-0500 RUN ok seen=111 new=2 closed=0 open=24 total=2054 calls={'gecko': 5, 'dex': 5, 'errors': 0, '429': 0} 14.6s
+2026-12-11T16:25:35-0500 SIGNAL FULL-PASS/A CALYPSO HQgQhPBUiDF19BQAoRA7RYLGr5i7T3Aigmuc9iDpBDw4 mc=75550 liq=140803 m5=284493 none_quant(all A volume/liquidity/price gates pass); catalyst=unverified(<10min X event not checked)
+2026-12-11T16:25:35-0500 SIGNAL FULL-PASS/A GTA 6 9dhiA2P2PqJmkZBSnH1mJsZtPV9BRQKyPtcKq8DaBEzN mc=304687 liq=145725 m5=180306 none_quant(all A volume/liquidity/price gates pass); catalyst=unverified(<10min X event not checked)
+2026-12-11T16:25:35-0500 SIGNAL FULL-PASS/A qrBTC 9j6Wj6DE16BXvpKMKyXY2EXKBj49kEgH7tJTzUgcyEpn mc=220109 liq=155460 m5=105038 none_quant(all A volume/liquidity/price gates pass); catalyst=unverified(<10min X event not checked)
+2026-12-11T16:25:35-0500 SIGNAL B-shadow/B CALYPSO HQgQhPBUiDF19BQAoRA7RYLGr5i7T3Aigmuc9iDpBDw4 mc=75550 liq=140803 m5=284493 regime:B_paused_in_COLD;age_basis=pool
+2026-12-11T16:25:35-0500 SIGNAL B-shadow/B TA Hmonn6V5txqdG5sgjQs4nWLRFhqT3oySh1iC4j78urPU mc=116152 liq=23691 m5=187499 regime:B_paused_in_COLD;age_basis=pool
+2026-12-11T16:25:35-0500 SIGNAL R-band/R TA Hmonn6V5txqdG5sgjQs4nWLRFhqT3oySh1iC4j78urPU mc=116152 liq=23691 m5=187499 mcap_outside_R_range_300k-5M(below);event_unconfirmed(research must verify novel event+catalyst tree)
+2026-12-11T16:25:35-0500 RUN ok seen=112 new=6 closed=0 open=30 total=2060 calls={'gecko': 5, 'dex': 5, 'errors': 0, '429': 0} 14.6s
