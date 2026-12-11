@@ -1659,3 +1659,16 @@
 2026-12-10T23:30:59-0500 SIGNAL B-shadow/B Minechy DKwoywhy5cKNPcQgHqNqEAEQBmrzQ65Sevf4D5ENtWFt mc=78188 liq=19828 m5=35946 regime:B_paused_in_COLD;age_basis=pool
 2026-12-10T23:30:59-0500 SIGNAL B-shadow/B MOONCAT 4hn249bQbXJvARWeraX2AtWYzeJES4zS3pk3HmghxP7a mc=79159 liq=25869 m5=17126 regime:B_paused_in_COLD;age_basis=pool
 2026-12-10T23:30:59-0500 RUN ok seen=123 new=7 closed=0 open=23 total=2025 calls={'gecko': 7, 'dex': 5, 'errors': 0, '429': 2} 38.7s
+2026-12-10T23:35:35-0500 SIGNAL FULL-PASS/A MOONCAT B3Gs59WwhW1ePuCijCuPvkTbmR4fwhwrvY3yyupyk2K mc=48788 liq=79568 m5=328653 none_quant(all A volume/liquidity/price gates pass); catalyst=unverified(<10min X event not checked)
+2026-12-10T23:35:35-0500 SIGNAL FULL-PASS/A UOF HLMGGWukYMLapsJuwPPnJ2FfqD2XM9DYFgB2FxSm4C6U mc=109871 liq=146580 m5=320711 none_quant(all A volume/liquidity/price gates pass); catalyst=unverified(<10min X event not checked)
+2026-12-10T23:35:35-0500 SIGNAL FULL-PASS/A ZBCN FR5XLQvP6UzNZNqinH7g246ofDKhx3bUYJZjJpJ49kfy mc=51802 liq=92648 m5=130581 none_quant(all A volume/liquidity/price gates pass); catalyst=unverified(<10min X event not checked)
+2026-12-10T23:35:35-0500 SIGNAL FULL-PASS/A Minechy 38LpejtCWvS7vcVaZThmhewdTSfaxVuJNgDFf75spump mc=243991 liq=44978 m5=89865 none_quant(all A volume/liquidity/price gates pass); catalyst=unverified(<10min X event not checked)
+2026-12-10T23:35:35-0500 SIGNAL FULL-PASS/A ANT ANTBTZQ1EUuTxUs3tfeampxdqTWPHmwyJmcWj4xoAyNe mc=5383956 liq=618742 m5=57724 none_quant(all A volume/liquidity/price gates pass); catalyst=unverified(<10min X event not checked)
+2026-12-10T23:35:35-0500 SIGNAL B-shadow/B MOONCAT B3Gs59WwhW1ePuCijCuPvkTbmR4fwhwrvY3yyupyk2K mc=48788 liq=79568 m5=328653 regime:B_paused_in_COLD;age_basis=pool
+2026-12-10T23:35:35-0500 SIGNAL B-shadow/B UOF HLMGGWukYMLapsJuwPPnJ2FfqD2XM9DYFgB2FxSm4C6U mc=109871 liq=146580 m5=320711 regime:B_paused_in_COLD;age_basis=pool
+2026-12-10T23:35:35-0500 SIGNAL B-shadow/B ZBCN FR5XLQvP6UzNZNqinH7g246ofDKhx3bUYJZjJpJ49kfy mc=51802 liq=92648 m5=130581 regime:B_paused_in_COLD;age_basis=pool
+2026-12-10T23:35:35-0500 SIGNAL A-nearmiss/A TENEO B6zp7ThqSDAX4F2nMHMe2ifyXQeSE9DysUP53eN2AhUq mc=178376 liq=58714 m5=37956 vol5m<50k;catalyst=unverified
+2026-12-10T23:35:35-0500 SIGNAL R-band/R MOONCAT 5D1DB5ScYDQ5xbQR8d886oQ7q2KvJiyFziMwJ3necuD4 mc=217295 liq=33042 m5=30615 mcap_outside_R_range_300k-5M(below);event_unconfirmed(research must verify novel event+catalyst tree)
+2026-12-10T23:35:35-0500 SIGNAL A-nearmiss/A MOONCAT HrXVHg2C2ckdaKtVL9N1Ls8BjTi5v9gkV4XhXErcETCH mc=533100 liq=72355 m5=28034 vol5m<50k;catalyst=unverified
+2026-12-10T23:35:35-0500 SIGNAL R-band/R Neurafarm 5wopcjqt7fRv2eP4NBMemtGDUcWy68DcJijRbAY8K9j8 mc=109487 liq=36571 m5=21063 mcap_outside_R_range_300k-5M(below);event_unconfirmed(research must verify novel event+catalyst tree)
+2026-12-10T23:35:35-0500 RUN ok seen=125 new=12 closed=0 open=35 total=2037 calls={'gecko': 5, 'dex': 5, 'errors': 0, '429': 0} 14.7s
