@@ -1672,3 +1672,5 @@
 2026-12-10T23:35:35-0500 SIGNAL A-nearmiss/A MOONCAT HrXVHg2C2ckdaKtVL9N1Ls8BjTi5v9gkV4XhXErcETCH mc=533100 liq=72355 m5=28034 vol5m<50k;catalyst=unverified
 2026-12-10T23:35:35-0500 SIGNAL R-band/R Neurafarm 5wopcjqt7fRv2eP4NBMemtGDUcWy68DcJijRbAY8K9j8 mc=109487 liq=36571 m5=21063 mcap_outside_R_range_300k-5M(below);event_unconfirmed(research must verify novel event+catalyst tree)
 2026-12-10T23:35:35-0500 RUN ok seen=125 new=12 closed=0 open=35 total=2037 calls={'gecko': 5, 'dex': 5, 'errors': 0, '429': 0} 14.7s
+2026-12-10T23:40:35-0500 SIGNAL R-band/R ONE FhT9RqwvvZuQnV1P17pXoV7bwj9Sos3vM3w5ejo5eCML mc=127973 liq=25543 m5=50585 mcap_outside_R_range_300k-5M(below);event_unconfirmed(research must verify novel event+catalyst tree)
+2026-12-10T23:40:35-0500 RUN ok seen=126 new=1 closed=1 open=35 total=2038 calls={'gecko': 5, 'dex': 5, 'errors': 0, '429': 0} 14.6s
