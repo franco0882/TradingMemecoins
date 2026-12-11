@@ -1700,3 +1700,6 @@
 2026-12-11T16:25:35-0500 SIGNAL B-shadow/B TA Hmonn6V5txqdG5sgjQs4nWLRFhqT3oySh1iC4j78urPU mc=116152 liq=23691 m5=187499 regime:B_paused_in_COLD;age_basis=pool
 2026-12-11T16:25:35-0500 SIGNAL R-band/R TA Hmonn6V5txqdG5sgjQs4nWLRFhqT3oySh1iC4j78urPU mc=116152 liq=23691 m5=187499 mcap_outside_R_range_300k-5M(below);event_unconfirmed(research must verify novel event+catalyst tree)
 2026-12-11T16:25:35-0500 RUN ok seen=112 new=6 closed=0 open=30 total=2060 calls={'gecko': 5, 'dex': 5, 'errors': 0, '429': 0} 14.6s
+2026-12-11T16:30:35-0500 SIGNAL A-nearmiss/A TOWN Hua2idSeCeFDRjergyvcpYB5ryx3P545gT4DWXbZQ6tH mc=309657 liq=46963 m5=31488 vol5m<50k;catalyst=unverified
+2026-12-11T16:30:35-0500 SIGNAL A-nearmiss/A TENEO 8hC8vETj3Di9JsiFXh3vzCpyUfRYTeL9cEA79UrdQ2oJ mc=217403 liq=53788 m5=31352 vol5m<50k;catalyst=unverified
+2026-12-11T16:30:35-0500 RUN ok seen=110 new=2 closed=1 open=31 total=2062 calls={'gecko': 5, 'dex': 5, 'errors': 0, '429': 0} 14.6s
