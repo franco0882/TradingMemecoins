@@ -1690,3 +1690,6 @@
 2026-12-11T16:15:17-0500 SIGNAL R-band/R TENEO 8hC8vETj3Di9JsiFXh3vzCpyUfRYTeL9cEA79UrdQ2oJ mc=213983 liq=53126 m5=29480 mcap_outside_R_range_300k-5M(below);event_unconfirmed(research must verify novel event+catalyst tree)
 2026-12-11T16:15:17-0500 SIGNAL R-band/R FRONTIER 58QyXQ1UDgHh64EiTsCeevVM9cLPqBDNf3qZE6EdfUhZ mc=175125 liq=69226 m5=21344 mcap_outside_R_range_300k-5M(below);event_unconfirmed(research must verify novel event+catalyst tree)
 2026-12-11T16:15:17-0500 RUN ok seen=127 new=9 closed=26 open=22 total=2052 calls={'gecko': 5, 'dex': 5, 'errors': 0, '429': 0} 14.5s
+2026-12-11T16:20:35-0500 SIGNAL FULL-PASS/A SPCX SPCXxcqXj6e5dJDVNovHN8744zkbhM2bYudU45BimGb mc=15331415 liq=2624976 m5=88836 none_quant(all A volume/liquidity/price gates pass); catalyst=unverified(<10min X event not checked)
+2026-12-11T16:20:35-0500 SIGNAL FULL-PASS/A CALYPSO FecKHJGmYN5MsvmSxoue8ri4VeJWMCfyiz8jrtgSpump mc=501363 liq=45459 m5=82574 none_quant(all A volume/liquidity/price gates pass); catalyst=unverified(<10min X event not checked)
+2026-12-11T16:20:35-0500 RUN ok seen=111 new=2 closed=0 open=24 total=2054 calls={'gecko': 5, 'dex': 5, 'errors': 0, '429': 0} 14.6s
