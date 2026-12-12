@@ -1703,3 +1703,11 @@
 2026-12-11T16:30:35-0500 SIGNAL A-nearmiss/A TOWN Hua2idSeCeFDRjergyvcpYB5ryx3P545gT4DWXbZQ6tH mc=309657 liq=46963 m5=31488 vol5m<50k;catalyst=unverified
 2026-12-11T16:30:35-0500 SIGNAL A-nearmiss/A TENEO 8hC8vETj3Di9JsiFXh3vzCpyUfRYTeL9cEA79UrdQ2oJ mc=217403 liq=53788 m5=31352 vol5m<50k;catalyst=unverified
 2026-12-11T16:30:35-0500 RUN ok seen=110 new=2 closed=1 open=31 total=2062 calls={'gecko': 5, 'dex': 5, 'errors': 0, '429': 0} 14.6s
+2026-12-12T06:14:15-0500 SIGNAL FULL-PASS/A PREDICT 7x7gRqz2khJiixmJHwo5VhrKZ3CRHRfLhY9DXrWg17RS mc=3038176 liq=123215 m5=120311 none_quant(all A volume/liquidity/price gates pass); catalyst=unverified(<10min X event not checked)
+2026-12-12T06:14:15-0500 SIGNAL R-band/R 灭建国 6Z6GbGTin1mLhLCg2goezUvUBCWDvP6RZyAstpNR7k8Y mc=105280 liq=146716 m5=165293 mcap_outside_R_range_300k-5M(below);event_unconfirmed(research must verify novel event+catalyst tree)
+2026-12-12T06:14:15-0500 SIGNAL R-band/R BEAT D3fVivMVXH2rHPhjGi9wKbm9Gp298HF3U69xNp1cBBj7 mc=200010 liq=32024 m5=78472 mcap_outside_R_range_300k-5M(below);event_unconfirmed(research must verify novel event+catalyst tree)
+2026-12-12T06:14:15-0500 SIGNAL R-band/R TENEO 9TgEPgYkzwYHfm4fE7wuuYCqg5pAtKnb1dpq9pLgPCZZ mc=162803 liq=53433 m5=25923 mcap_outside_R_range_300k-5M(below);event_unconfirmed(research must verify novel event+catalyst tree)
+2026-12-12T06:14:15-0500 SIGNAL R-band/R TOWN 8ZjA9NDQYwp4ekPLuiPk7K8jKvuNW7YKUiaYYDKY3QB9 mc=195222 liq=50051 m5=25096 mcap_outside_R_range_300k-5M(below);event_unconfirmed(research must verify novel event+catalyst tree)
+2026-12-12T06:14:15-0500 SIGNAL R-band/R TA Hmonn6V5txqdG5sgjQs4nWLRFhqT3oySh1iC4j78urPU mc=292581 liq=43369 m5=11342 mcap_outside_R_range_300k-5M(below);event_unconfirmed(research must verify novel event+catalyst tree)
+2026-12-12T06:14:15-0500 SIGNAL R-band/R ANT ANTBTZQ1EUuTxUs3tfeampxdqTWPHmwyJmcWj4xoAyNe mc=5637920 liq=165726 m5=1681 mcap_outside_R_range_300k-5M(above);event_unconfirmed(research must verify novel event+catalyst tree)
+2026-12-12T06:14:15-0500 RUN ok seen=120 new=7 closed=18 open=20 total=2069 calls={'gecko': 5, 'dex': 4, 'errors': 0, '429': 0} 13.3s
