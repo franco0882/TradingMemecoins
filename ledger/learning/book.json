@@ -16,11 +16,11 @@
    "realized": 0.0,
    "done_tps": [],
    "stop": 0.00258093065595,
-   "peak": 0.003082432584899227,
+   "peak": 0.0031461188729922035,
    "low": 0.003036389007,
    "trailing": false,
    "gap": 0,
-   "n": 1,
+   "n": 2,
    "trade_id": "L0176",
    "mint": "7x7gRqz2khJiixmJHwo5VhrKZ3CRHRfLhY9DXrWg17RS",
    "symbol": "PREDICT",
@@ -32,7 +32,7 @@
  ],
  "next_id": 177,
  "created_et": "2026-11-18T15:40:35-0500",
- "updated_et": "2026-12-12T06:15:57-0500",
+ "updated_et": "2026-12-12T06:20:34-0500",
  "open_count": 0,
  "open_ids": [],
  "bankroll_sol": 0.072679,
@@ -51,7 +51,7 @@
   "reentry_cooldown_h": 6
  },
  "watch_mode": "off",
- "last_run_t": 1797074157.8671768,
+ "last_run_t": 1797074434.3410718,
  "f_realized_pnl_sol": -0.229904,
  "f_bankroll_sol": 0.770096,
  "f_start_bankroll": 1.0,
@@ -69,7 +69,7 @@
   "clone_minlen": 4
  },
  "bandit": {
-  "updated_et": "2026-12-12T06:15:57-0500",
+  "updated_et": "2026-12-12T06:20:34-0500",
   "method": "thompson_gaussian_clean_net_pct",
   "min_share": 0.15,
   "min_cap": 3,
@@ -138,7 +138,7 @@
   "open_ids": [
    "L0176"
   ],
-  "unrealized_pnl_sol": -0.000313,
+  "unrealized_pnl_sol": 0.000129,
   "deployed_sol": 0.021118,
   "closed_total": 42,
   "trades_total": 43,

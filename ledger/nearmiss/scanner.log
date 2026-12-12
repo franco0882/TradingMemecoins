@@ -1720,3 +1720,6 @@
 2026-12-12T06:15:57-0500 SIGNAL B-shadow/B Democat E952fqXhh8KrcHCpdbX8T4UiUSwzN4FgmKqtikQqWdcV mc=25952 liq=34899 m5=13916 regime:B_paused_in_COLD;age_basis=pool
 2026-12-12T06:15:57-0500 SIGNAL R-band/R DOOD DvjbEsdca43oQcw2h3HW1CT7N3x5vRcr3QrvTUHnXvgV mc=9091656 liq=452699 m5=2726 mcap_outside_R_range_300k-5M(above);event_unconfirmed(research must verify novel event+catalyst tree)
 2026-12-12T06:15:57-0500 RUN ok seen=117 new=8 closed=0 open=28 total=2077 calls={'gecko': 7, 'dex': 4, 'errors': 0, '429': 2} 37.4s
+2026-12-12T06:20:34-0500 SIGNAL B-shadow/B fun 3VgHoYbvGXpMJt6Evspb22HRKRBTAsv5x7EqTpiHNdxF mc=102176 liq=23264 m5=28493 regime:B_paused_in_COLD;age_basis=pool
+2026-12-12T06:20:34-0500 SIGNAL R-band/R fun 3VgHoYbvGXpMJt6Evspb22HRKRBTAsv5x7EqTpiHNdxF mc=102176 liq=23264 m5=28493 mcap_outside_R_range_300k-5M(below);event_unconfirmed(research must verify novel event+catalyst tree)
+2026-12-12T06:20:34-0500 RUN ok seen=115 new=2 closed=1 open=29 total=2079 calls={'gecko': 5, 'dex': 4, 'errors': 0, '429': 0} 13.3s
