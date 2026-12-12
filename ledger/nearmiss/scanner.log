@@ -1723,3 +1723,9 @@
 2026-12-12T06:20:34-0500 SIGNAL B-shadow/B fun 3VgHoYbvGXpMJt6Evspb22HRKRBTAsv5x7EqTpiHNdxF mc=102176 liq=23264 m5=28493 regime:B_paused_in_COLD;age_basis=pool
 2026-12-12T06:20:34-0500 SIGNAL R-band/R fun 3VgHoYbvGXpMJt6Evspb22HRKRBTAsv5x7EqTpiHNdxF mc=102176 liq=23264 m5=28493 mcap_outside_R_range_300k-5M(below);event_unconfirmed(research must verify novel event+catalyst tree)
 2026-12-12T06:20:34-0500 RUN ok seen=115 new=2 closed=1 open=29 total=2079 calls={'gecko': 5, 'dex': 4, 'errors': 0, '429': 0} 13.3s
+2026-12-12T06:25:34-0500 SIGNAL R-band/R HEYI 2VVUpfQwG9ZLGZyLzHXQynSD3QjM1dEF9jJkRUHKnVhi mc=135154 liq=30168 m5=120310 mcap_outside_R_range_300k-5M(below);event_unconfirmed(research must verify novel event+catalyst tree)
+2026-12-12T06:25:34-0500 SIGNAL A-nearmiss/A SI DEW9dSN6QpWyNthphCpMmAbZP1Q4cEKR9xQXAri98WDP mc=17862499 liq=504468 m5=44949 vol5m<50k;catalyst=unverified
+2026-12-12T06:25:34-0500 SIGNAL A-nearmiss/A TENEO 9TgEPgYkzwYHfm4fE7wuuYCqg5pAtKnb1dpq9pLgPCZZ mc=165144 liq=54001 m5=34486 vol5m<50k;catalyst=unverified
+2026-12-12T06:25:34-0500 SIGNAL A-nearmiss/A TOWN 8ZjA9NDQYwp4ekPLuiPk7K8jKvuNW7YKUiaYYDKY3QB9 mc=197239 liq=50582 m5=31819 vol5m<50k;catalyst=unverified
+2026-12-12T06:25:34-0500 SIGNAL B-shadow/B 我羊你啊 8w4fQMkX51hyJ4sazChn5rrsP5e1niBAn78Gj54PoQrA mc=50521 liq=48788 m5=13576 regime:B_paused_in_COLD;age_basis=pool
+2026-12-12T06:25:34-0500 RUN ok seen=117 new=5 closed=0 open=34 total=2084 calls={'gecko': 5, 'dex': 4, 'errors': 0, '429': 0} 13.3s
