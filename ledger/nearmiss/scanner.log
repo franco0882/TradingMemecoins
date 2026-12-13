@@ -1759,3 +1759,9 @@
 2026-12-12T22:10:35-0500 SIGNAL B-shadow/B xQc CMkfEo3WuV9S44iHUsn5fwzAGiJeVrdEYmcTXY1MessR mc=37201 liq=40722 m5=18604 regime:B_paused_in_COLD;age_basis=pool
 2026-12-12T22:10:35-0500 SIGNAL R-band/R CHEWNALD AU54v1Ku7KCvRyMX5Zw3CCCAFKJgc5AZqYHH9Eugpump mc=118004 liq=21392 m5=9478 mcap_outside_R_range_300k-5M(below);event_unconfirmed(research must verify novel event+catalyst tree)
 2026-12-12T22:10:35-0500 RUN ok seen=130 new=5 closed=0 open=41 total=2110 calls={'gecko': 5, 'dex': 5, 'errors': 0, '429': 0} 14.7s
+2026-12-12T22:15:35-0500 SIGNAL B-shadow/B CTO Fr1sapx829MkojZPSKVzmbeFqk6yQBBa8EmVo4Vpump mc=96122 liq=18976 m5=33581 regime:B_paused_in_COLD;age_basis=pool
+2026-12-12T22:15:35-0500 SIGNAL B-shadow/B Floor 8DTHTeyLoJ9Q6k41toibuj9VR1taYgy1rHKs6M6H28tM mc=81032 liq=18028 m5=32697 regime:B_paused_in_COLD;age_basis=pool
+2026-12-12T22:15:35-0500 SIGNAL A-nearmiss/A RAGEPROMPT 3WXvpADDW4fP15mdZHiviPYUDD8iMZmB8i7ims7ypump mc=54677 liq=15566 m5=27883 vol5m<50k;liq<30k;catalyst=unverified
+2026-12-12T22:15:35-0500 SIGNAL B-shadow/B RAGEPROMPT 3WXvpADDW4fP15mdZHiviPYUDD8iMZmB8i7ims7ypump mc=54677 liq=15566 m5=27883 regime:B_paused_in_COLD;age_basis=pool
+2026-12-12T22:15:35-0500 SIGNAL B-shadow/B CHEWNALD AU54v1Ku7KCvRyMX5Zw3CCCAFKJgc5AZqYHH9Eugpump mc=141728 liq=23525 m5=18154 regime:B_paused_in_COLD;age_basis=pool
+2026-12-12T22:15:35-0500 RUN ok seen=128 new=5 closed=5 open=41 total=2115 calls={'gecko': 5, 'dex': 5, 'errors': 0, '429': 0} 14.7s
