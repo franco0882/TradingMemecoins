@@ -1799,3 +1799,5 @@
 2026-12-13T12:25:35-0500 SIGNAL A-nearmiss/A CALYPSO HSvdX4Z7UfMDcPtVZQtMNSDqchJqs6FAygCXuHCkpump mc=1053996 liq=111032 m5=26010 vol5m<50k;catalyst=unverified
 2026-12-13T12:25:35-0500 SIGNAL R-band/R ETDONUT icufpyeDSfpUV6DaMF9NGJiKezBMgBa7F1eRN11pump mc=110136 liq=20567 m5=2772 mcap_outside_R_range_300k-5M(below);event_unconfirmed(research must verify novel event+catalyst tree)
 2026-12-13T12:25:35-0500 RUN ok seen=121 new=6 closed=0 open=39 total=2145 calls={'gecko': 5, 'dex': 5, 'errors': 0, '429': 0} 14.6s
+2026-12-13T12:30:35-0500 SIGNAL R-band/R GPT6.3 9X3DR7dsDtXPLNKbEe7w5iebYQsyYsGGJaFNUWnhpump mc=108844 liq=20362 m5=3878 mcap_outside_R_range_300k-5M(below);event_unconfirmed(research must verify novel event+catalyst tree)
+2026-12-13T12:30:35-0500 RUN ok seen=120 new=1 closed=10 open=30 total=2146 calls={'gecko': 5, 'dex': 5, 'errors': 0, '429': 0} 14.6s
