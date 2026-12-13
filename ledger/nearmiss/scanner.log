@@ -1792,3 +1792,10 @@
 2026-12-13T12:20:33-0500 SIGNAL A-nearmiss/A Arcadepad 3FpD331xfaPP5Mad5aq12EKj74Z4W9GzKNpvVundHXiH mc=436693 liq=29004 m5=69794 liq<30k;catalyst=unverified
 2026-12-13T12:20:33-0500 SIGNAL B-shadow/B SATCAT 7T9p9VZ6N7rnTNekjRL8s1PGypcc5okuQMEo7PT6pump mc=96264 liq=18780 m5=12052 regime:B_paused_in_COLD;age_basis=pool
 2026-12-13T12:20:33-0500 RUN ok seen=121 new=2 closed=1 open=33 total=2139 calls={'gecko': 5, 'dex': 4, 'errors': 0, '429': 0} 13.4s
+2026-12-13T12:25:35-0500 SIGNAL FULL-PASS/A METANOIA VAYEGJ7Tic6Pa2MAaDLnDNz5WmWNjkQSQDpwSkx6KbT mc=110590 liq=32666 m5=140131 none_quant(all A volume/liquidity/price gates pass); catalyst=unverified(<10min X event not checked)
+2026-12-13T12:25:35-0500 SIGNAL FULL-PASS/A BEAT 3yEaiiDXzAsvSkEpoksMH6UPMhoMym1bwDTfqyd4pump mc=742994 liq=81701 m5=52092 none_quant(all A volume/liquidity/price gates pass); catalyst=unverified(<10min X event not checked)
+2026-12-13T12:25:35-0500 SIGNAL B-shadow/B METANOIA VAYEGJ7Tic6Pa2MAaDLnDNz5WmWNjkQSQDpwSkx6KbT mc=110590 liq=32666 m5=140131 regime:B_paused_in_COLD;age_basis=pool
+2026-12-13T12:25:35-0500 SIGNAL R-band/R SATCAT 7T9p9VZ6N7rnTNekjRL8s1PGypcc5okuQMEo7PT6pump mc=140026 liq=23092 m5=83779 mcap_outside_R_range_300k-5M(below);event_unconfirmed(research must verify novel event+catalyst tree)
+2026-12-13T12:25:35-0500 SIGNAL A-nearmiss/A CALYPSO HSvdX4Z7UfMDcPtVZQtMNSDqchJqs6FAygCXuHCkpump mc=1053996 liq=111032 m5=26010 vol5m<50k;catalyst=unverified
+2026-12-13T12:25:35-0500 SIGNAL R-band/R ETDONUT icufpyeDSfpUV6DaMF9NGJiKezBMgBa7F1eRN11pump mc=110136 liq=20567 m5=2772 mcap_outside_R_range_300k-5M(below);event_unconfirmed(research must verify novel event+catalyst tree)
+2026-12-13T12:25:35-0500 RUN ok seen=121 new=6 closed=0 open=39 total=2145 calls={'gecko': 5, 'dex': 5, 'errors': 0, '429': 0} 14.6s
