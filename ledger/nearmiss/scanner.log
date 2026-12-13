@@ -1789,3 +1789,6 @@
 2026-12-13T12:15:34-0500 SIGNAL B-shadow/B ETDONUT icufpyeDSfpUV6DaMF9NGJiKezBMgBa7F1eRN11pump mc=73866 liq=16369 m5=16124 regime:B_paused_in_COLD;age_basis=pool
 2026-12-13T12:15:34-0500 SIGNAL B-shadow/B Snowball 2oKedULNj9ofgD41Wf4WVP6ms2F377FuAb8MXEB6GfaG mc=42950 liq=43625 m5=12469 regime:B_paused_in_COLD;age_basis=pool
 2026-12-13T12:15:34-0500 RUN ok seen=119 new=13 closed=0 open=32 total=2137 calls={'gecko': 5, 'dex': 4, 'errors': 0, '429': 0} 13.4s
+2026-12-13T12:20:33-0500 SIGNAL A-nearmiss/A Arcadepad 3FpD331xfaPP5Mad5aq12EKj74Z4W9GzKNpvVundHXiH mc=436693 liq=29004 m5=69794 liq<30k;catalyst=unverified
+2026-12-13T12:20:33-0500 SIGNAL B-shadow/B SATCAT 7T9p9VZ6N7rnTNekjRL8s1PGypcc5okuQMEo7PT6pump mc=96264 liq=18780 m5=12052 regime:B_paused_in_COLD;age_basis=pool
+2026-12-13T12:20:33-0500 RUN ok seen=121 new=2 closed=1 open=33 total=2139 calls={'gecko': 5, 'dex': 4, 'errors': 0, '429': 0} 13.4s
