@@ -1775,3 +1775,17 @@
 2026-12-13T12:12:49-0500 SIGNAL R-band/R TA Hmonn6V5txqdG5sgjQs4nWLRFhqT3oySh1iC4j78urPU mc=171342 liq=33406 m5=511 mcap_outside_R_range_300k-5M(below);event_unconfirmed(research must verify novel event+catalyst tree)
 2026-12-13T12:12:49-0500 SIGNAL R-band/R zk256 7CNpCDPpg7dZ7Nx5HGb3PcPp4bfsV9ZoFBBgxPrdpump mc=143974 liq=36797 m5=283 mcap_outside_R_range_300k-5M(below);event_unconfirmed(research must verify novel event+catalyst tree)
 2026-12-13T12:12:49-0500 RUN ok seen=135 new=9 closed=31 open=19 total=2124 calls={'gecko': 5, 'dex': 4, 'errors': 0, '429': 0} 13.4s
+2026-12-13T12:15:34-0500 SIGNAL FULL-PASS/A USQR BJdSDuYmy5y6XJbRLT23HzFmJaeNey2y3aY5zWViuQTT mc=66787 liq=112041 m5=560340 none_quant(all A volume/liquidity/price gates pass); catalyst=unverified(<10min X event not checked)
+2026-12-13T12:15:34-0500 SIGNAL FULL-PASS/A Optimus eertvDAY7q9BLCLtvmyKHMJ5B5peVZ4Ndm4SV4bRBvx mc=68185 liq=113708 m5=498413 none_quant(all A volume/liquidity/price gates pass); catalyst=unverified(<10min X event not checked)
+2026-12-13T12:15:34-0500 SIGNAL FULL-PASS/A Starknet GWH4axUesPTegiDnGEgc56wnAkvDr1fhGkVZ4aHruAPE mc=153965 liq=112779 m5=295564 none_quant(all A volume/liquidity/price gates pass); catalyst=unverified(<10min X event not checked)
+2026-12-13T12:15:34-0500 SIGNAL B-shadow/B USQR BJdSDuYmy5y6XJbRLT23HzFmJaeNey2y3aY5zWViuQTT mc=66787 liq=112041 m5=560340 regime:B_paused_in_COLD;age_basis=pool
+2026-12-13T12:15:34-0500 SIGNAL B-shadow/B Optimus eertvDAY7q9BLCLtvmyKHMJ5B5peVZ4Ndm4SV4bRBvx mc=68185 liq=113708 m5=498413 regime:B_paused_in_COLD;age_basis=pool
+2026-12-13T12:15:34-0500 SIGNAL A-nearmiss/A HUMANS BSfC8bHKAXRCr4VF7KcqHtw2daEKBoYYumdzDMjJKrfR mc=105343 liq=21901 m5=111956 liq<30k;catalyst=unverified
+2026-12-13T12:15:34-0500 SIGNAL B-shadow/B HUMANS BSfC8bHKAXRCr4VF7KcqHtw2daEKBoYYumdzDMjJKrfR mc=105343 liq=21901 m5=111956 regime:B_paused_in_COLD;age_basis=pool
+2026-12-13T12:15:34-0500 SIGNAL R-band/R HUMANS BSfC8bHKAXRCr4VF7KcqHtw2daEKBoYYumdzDMjJKrfR mc=105343 liq=21901 m5=111956 mcap_outside_R_range_300k-5M(below);event_unconfirmed(research must verify novel event+catalyst tree)
+2026-12-13T12:15:34-0500 SIGNAL R-band/R ORDILINK 5yRkPBvmENw8xZ8ckW2PhTsc4i9PDq1Qn9cwMJksETCH mc=224830 liq=39722 m5=48043 mcap_outside_R_range_300k-5M(below);event_unconfirmed(research must verify novel event+catalyst tree)
+2026-12-13T12:15:34-0500 SIGNAL B-shadow/B QOGE CeKZNqtepq9QnhPJhsFTYaabfBj3K5wUmhKU2zPzpump mc=57997 liq=45763 m5=19890 regime:B_paused_in_COLD;age_basis=pool
+2026-12-13T12:15:34-0500 SIGNAL B-shadow/B XPAY GUT5vkNzvzrgpQRYjxEzTbHczhNwVAU3MQ3ZX7kpump mc=47669 liq=40889 m5=18448 regime:B_paused_in_COLD;age_basis=pool
+2026-12-13T12:15:34-0500 SIGNAL B-shadow/B ETDONUT icufpyeDSfpUV6DaMF9NGJiKezBMgBa7F1eRN11pump mc=73866 liq=16369 m5=16124 regime:B_paused_in_COLD;age_basis=pool
+2026-12-13T12:15:34-0500 SIGNAL B-shadow/B Snowball 2oKedULNj9ofgD41Wf4WVP6ms2F377FuAb8MXEB6GfaG mc=42950 liq=43625 m5=12469 regime:B_paused_in_COLD;age_basis=pool
+2026-12-13T12:15:34-0500 RUN ok seen=119 new=13 closed=0 open=32 total=2137 calls={'gecko': 5, 'dex': 4, 'errors': 0, '429': 0} 13.4s
