@@ -1810,3 +1810,15 @@
 2026-12-14T02:03:05-0500 SIGNAL R-band/R ETCHY GM8EysYT8NRSsoULdeYShbRsUdhoUoiB9EN4eW3YETCH mc=7018882 liq=281382 m5=442 mcap_outside_R_range_300k-5M(above);event_unconfirmed(research must verify novel event+catalyst tree)
 2026-12-14T02:03:05-0500 SIGNAL R-band/R FRONTIER 58QyXQ1UDgHh64EiTsCeevVM9cLPqBDNf3qZE6EdfUhZ mc=275388 liq=111296 m5=36 mcap_outside_R_range_300k-5M(below);event_unconfirmed(research must verify novel event+catalyst tree)
 2026-12-14T02:03:05-0500 RUN ok seen=133 new=8 closed=17 open=21 total=2154 calls={'gecko': 5, 'dex': 5, 'errors': 0, '429': 0} 14.6s
+2026-12-14T02:05:35-0500 SIGNAL FULL-PASS/A WEIGHTS HS9xj6dc6pDCDhywLXhXrWfuA3PMF2x191Lip4eQweE mc=49168 liq=82126 m5=563819 none_quant(all A volume/liquidity/price gates pass); catalyst=unverified(<10min X event not checked)
+2026-12-14T02:05:35-0500 SIGNAL FULL-PASS/A Starknet 9RZYzE1pHxaQXU8dBbQiNWsQhX54eCMEeTW5Pq7UX7oP mc=204463 liq=145273 m5=539896 none_quant(all A volume/liquidity/price gates pass); catalyst=unverified(<10min X event not checked)
+2026-12-14T02:05:35-0500 SIGNAL FULL-PASS/A WEIGHTS CKmsfzzH6PEVEddrhtpunErAYbXdSjMPqBe2xRSaAHa mc=50802 liq=87561 m5=448892 none_quant(all A volume/liquidity/price gates pass); catalyst=unverified(<10min X event not checked)
+2026-12-14T02:05:35-0500 SIGNAL B-shadow/B WEIGHTS HS9xj6dc6pDCDhywLXhXrWfuA3PMF2x191Lip4eQweE mc=49168 liq=82126 m5=563819 regime:B_paused_in_COLD;age_basis=pool
+2026-12-14T02:05:35-0500 SIGNAL B-shadow/B WEIGHTS CKmsfzzH6PEVEddrhtpunErAYbXdSjMPqBe2xRSaAHa mc=50802 liq=87561 m5=448892 regime:B_paused_in_COLD;age_basis=pool
+2026-12-14T02:05:35-0500 SIGNAL R-band/R PHman FT4afpY6E2UP45k9YBA4g7axQCGxAHoUtZwyajhFUSkJ mc=103481 liq=144014 m5=153469 mcap_outside_R_range_300k-5M(below);event_unconfirmed(research must verify novel event+catalyst tree)
+2026-12-14T02:05:35-0500 SIGNAL A-nearmiss/A TENEO C8kSi8PbE2wSEuCBXk2YpSmJNmW9E15Pura9GD7HrD6A mc=147480 liq=49916 m5=32868 vol5m<50k;catalyst=unverified
+2026-12-14T02:05:35-0500 SIGNAL B-shadow/B TENEO C8kSi8PbE2wSEuCBXk2YpSmJNmW9E15Pura9GD7HrD6A mc=147480 liq=49916 m5=32868 regime:B_paused_in_COLD;age_basis=pool
+2026-12-14T02:05:35-0500 SIGNAL A-nearmiss/A WEIGHTS 9vv3fTog9tHyUV14QyxoRf1zT8WaerH7pLfCbYj6pump mc=359926 liq=43858 m5=28191 vol5m<50k;catalyst=unverified
+2026-12-14T02:05:35-0500 SIGNAL B-shadow/B GLOOSH 4di4YUpe8Fn3SFbN1hXw1ZipgscDh61WLbbYixegpump mc=149541 liq=24646 m5=22511 regime:B_paused_in_COLD;age_basis=pool
+2026-12-14T02:05:35-0500 SIGNAL B-shadow/B BROKCAT 83MN9Y9Fkb8yjvbBuSssf7do6QS2FJquj5RRTQTkpump mc=98188 liq=20093 m5=12389 regime:B_paused_in_COLD;age_basis=pool
+2026-12-14T02:05:35-0500 RUN ok seen=123 new=11 closed=1 open=31 total=2165 calls={'gecko': 5, 'dex': 5, 'errors': 0, '429': 0} 14.6s
