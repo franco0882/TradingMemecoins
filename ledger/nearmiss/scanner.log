@@ -1832,3 +1832,5 @@
 2026-12-14T02:15:35-0500 SIGNAL R-band/R SATOSHI EWDBfqBJNxKJ5uzNyeConfXfbYqCVGtEufffJNjKixGo mc=107102 liq=23625 m5=27041 mcap_outside_R_range_300k-5M(below);event_unconfirmed(research must verify novel event+catalyst tree)
 2026-12-14T02:15:35-0500 SIGNAL B-shadow/B XPAY GGq5UKHA9jFGmRumKaXuH9ffFvcBQ46zNsPNiWHapump mc=46564 liq=39992 m5=17391 regime:B_paused_in_COLD;age_basis=pool
 2026-12-14T02:15:35-0500 RUN ok seen=126 new=2 closed=0 open=39 total=2173 calls={'gecko': 5, 'dex': 5, 'errors': 0, '429': 0} 14.6s
+2026-12-14T02:20:35-0500 SIGNAL A-nearmiss/A GLOOSH 4di4YUpe8Fn3SFbN1hXw1ZipgscDh61WLbbYixegpump mc=104111 liq=22388 m5=26757 vol5m<50k;liq<30k;catalyst=unverified
+2026-12-14T02:20:35-0500 RUN ok seen=126 new=1 closed=5 open=35 total=2174 calls={'gecko': 5, 'dex': 5, 'errors': 0, '429': 0} 14.6s
