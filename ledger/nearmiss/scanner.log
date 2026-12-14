@@ -1801,3 +1801,12 @@
 2026-12-13T12:25:35-0500 RUN ok seen=121 new=6 closed=0 open=39 total=2145 calls={'gecko': 5, 'dex': 5, 'errors': 0, '429': 0} 14.6s
 2026-12-13T12:30:35-0500 SIGNAL R-band/R GPT6.3 9X3DR7dsDtXPLNKbEe7w5iebYQsyYsGGJaFNUWnhpump mc=108844 liq=20362 m5=3878 mcap_outside_R_range_300k-5M(below);event_unconfirmed(research must verify novel event+catalyst tree)
 2026-12-13T12:30:35-0500 RUN ok seen=120 new=1 closed=10 open=30 total=2146 calls={'gecko': 5, 'dex': 5, 'errors': 0, '429': 0} 14.6s
+2026-12-14T02:03:05-0500 SIGNAL R-band/R Starknet 9RZYzE1pHxaQXU8dBbQiNWsQhX54eCMEeTW5Pq7UX7oP mc=198608 liq=142728 m5=277048 mcap_outside_R_range_300k-5M(below);event_unconfirmed(research must verify novel event+catalyst tree)
+2026-12-14T02:03:05-0500 SIGNAL B-shadow/B RUNE BviYtfn4ZEvqvuPf5DVsyzDuEU8mFNipLAfasFStpump mc=78761 liq=23096 m5=24919 regime:B_paused_in_COLD;age_basis=pool
+2026-12-14T02:03:05-0500 SIGNAL R-band/R GLOOSH 4di4YUpe8Fn3SFbN1hXw1ZipgscDh61WLbbYixegpump mc=169843 liq=26705 m5=24867 mcap_outside_R_range_300k-5M(below);event_unconfirmed(research must verify novel event+catalyst tree)
+2026-12-14T02:03:05-0500 SIGNAL R-band/R XPAY F7Gk2MmYS7StQn5EwQURcJCAA5t51TsEPKDPoRkkApAy mc=283855 liq=57319 m5=16795 mcap_outside_R_range_300k-5M(below);event_unconfirmed(research must verify novel event+catalyst tree)
+2026-12-14T02:03:05-0500 SIGNAL R-band/R TENEO C8kSi8PbE2wSEuCBXk2YpSmJNmW9E15Pura9GD7HrD6A mc=146639 liq=49684 m5=10919 mcap_outside_R_range_300k-5M(below);event_unconfirmed(research must verify novel event+catalyst tree)
+2026-12-14T02:03:05-0500 SIGNAL R-band/R POLYBEAR CFNunHXyEyAMn5VBHfgh4iUuePCdeuCc2rTG8Ppopump mc=151743 liq=38552 m5=629 mcap_outside_R_range_300k-5M(below);event_unconfirmed(research must verify novel event+catalyst tree)
+2026-12-14T02:03:05-0500 SIGNAL R-band/R ETCHY GM8EysYT8NRSsoULdeYShbRsUdhoUoiB9EN4eW3YETCH mc=7018882 liq=281382 m5=442 mcap_outside_R_range_300k-5M(above);event_unconfirmed(research must verify novel event+catalyst tree)
+2026-12-14T02:03:05-0500 SIGNAL R-band/R FRONTIER 58QyXQ1UDgHh64EiTsCeevVM9cLPqBDNf3qZE6EdfUhZ mc=275388 liq=111296 m5=36 mcap_outside_R_range_300k-5M(below);event_unconfirmed(research must verify novel event+catalyst tree)
+2026-12-14T02:03:05-0500 RUN ok seen=133 new=8 closed=17 open=21 total=2154 calls={'gecko': 5, 'dex': 5, 'errors': 0, '429': 0} 14.6s
