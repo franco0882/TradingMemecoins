@@ -1859,3 +1859,8 @@
 2026-12-14T22:40:35-0500 SIGNAL A-nearmiss/A DOLLAR FpmNqSwJUrY5TQiCQJ3MrfkzAoKh63TPyoZJ18BPpump mc=64337 liq=15066 m5=79448 liq<30k;catalyst=unverified
 2026-12-14T22:40:35-0500 SIGNAL B-shadow/B DOLLAR FpmNqSwJUrY5TQiCQJ3MrfkzAoKh63TPyoZJ18BPpump mc=64337 liq=15066 m5=79448 regime:B_paused_in_COLD;age_basis=pool
 2026-12-14T22:40:35-0500 RUN ok seen=119 new=3 closed=2 open=35 total=2195 calls={'gecko': 5, 'dex': 5, 'errors': 0, '429': 0} 14.6s
+2026-12-14T22:45:35-0500 SIGNAL FULL-PASS/A PHman AQJSs2ZY8TXAjc9L882AfSrqMbkMiBUpFhCwbUYwse1i mc=119411 liq=166925 m5=466463 none_quant(all A volume/liquidity/price gates pass); catalyst=unverified(<10min X event not checked)
+2026-12-14T22:45:35-0500 SIGNAL FULL-PASS/A FRONTIER 58QyXQ1UDgHh64EiTsCeevVM9cLPqBDNf3qZE6EdfUhZ mc=277838 liq=118513 m5=63658 none_quant(all A volume/liquidity/price gates pass); catalyst=unverified(<10min X event not checked)
+2026-12-14T22:45:35-0500 SIGNAL B-shadow/B PHman AQJSs2ZY8TXAjc9L882AfSrqMbkMiBUpFhCwbUYwse1i mc=119411 liq=166925 m5=466463 regime:B_paused_in_COLD;age_basis=pool
+2026-12-14T22:45:35-0500 SIGNAL B-shadow/B FRENS E1xPujss771TsCU8Fntvi1Ca9RGSWuaZtoJTYMbQpump mc=129134 liq=44490 m5=10971 regime:B_paused_in_COLD;age_basis=pool
+2026-12-14T22:45:35-0500 RUN ok seen=118 new=4 closed=0 open=39 total=2199 calls={'gecko': 5, 'dex': 5, 'errors': 0, '429': 0} 14.6s
