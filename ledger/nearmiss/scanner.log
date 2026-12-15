@@ -1844,3 +1844,9 @@
 2026-12-14T22:28:42-0500 SIGNAL R-band/R FRONTIER 58QyXQ1UDgHh64EiTsCeevVM9cLPqBDNf3qZE6EdfUhZ mc=271321 liq=101825 m5=1951 mcap_outside_R_range_300k-5M(below);event_unconfirmed(research must verify novel event+catalyst tree)
 2026-12-14T22:28:42-0500 SIGNAL R-band/R MU MUxEsUKSMACyw5fZf68wxf5FLnZVhtU9CwH8uNNGay1 mc=5555771 liq=3730295 m5=0 mcap_outside_R_range_300k-5M(above);event_unconfirmed(research must verify novel event+catalyst tree)
 2026-12-14T22:28:42-0500 RUN ok seen=127 new=9 closed=19 open=25 total=2183 calls={'gecko': 5, 'dex': 5, 'errors': 0, '429': 0} 14.7s
+2026-12-14T22:30:35-0500 SIGNAL FULL-PASS/A HAMX CPeMs4eYYK7r2eeZa7qGKVjyEGRGhDKKvrtuGcBmRHgq mc=65351 liq=110899 m5=564392 none_quant(all A volume/liquidity/price gates pass); catalyst=unverified(<10min X event not checked)
+2026-12-14T22:30:35-0500 SIGNAL FULL-PASS/A TWO By7wHAPSZsjCT29UzpuNk73AVUkUhWE9sE5QE7pJesjv mc=333214 liq=183222 m5=79558 none_quant(all A volume/liquidity/price gates pass); catalyst=unverified(<10min X event not checked)
+2026-12-14T22:30:35-0500 SIGNAL B-shadow/B HAMX CPeMs4eYYK7r2eeZa7qGKVjyEGRGhDKKvrtuGcBmRHgq mc=65351 liq=110899 m5=564392 regime:B_paused_in_COLD;age_basis=pool
+2026-12-14T22:30:35-0500 SIGNAL A-nearmiss/A AgenC 5yC9BM8KUsJTPbWPLfA2N8qH1s9V8DQ3Vcw1G6Jdpump mc=2797087 liq=194632 m5=37339 vol5m<50k;catalyst=unverified
+2026-12-14T22:30:35-0500 SIGNAL A-nearmiss/A TENEO C8kSi8PbE2wSEuCBXk2YpSmJNmW9E15Pura9GD7HrD6A mc=331631 liq=47891 m5=32668 vol5m<50k;catalyst=unverified
+2026-12-14T22:30:35-0500 RUN ok seen=118 new=5 closed=0 open=30 total=2188 calls={'gecko': 5, 'dex': 5, 'errors': 0, '429': 0} 14.6s
