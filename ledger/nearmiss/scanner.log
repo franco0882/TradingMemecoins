@@ -1889,3 +1889,5 @@
 2026-12-15T18:50:35-0500 SIGNAL FULL-PASS/A GEN 2RQV5j56tPF5M9kSoUat4XQ9A2icRZfQAUgCvAZ72Boa mc=110256 liq=179681 m5=274597 none_quant(all A volume/liquidity/price gates pass); catalyst=unverified(<10min X event not checked)
 2026-12-15T18:50:35-0500 SIGNAL B-shadow/B GEN 2RQV5j56tPF5M9kSoUat4XQ9A2icRZfQAUgCvAZ72Boa mc=110256 liq=179681 m5=274597 regime:B_paused_in_COLD;age_basis=pool
 2026-12-15T18:50:35-0500 RUN ok seen=122 new=2 closed=3 open=29 total=2220 calls={'gecko': 5, 'dex': 5, 'errors': 0, '429': 0} 14.5s
+2026-12-15T18:55:35-0500 SIGNAL B-shadow/B Chudstool 9ACJivErcKxqSLkdntHpT5WLYbuWGsKqXenpCJ9Gpump mc=47150 liq=17640 m5=24954 regime:B_paused_in_COLD;age_basis=pool
+2026-12-15T18:55:35-0500 RUN ok seen=125 new=1 closed=6 open=24 total=2221 calls={'gecko': 5, 'dex': 5, 'errors': 0, '429': 0} 14.5s
