@@ -1874,3 +1874,10 @@
 2026-12-15T18:38:52-0500 SIGNAL R-band/R BitBalls 9yABYQpocMmrJq3HNvLUKeN3MdHsxeaj1XUY5x6Ppump mc=240892 liq=30942 m5=9438 mcap_outside_R_range_300k-5M(below);event_unconfirmed(research must verify novel event+catalyst tree)
 2026-12-15T18:38:52-0500 SIGNAL R-band/R FRONTIER 58QyXQ1UDgHh64EiTsCeevVM9cLPqBDNf3qZE6EdfUhZ mc=296705 liq=94590 m5=4 mcap_outside_R_range_300k-5M(below);event_unconfirmed(research must verify novel event+catalyst tree)
 2026-12-15T18:38:52-0500 RUN ok seen=135 new=9 closed=26 open=22 total=2208 calls={'gecko': 5, 'dex': 5, 'errors': 0, '429': 0} 14.5s
+2026-12-15T18:40:34-0500 SIGNAL FULL-PASS/A G20 4rHxvcRowPbAoPqfwPu4v2HbDigC1WuYwjyfPaDyXvuE mc=58960 liq=103651 m5=396169 none_quant(all A volume/liquidity/price gates pass); catalyst=unverified(<10min X event not checked)
+2026-12-15T18:40:34-0500 SIGNAL FULL-PASS/A TWO A6fJ17wQ46737zFYabjBW7nsdrMTsBT8K1z6eZagk5kN mc=215234 liq=77418 m5=194093 none_quant(all A volume/liquidity/price gates pass); catalyst=unverified(<10min X event not checked)
+2026-12-15T18:40:34-0500 SIGNAL FULL-PASS/A DMR 63hc4n3M1wjJCie9Ri1t78971Ky51uH3MBkr1dYBpump mc=1374056 liq=83803 m5=59489 none_quant(all A volume/liquidity/price gates pass); catalyst=unverified(<10min X event not checked)
+2026-12-15T18:40:34-0500 SIGNAL B-shadow/B G20 4rHxvcRowPbAoPqfwPu4v2HbDigC1WuYwjyfPaDyXvuE mc=58960 liq=103651 m5=396169 regime:B_paused_in_COLD;age_basis=pool
+2026-12-15T18:40:34-0500 SIGNAL A-nearmiss/A ANT ANTBTZQ1EUuTxUs3tfeampxdqTWPHmwyJmcWj4xoAyNe mc=5754641 liq=3198112 m5=29494 vol5m<50k;catalyst=unverified
+2026-12-15T18:40:34-0500 SIGNAL A-nearmiss/A BitBalls 9yABYQpocMmrJq3HNvLUKeN3MdHsxeaj1XUY5x6Ppump mc=237740 liq=32616 m5=28241 vol5m<50k;catalyst=unverified
+2026-12-15T18:40:35-0500 RUN ok seen=126 new=6 closed=0 open=28 total=2214 calls={'gecko': 5, 'dex': 5, 'errors': 0, '429': 0} 14.5s
