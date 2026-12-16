@@ -1942,3 +1942,12 @@
 2026-12-16T15:10:35-0500 SIGNAL R-band/R PocketBrok EQ4DWJ7mqYh1f1k5bGHeG7prsGmE8KUV9VjyC9jgpump mc=202941 liq=27445 m5=40337 mcap_outside_R_range_300k-5M(below);event_unconfirmed(research must verify novel event+catalyst tree)
 2026-12-16T15:10:35-0500 SIGNAL A-nearmiss/A FOLIO 66V2jpgdNsRaw2hukXAb1sTysUHsBkPUqaPNyoQqpump mc=64847 liq=51417 m5=36296 vol5m<50k;catalyst=unverified
 2026-12-16T15:10:35-0500 RUN ok seen=118 new=4 closed=0 open=35 total=2263 calls={'gecko': 5, 'dex': 5, 'errors': 0, '429': 0} 14.7s
+2026-12-16T15:15:35-0500 SIGNAL FULL-PASS/A NOAH GAQvU8LTyv4rVFxTFH5n54j7pi1Ut3nu841SqXyadhpb mc=74743 liq=137387 m5=337565 none_quant(all A volume/liquidity/price gates pass); catalyst=unverified(<10min X event not checked)
+2026-12-16T15:15:35-0500 SIGNAL FULL-PASS/A ASSTRA 9XoRJNkmc5zQ1BvZdQU8jMTj2UA6uYJmH728AYTopump mc=115911 liq=30639 m5=85691 none_quant(all A volume/liquidity/price gates pass); catalyst=unverified(<10min X event not checked)
+2026-12-16T15:15:35-0500 SIGNAL FULL-PASS/A QUOTA BCP7KBtun1QbJXRsqxqfAZHChtyFM85WCZdijoZ1pump mc=298969 liq=36565 m5=56661 none_quant(all A volume/liquidity/price gates pass); catalyst=unverified(<10min X event not checked)
+2026-12-16T15:15:35-0500 SIGNAL B-shadow/B NOAH GAQvU8LTyv4rVFxTFH5n54j7pi1Ut3nu841SqXyadhpb mc=74743 liq=137387 m5=337565 regime:B_paused_in_COLD;age_basis=pool
+2026-12-16T15:15:35-0500 SIGNAL R-band/R ASSTRA 9XoRJNkmc5zQ1BvZdQU8jMTj2UA6uYJmH728AYTopump mc=115911 liq=30639 m5=85691 mcap_outside_R_range_300k-5M(below);event_unconfirmed(research must verify novel event+catalyst tree)
+2026-12-16T15:15:35-0500 SIGNAL R-band/R QUOTA BCP7KBtun1QbJXRsqxqfAZHChtyFM85WCZdijoZ1pump mc=298969 liq=36565 m5=56661 mcap_outside_R_range_300k-5M(below);event_unconfirmed(research must verify novel event+catalyst tree)
+2026-12-16T15:15:35-0500 SIGNAL A-nearmiss/A VAR HyJtuKyqxSB4ncfQCa6pmmeXbTLBGNR13XdCuboPpump mc=59999 liq=49636 m5=36139 vol5m<50k;catalyst=unverified
+2026-12-16T15:15:35-0500 SIGNAL A-nearmiss/A Kimchi CSocnzcRpgSCr1naKcNTieWZUxb6rABe45j844m7pump mc=1678002 liq=115023 m5=32688 vol5m<50k;catalyst=unverified
+2026-12-16T15:15:35-0500 RUN ok seen=118 new=8 closed=0 open=43 total=2271 calls={'gecko': 5, 'dex': 5, 'errors': 0, '429': 0} 14.6s
