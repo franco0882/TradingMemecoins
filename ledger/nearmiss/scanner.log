@@ -1916,3 +1916,4 @@
 2026-12-16T05:30:35-0500 SIGNAL A-nearmiss/A Achi 7vyEg5W8vQhk9fnu6TzXvTfmSncfdiWKjVWFxB4Fpump mc=506597 liq=52982 m5=27705 vol5m<50k;catalyst=unverified
 2026-12-16T05:30:35-0500 SIGNAL B-shadow/B FOLIO 3gHwnR8t5idk9aaMm9ieCV4Q1tukiqsZGRJo4hCopump mc=30450 liq=31039 m5=24033 regime:B_paused_in_COLD;age_basis=pool
 2026-12-16T05:30:35-0500 RUN ok seen=122 new=5 closed=1 open=31 total=2242 calls={'gecko': 5, 'dex': 5, 'errors': 0, '429': 0} 14.7s
+2026-12-16T05:35:35-0500 RUN ok seen=121 new=0 closed=2 open=29 total=2242 calls={'gecko': 5, 'dex': 5, 'errors': 0, '429': 0} 15.0s
