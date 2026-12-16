@@ -1905,3 +1905,5 @@
 2026-12-16T05:17:12-0500 SIGNAL R-band/R ANT ANTBTZQ1EUuTxUs3tfeampxdqTWPHmwyJmcWj4xoAyNe mc=5777210 liq=3342778 m5=932 mcap_outside_R_range_300k-5M(above);event_unconfirmed(research must verify novel event+catalyst tree)
 2026-12-16T05:17:12-0500 SIGNAL R-band/R Calla 5Uu5k3Lmsuj3Txfj8eQvURcAVVeBuzhg4jv3VqmNJpbe mc=234192 liq=33572 m5=0 mcap_outside_R_range_300k-5M(below);event_unconfirmed(research must verify novel event+catalyst tree)
 2026-12-16T05:17:12-0500 RUN ok seen=120 new=13 closed=11 open=26 total=2234 calls={'gecko': 5, 'dex': 5, 'errors': 0, '429': 0} 14.6s
+2026-12-16T05:20:35-0500 SIGNAL R-band/R TAIL BixZeZKexPcCBjryjKcgosb1GvUob5aaMs53fHqKzJRg mc=5209440 liq=37488 m5=10992 mcap_outside_R_range_300k-5M(above);event_unconfirmed(research must verify novel event+catalyst tree)
+2026-12-16T05:20:35-0500 RUN ok seen=117 new=1 closed=1 open=26 total=2235 calls={'gecko': 5, 'dex': 5, 'errors': 0, '429': 0} 14.7s
