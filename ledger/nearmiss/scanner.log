@@ -1907,3 +1907,6 @@
 2026-12-16T05:17:12-0500 RUN ok seen=120 new=13 closed=11 open=26 total=2234 calls={'gecko': 5, 'dex': 5, 'errors': 0, '429': 0} 14.6s
 2026-12-16T05:20:35-0500 SIGNAL R-band/R TAIL BixZeZKexPcCBjryjKcgosb1GvUob5aaMs53fHqKzJRg mc=5209440 liq=37488 m5=10992 mcap_outside_R_range_300k-5M(above);event_unconfirmed(research must verify novel event+catalyst tree)
 2026-12-16T05:20:35-0500 RUN ok seen=117 new=1 closed=1 open=26 total=2235 calls={'gecko': 5, 'dex': 5, 'errors': 0, '429': 0} 14.7s
+2026-12-16T05:25:35-0500 SIGNAL A-nearmiss/A dumsday 7ETsHK99heMtRNg4pupgVZyEV4NvV1a2aNtkaLbuc1sq mc=76916 liq=19302 m5=33443 vol5m<50k;liq<30k;catalyst=unverified
+2026-12-16T05:25:35-0500 SIGNAL B-shadow/B dumsday 7ETsHK99heMtRNg4pupgVZyEV4NvV1a2aNtkaLbuc1sq mc=76916 liq=19302 m5=33443 regime:B_paused_in_COLD;age_basis=pool
+2026-12-16T05:25:35-0500 RUN ok seen=118 new=2 closed=1 open=27 total=2237 calls={'gecko': 5, 'dex': 5, 'errors': 0, '429': 0} 14.6s
