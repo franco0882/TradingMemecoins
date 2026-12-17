@@ -2010,3 +2010,10 @@
 2026-12-17T09:35:35-0500 SIGNAL FULL-PASS/A MRNA MRNAzXzhNcaEXJPibHEn8cd4vyekCDiivTyEwswLUCT mc=173047 liq=142379 m5=86470 none_quant(all A volume/liquidity/price gates pass); catalyst=unverified(<10min X event not checked)
 2026-12-17T09:35:35-0500 SIGNAL B-shadow/B POUCH GVoDBQs6PgGC8CULYggz2whVWcJzhDq22bGUH2HLXKAx mc=64566 liq=15061 m5=11705 regime:B_paused_in_COLD;age_basis=pool
 2026-12-17T09:35:35-0500 RUN ok seen=126 new=6 closed=0 open=38 total=2317 calls={'gecko': 5, 'dex': 5, 'errors': 0, '429': 0} 14.6s
+2026-12-17T09:40:35-0500 SIGNAL A-nearmiss/A XPAY B4xZoE9a84v8663nQP4swpy7f6HCriSdJzHDtZGxpump mc=58265 liq=48629 m5=33007 vol5m<50k;catalyst=unverified
+2026-12-17T09:40:35-0500 SIGNAL A-nearmiss/A VAR 8tWjBRiGiEEB4Vgtg6RaB8eYX6ppwfh3Gup81mT9pump mc=55199 liq=47187 m5=31483 vol5m<50k;catalyst=unverified
+2026-12-17T09:40:35-0500 SIGNAL B-shadow/B VAR 8tWjBRiGiEEB4Vgtg6RaB8eYX6ppwfh3Gup81mT9pump mc=55199 liq=47187 m5=31483 regime:B_paused_in_COLD;age_basis=pool
+2026-12-17T09:40:35-0500 SIGNAL A-nearmiss/A TENEO Geuu6gbdxjmjRMomfnAybs1TSQmUSZt9qeHoPi9gpump mc=57511 liq=48136 m5=30324 vol5m<50k;catalyst=unverified
+2026-12-17T09:40:35-0500 SIGNAL B-shadow/B TENEO Geuu6gbdxjmjRMomfnAybs1TSQmUSZt9qeHoPi9gpump mc=57511 liq=48136 m5=30324 regime:B_paused_in_COLD;age_basis=pool
+2026-12-17T09:40:35-0500 SIGNAL A-nearmiss/A Pnut 2qEHjDLDLbuBgRYvsxhc5D6uDWAivNFZGan56P1tpump mc=6228318 liq=888816 m5=25504 vol5m<50k;catalyst=unverified
+2026-12-17T09:40:35-0500 RUN ok seen=124 new=6 closed=0 open=44 total=2323 calls={'gecko': 5, 'dex': 5, 'errors': 0, '429': 0} 14.6s
