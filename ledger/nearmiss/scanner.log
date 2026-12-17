@@ -2070,3 +2070,6 @@
 2026-12-17T18:00:35-0500 SIGNAL A-nearmiss/A CLAUDIA 2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM mc=13444935 liq=558766 m5=37398 vol5m<50k;catalyst=unverified
 2026-12-17T18:00:35-0500 SIGNAL B-shadow/B KATAKANA 76rQ9eDLHyB2rfTnER9AcmNzQPna9toVXNLLXFwMpump mc=59596 liq=17222 m5=23363 regime:B_paused_in_COLD;age_basis=pool
 2026-12-17T18:00:35-0500 RUN ok seen=128 new=2 closed=1 open=41 total=2366 calls={'gecko': 5, 'dex': 5, 'errors': 0, '429': 0} 14.6s
+2026-12-17T18:05:34-0500 SIGNAL R-band/R katakana 6QqBQebUsqon1yBLXD3o8DUY18oduPFLsvdUdx4mpump mc=128194 liq=23573 m5=57033 mcap_outside_R_range_300k-5M(below);event_unconfirmed(research must verify novel event+catalyst tree)
+2026-12-17T18:05:34-0500 SIGNAL A-nearmiss/A BABA BABANGA4JE7Kkam4nTrALAwAVgsNJUuFJnnkF7S16BZp mc=201277 liq=105909 m5=37074 vol5m<50k;catalyst=unverified
+2026-12-17T18:05:34-0500 RUN ok seen=128 new=2 closed=0 open=43 total=2368 calls={'gecko': 5, 'dex': 5, 'errors': 0, '429': 0} 14.6s
