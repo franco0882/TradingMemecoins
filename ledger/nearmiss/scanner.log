@@ -1965,3 +1965,6 @@
 2026-12-16T20:25:35-0500 SIGNAL FULL-PASS/A Optimus Eu5M91QVi13iFKue3mW9LugygZwan6VJr9i3YsWUKJDk mc=78130 liq=124180 m5=468882 none_quant(all A volume/liquidity/price gates pass); catalyst=unverified(<10min X event not checked)
 2026-12-16T20:25:35-0500 SIGNAL B-shadow/B Optimus Eu5M91QVi13iFKue3mW9LugygZwan6VJr9i3YsWUKJDk mc=78130 liq=124180 m5=468882 regime:B_paused_in_COLD;age_basis=pool
 2026-12-16T20:25:35-0500 RUN ok seen=128 new=2 closed=0 open=37 total=2282 calls={'gecko': 5, 'dex': 5, 'errors': 0, '429': 0} 14.6s
+2026-12-16T20:30:34-0500 SIGNAL A-nearmiss/A INUFLATION 6i819kYsBtXwfNxjYcrQUJPkwAz4sybpG2GKLWWqpump mc=65132 liq=16504 m5=58139 liq<30k;catalyst=unverified
+2026-12-16T20:30:34-0500 SIGNAL B-shadow/B INUFLATION 6i819kYsBtXwfNxjYcrQUJPkwAz4sybpG2GKLWWqpump mc=65132 liq=16504 m5=58139 regime:B_paused_in_COLD;age_basis=pool
+2026-12-16T20:30:34-0500 RUN ok seen=125 new=2 closed=0 open=39 total=2284 calls={'gecko': 5, 'dex': 5, 'errors': 0, '429': 0} 14.6s
