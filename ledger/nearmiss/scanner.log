@@ -1999,3 +1999,7 @@
 2026-12-17T09:29:29-0500 SIGNAL R-band/R MRNA MRNAzXzhNcaEXJPibHEn8cd4vyekCDiivTyEwswLUCT mc=186177 liq=155255 m5=6330 mcap_outside_R_range_300k-5M(below);event_unconfirmed(research must verify novel event+catalyst tree)
 2026-12-17T09:29:29-0500 SIGNAL R-band/R Pnut 2qEHjDLDLbuBgRYvsxhc5D6uDWAivNFZGan56P1tpump mc=6568663 liq=913736 m5=633 mcap_outside_R_range_300k-5M(above);event_unconfirmed(research must verify novel event+catalyst tree)
 2026-12-17T09:29:29-0500 RUN ok seen=133 new=8 closed=17 open=29 total=2308 calls={'gecko': 5, 'dex': 5, 'errors': 0, '429': 0} 14.6s
+2026-12-17T09:30:59-0500 SIGNAL A-nearmiss/A SPCX SPCXxcqXj6e5dJDVNovHN8744zkbhM2bYudU45BimGb mc=15659024 liq=2337421 m5=41209 vol5m<50k;catalyst=unverified
+2026-12-17T09:30:59-0500 SIGNAL A-nearmiss/A FOLIO D8tEB5c86xJAJdhaSgsTrtoxrVT7wQSw55Go4vapump mc=52823 liq=45472 m5=32376 vol5m<50k;catalyst=unverified
+2026-12-17T09:30:59-0500 SIGNAL B-shadow/B FOLIO D8tEB5c86xJAJdhaSgsTrtoxrVT7wQSw55Go4vapump mc=52823 liq=45472 m5=32376 regime:B_paused_in_COLD;age_basis=pool
+2026-12-17T09:30:59-0500 RUN ok seen=128 new=3 closed=0 open=32 total=2311 calls={'gecko': 7, 'dex': 5, 'errors': 0, '429': 2} 38.7s
