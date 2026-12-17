@@ -1989,3 +1989,4 @@
 2026-12-17T02:35:35-0500 SIGNAL A-nearmiss/A SPCX SPCXxcqXj6e5dJDVNovHN8744zkbhM2bYudU45BimGb mc=15571283 liq=2358017 m5=26420 vol5m<50k;catalyst=unverified
 2026-12-17T02:35:35-0500 SIGNAL R-band/R Nubo 5qfKgvDipHr2VHNmcVbpf8d9aMzH3GEaMdNAnJ4T7JPu mc=158934 liq=15147 m5=12436 mcap_outside_R_range_300k-5M(below);event_unconfirmed(research must verify novel event+catalyst tree)
 2026-12-17T02:35:35-0500 RUN ok seen=124 new=7 closed=0 open=39 total=2300 calls={'gecko': 5, 'dex': 5, 'errors': 0, '429': 0} 14.6s
+2026-12-17T02:40:35-0500 RUN ok seen=124 new=0 closed=1 open=38 total=2300 calls={'gecko': 5, 'dex': 5, 'errors': 0, '429': 0} 14.6s
