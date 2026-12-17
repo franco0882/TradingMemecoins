@@ -2056,3 +2056,6 @@
 2026-12-17T17:48:31-0500 SIGNAL R-band/R ANT ANTBTZQ1EUuTxUs3tfeampxdqTWPHmwyJmcWj4xoAyNe mc=5900381 liq=113547 m5=2722 mcap_outside_R_range_300k-5M(above);event_unconfirmed(research must verify novel event+catalyst tree)
 2026-12-17T17:48:31-0500 SIGNAL R-band/R bun HkLmW2gMNcdRXTJUraMveE6JN7HepnsyAbMfJcz3pump mc=281893 liq=37163 m5=1264 mcap_outside_R_range_300k-5M(below);event_unconfirmed(research must verify novel event+catalyst tree)
 2026-12-17T17:48:31-0500 RUN ok seen=135 new=6 closed=20 open=31 total=2355 calls={'gecko': 5, 'dex': 5, 'errors': 0, '429': 0} 14.6s
+2026-12-17T17:50:35-0500 SIGNAL FULL-PASS/A KATAKANA 6rb3ggJUPBJKBwr3WZvGh2YVWARuefYpwvHgNAT73uX mc=51122 liq=89278 m5=373385 none_quant(all A volume/liquidity/price gates pass); catalyst=unverified(<10min X event not checked)
+2026-12-17T17:50:35-0500 SIGNAL B-shadow/B KATAKANA 6rb3ggJUPBJKBwr3WZvGh2YVWARuefYpwvHgNAT73uX mc=51122 liq=89278 m5=373385 regime:B_paused_in_COLD;age_basis=pool
+2026-12-17T17:50:35-0500 RUN ok seen=128 new=2 closed=0 open=33 total=2357 calls={'gecko': 5, 'dex': 5, 'errors': 0, '429': 0} 14.6s
