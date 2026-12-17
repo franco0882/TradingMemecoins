@@ -1962,3 +1962,6 @@
 2026-12-16T20:20:35-0500 SIGNAL B-shadow/B whale FLFNJdyWDTdCJMaSKcKuZEDbMKb34qBQw54NHCUFxpcp mc=31992 liq=15016 m5=17347 regime:B_paused_in_COLD;age_basis=pool
 2026-12-16T20:20:35-0500 SIGNAL B-shadow/B whale 76e82AeE59hPAA68jStcXkGpsNC1C4Cog4EvL9f1pump mc=80457 liq=17900 m5=14100 regime:B_paused_in_COLD;age_basis=pool
 2026-12-16T20:20:35-0500 RUN ok seen=129 new=5 closed=0 open=35 total=2280 calls={'gecko': 5, 'dex': 5, 'errors': 0, '429': 0} 14.6s
+2026-12-16T20:25:35-0500 SIGNAL FULL-PASS/A Optimus Eu5M91QVi13iFKue3mW9LugygZwan6VJr9i3YsWUKJDk mc=78130 liq=124180 m5=468882 none_quant(all A volume/liquidity/price gates pass); catalyst=unverified(<10min X event not checked)
+2026-12-16T20:25:35-0500 SIGNAL B-shadow/B Optimus Eu5M91QVi13iFKue3mW9LugygZwan6VJr9i3YsWUKJDk mc=78130 liq=124180 m5=468882 regime:B_paused_in_COLD;age_basis=pool
+2026-12-16T20:25:35-0500 RUN ok seen=128 new=2 closed=0 open=37 total=2282 calls={'gecko': 5, 'dex': 5, 'errors': 0, '429': 0} 14.6s
