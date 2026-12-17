@@ -1976,3 +1976,4 @@
 2026-12-17T02:22:48-0500 SIGNAL R-band/R TOYS Gw4Np728nu3buz8PUyDXVGawCiC6A5XoZvKQDsKzYb1M mc=149736 liq=32849 m5=5482 mcap_outside_R_range_300k-5M(below);event_unconfirmed(research must verify novel event+catalyst tree)
 2026-12-17T02:22:48-0500 SIGNAL R-band/R ANT ANTBTZQ1EUuTxUs3tfeampxdqTWPHmwyJmcWj4xoAyNe mc=5861679 liq=369330 m5=1389 mcap_outside_R_range_300k-5M(above);event_unconfirmed(research must verify novel event+catalyst tree)
 2026-12-17T02:22:48-0500 RUN ok seen=132 new=3 closed=13 open=29 total=2290 calls={'gecko': 5, 'dex': 5, 'errors': 0, '429': 0} 14.6s
+2026-12-17T02:25:35-0500 RUN ok seen=128 new=0 closed=0 open=29 total=2290 calls={'gecko': 5, 'dex': 5, 'errors': 0, '429': 0} 14.6s
