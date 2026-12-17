@@ -2047,3 +2047,5 @@
 2026-12-17T14:25:35-0500 SIGNAL R-band/R SLEEPCAT F6sekqMpv9jJZnz6fck3mPZC9j7nrKNnv1qTtQf8pump mc=263685 liq=32581 m5=26871 mcap_outside_R_range_300k-5M(below);event_unconfirmed(research must verify novel event+catalyst tree)
 2026-12-17T14:25:35-0500 SIGNAL B-shadow/B SI-02 6LWxAQkCzLka3YfKp3QrChpKaB73E8h1d3ovz8D7pump mc=75331 liq=17560 m5=15928 regime:B_paused_in_COLD;age_basis=pool
 2026-12-17T14:25:35-0500 RUN ok seen=130 new=10 closed=0 open=52 total=2348 calls={'gecko': 5, 'dex': 5, 'errors': 0, '429': 0} 14.6s
+2026-12-17T14:30:35-0500 SIGNAL B-shadow/B SLEEPCAT F6sekqMpv9jJZnz6fck3mPZC9j7nrKNnv1qTtQf8pump mc=64738 liq=15990 m5=32374 regime:B_paused_in_COLD;age_basis=pool
+2026-12-17T14:30:35-0500 RUN ok seen=131 new=1 closed=8 open=45 total=2349 calls={'gecko': 5, 'dex': 5, 'errors': 0, '429': 0} 14.6s
