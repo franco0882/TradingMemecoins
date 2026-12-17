@@ -2019,3 +2019,7 @@
 2026-12-17T09:40:35-0500 RUN ok seen=124 new=6 closed=0 open=44 total=2323 calls={'gecko': 5, 'dex': 5, 'errors': 0, '429': 0} 14.6s
 2026-12-17T09:45:35-0500 SIGNAL R-band/R Raul Ee36Ue8tGjc5sLsNvQSGGwrKj77RvbcJapb5eAa4FHtY mc=189321 liq=27498 m5=84332 mcap_outside_R_range_300k-5M(below);event_unconfirmed(research must verify novel event+catalyst tree)
 2026-12-17T09:45:35-0500 RUN ok seen=124 new=1 closed=3 open=42 total=2324 calls={'gecko': 5, 'dex': 5, 'errors': 0, '429': 0} 14.6s
+2026-12-17T14:13:02-0500 SIGNAL R-band/R AssCoin 6CTVRy1pZ31NwcToLHndZfrVwrtwuZCm2VeFr9J6pump mc=149989 liq=26305 m5=44548 mcap_outside_R_range_300k-5M(below);event_unconfirmed(research must verify novel event+catalyst tree)
+2026-12-17T14:13:02-0500 SIGNAL R-band/R X Money BHF5Z9irpsygdPuFrNLoTUYXh68NdWWBoPJ1rcPVKDJD mc=136645 liq=172249 m5=23271 mcap_outside_R_range_300k-5M(below);event_unconfirmed(research must verify novel event+catalyst tree)
+2026-12-17T14:13:02-0500 SIGNAL R-band/R PUMPERS EGyNbGXUGf1V7it2d9tvbUhVKKo65Z6XqGqL4pL8pump mc=119240 liq=31277 m5=11881 mcap_outside_R_range_300k-5M(below);event_unconfirmed(research must verify novel event+catalyst tree)
+2026-12-17T14:13:02-0500 RUN ok seen=132 new=3 closed=13 open=32 total=2327 calls={'gecko': 5, 'dex': 5, 'errors': 0, '429': 0} 14.8s
