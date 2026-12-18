@@ -2073,3 +2073,7 @@
 2026-12-17T18:05:34-0500 SIGNAL R-band/R katakana 6QqBQebUsqon1yBLXD3o8DUY18oduPFLsvdUdx4mpump mc=128194 liq=23573 m5=57033 mcap_outside_R_range_300k-5M(below);event_unconfirmed(research must verify novel event+catalyst tree)
 2026-12-17T18:05:34-0500 SIGNAL A-nearmiss/A BABA BABANGA4JE7Kkam4nTrALAwAVgsNJUuFJnnkF7S16BZp mc=201277 liq=105909 m5=37074 vol5m<50k;catalyst=unverified
 2026-12-17T18:05:34-0500 RUN ok seen=128 new=2 closed=0 open=43 total=2368 calls={'gecko': 5, 'dex': 5, 'errors': 0, '429': 0} 14.6s
+2026-12-17T20:49:12-0500 SIGNAL R-band/R GEN 87teUipoqS1vFDDDRSgNRmKKdNysNA4cC3iUTMy1Wqno mc=146428 liq=193331 m5=114370 mcap_outside_R_range_300k-5M(below);event_unconfirmed(research must verify novel event+catalyst tree)
+2026-12-17T20:49:12-0500 SIGNAL R-band/R POLSIA CGdXQv8HSMjB5XVc3TDD519EKKZx9cdiK7TUhy3upump mc=155917 liq=27245 m5=31839 mcap_outside_R_range_300k-5M(below);event_unconfirmed(research must verify novel event+catalyst tree)
+2026-12-17T20:49:12-0500 SIGNAL R-band/R BTCAT GTWpAYZSJjAsUAk5t67UZ3m7oRULXPL9PZ3sVXEXpump mc=112198 liq=21145 m5=23222 mcap_outside_R_range_300k-5M(below);event_unconfirmed(research must verify novel event+catalyst tree)
+2026-12-17T20:49:12-0500 RUN ok seen=135 new=3 closed=18 open=28 total=2371 calls={'gecko': 5, 'dex': 5, 'errors': 0, '429': 0} 14.6s
