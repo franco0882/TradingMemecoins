@@ -2116,3 +2116,10 @@
 2026-12-18T02:30:35-0500 SIGNAL B-shadow/B GIRLXIOM Dg79ZaaNr4KPn11pkQtwR4JufSAmpsB5fGtJYPBnKGvZ mc=75589 liq=41073 m5=11951 regime:B_paused_in_COLD;age_basis=pool
 2026-12-18T02:30:35-0500 SIGNAL B-shadow/B CHIBINEKO 57FUUH5jLhrtKYU8oj1HmZNrrYPZGGbJ79XFiYxdtJq mc=25559 liq=34152 m5=11811 regime:B_paused_in_COLD;age_basis=pool
 2026-12-18T02:30:35-0500 RUN ok seen=127 new=6 closed=3 open=33 total=2403 calls={'gecko': 5, 'dex': 5, 'errors': 0, '429': 0} 14.6s
+2026-12-18T02:35:35-0500 SIGNAL A-nearmiss/A SEND BEj4TYVRJAH1Dfv643KNnMpEMCZzmmFDTHAmPVYTAWne mc=135845 liq=25966 m5=38941 vol5m<50k;liq<30k;catalyst=unverified
+2026-12-18T02:35:35-0500 SIGNAL B-shadow/B SEND BEj4TYVRJAH1Dfv643KNnMpEMCZzmmFDTHAmPVYTAWne mc=135845 liq=25966 m5=38941 regime:B_paused_in_COLD;age_basis=pool
+2026-12-18T02:35:35-0500 SIGNAL R-band/R SEND BEj4TYVRJAH1Dfv643KNnMpEMCZzmmFDTHAmPVYTAWne mc=135845 liq=25966 m5=38941 mcap_outside_R_range_300k-5M(below);event_unconfirmed(research must verify novel event+catalyst tree)
+2026-12-18T02:35:35-0500 SIGNAL B-shadow/B Decider 8d9tnYBYaBqJnumU1uuvc6CsZuWPx7tPWHpyGEZtN7ry mc=29729 liq=30887 m5=35562 regime:B_paused_in_COLD;age_basis=pool
+2026-12-18T02:35:35-0500 SIGNAL A-nearmiss/A VAR 58BCMY6n3y6mKriSF6Va4ESAxTGnvAfhxwQrnErWpump mc=47814 liq=41953 m5=31004 vol5m<50k;catalyst=unverified
+2026-12-18T02:35:35-0500 SIGNAL B-shadow/B VAR 58BCMY6n3y6mKriSF6Va4ESAxTGnvAfhxwQrnErWpump mc=47814 liq=41953 m5=31004 regime:B_paused_in_COLD;age_basis=pool
+2026-12-18T02:35:35-0500 RUN ok seen=127 new=6 closed=0 open=39 total=2409 calls={'gecko': 5, 'dex': 5, 'errors': 0, '429': 0} 14.6s
