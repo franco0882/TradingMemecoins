@@ -2144,3 +2144,6 @@
 2026-12-18T09:10:34-0500 SIGNAL R-band/R gitworth DAgjw1fWCZCgoXm8Y6nRj7Xzo32jBwmihg9WBALzpump mc=101305 liq=19190 m5=39226 mcap_outside_R_range_300k-5M(below);event_unconfirmed(research must verify novel event+catalyst tree)
 2026-12-18T09:10:34-0500 SIGNAL R-band/R 🛡️ 9DoidhNhPkWnPvU2hZiiANr8deNYAMBkmc5HJwGBX727 mc=158553 liq=27910 m5=11259 mcap_outside_R_range_300k-5M(below);event_unconfirmed(research must verify novel event+catalyst tree)
 2026-12-18T09:10:34-0500 RUN ok seen=125 new=4 closed=0 open=44 total=2427 calls={'gecko': 5, 'dex': 5, 'errors': 0, '429': 0} 14.5s
+2026-12-18T09:15:35-0500 SIGNAL FULL-PASS/A GOOD  DAY Hf1RMswisvz89tZwoF9qcR9RTnTE4Ba155hhPkB78Bpr mc=71689 liq=120780 m5=186376 none_quant(all A volume/liquidity/price gates pass); catalyst=unverified(<10min X event not checked)
+2026-12-18T09:15:35-0500 SIGNAL B-shadow/B GOOD  DAY Hf1RMswisvz89tZwoF9qcR9RTnTE4Ba155hhPkB78Bpr mc=71689 liq=120780 m5=186376 regime:B_paused_in_COLD;age_basis=pool
+2026-12-18T09:15:35-0500 RUN ok seen=127 new=2 closed=1 open=45 total=2429 calls={'gecko': 5, 'dex': 5, 'errors': 0, '429': 0} 14.5s
