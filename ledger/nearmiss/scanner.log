@@ -2178,3 +2178,12 @@
 2026-12-18T13:55:34-0500 SIGNAL A-nearmiss/A Punch NV2RYH954cTJ3ckFUpvfqaQXU4ARqqDH3562nFSpump mc=1313451 liq=260322 m5=29307 vol5m<50k;catalyst=unverified
 2026-12-18T13:55:34-0500 RUN ok seen=126 new=4 closed=1 open=44 total=2454 calls={'gecko': 5, 'dex': 5, 'errors': 0, '429': 0} 14.6s
 2026-12-18T14:00:35-0500 RUN ok seen=128 new=0 closed=2 open=42 total=2454 calls={'gecko': 5, 'dex': 5, 'errors': 0, '429': 0} 14.6s
+2026-12-18T17:28:52-0500 SIGNAL R-band/R AGI 4MMkBxF62bRXw2wCRy8NXtLWDQb1apQ3vMf7gCfHVkXs mc=217894 liq=78814 m5=116054 mcap_outside_R_range_300k-5M(below);event_unconfirmed(research must verify novel event+catalyst tree)
+2026-12-18T17:28:52-0500 SIGNAL R-band/R GEN F2SfpjbHtKMa5CV6epzgMkcG72onVPsfyk3uyzQdbYbs mc=112131 liq=194125 m5=99966 mcap_outside_R_range_300k-5M(below);event_unconfirmed(research must verify novel event+catalyst tree)
+2026-12-18T17:28:52-0500 SIGNAL R-band/R BAWK 8J1rJYZN5S3zhFqm19mMY3pB7gW3CjJ3CM6VxczGpump mc=250394 liq=32494 m5=13878 mcap_outside_R_range_300k-5M(below);event_unconfirmed(research must verify novel event+catalyst tree)
+2026-12-18T17:28:52-0500 SIGNAL R-band/R ANT ANTBTZQ1EUuTxUs3tfeampxdqTWPHmwyJmcWj4xoAyNe mc=5952090 liq=3586364 m5=11402 mcap_outside_R_range_300k-5M(above);event_unconfirmed(research must verify novel event+catalyst tree)
+2026-12-18T17:28:52-0500 SIGNAL R-band/R CLANKER G67iqh2mqFcJw8ARqiD1rWEd2oR4WTkh4Cqwc94qpump mc=243566 liq=43581 m5=5931 mcap_outside_R_range_300k-5M(below);event_unconfirmed(research must verify novel event+catalyst tree)
+2026-12-18T17:28:52-0500 SIGNAL R-band/R HIGHER EVYrvi8aFbeGTkbxwxd1bHUUPdXV6ENUra3VB4Hipump mc=100636 liq=20342 m5=3627 mcap_outside_R_range_300k-5M(below);event_unconfirmed(research must verify novel event+catalyst tree)
+2026-12-18T17:28:52-0500 SIGNAL R-band/R JIMMY 38M2z4UCfZEkUHFzD48vhKQhFhNyRGto8pZbLjNipump mc=289172 liq=53770 m5=3112 mcap_outside_R_range_300k-5M(below);event_unconfirmed(research must verify novel event+catalyst tree)
+2026-12-18T17:28:52-0500 SIGNAL R-band/R AI Xoh6kNzYEUCTrmxsCuT4mVBVAZu6KC6vE1vDAA6FpA3 mc=129370 liq=23543 m5=0 mcap_outside_R_range_300k-5M(below);event_unconfirmed(research must verify novel event+catalyst tree)
+2026-12-18T17:28:52-0500 RUN ok seen=122 new=8 closed=14 open=36 total=2462 calls={'gecko': 5, 'dex': 5, 'errors': 0, '429': 0} 14.6s
