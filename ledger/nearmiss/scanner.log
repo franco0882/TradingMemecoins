@@ -2177,3 +2177,4 @@
 2026-12-18T13:55:34-0500 SIGNAL A-nearmiss/A SI 6RmDL8XbpvLvG8sraFDD4ugnRNPVkbyUtW5QNN5ipump mc=465588 liq=43469 m5=40528 vol5m<50k;catalyst=unverified
 2026-12-18T13:55:34-0500 SIGNAL A-nearmiss/A Punch NV2RYH954cTJ3ckFUpvfqaQXU4ARqqDH3562nFSpump mc=1313451 liq=260322 m5=29307 vol5m<50k;catalyst=unverified
 2026-12-18T13:55:34-0500 RUN ok seen=126 new=4 closed=1 open=44 total=2454 calls={'gecko': 5, 'dex': 5, 'errors': 0, '429': 0} 14.6s
+2026-12-18T14:00:35-0500 RUN ok seen=128 new=0 closed=2 open=42 total=2454 calls={'gecko': 5, 'dex': 5, 'errors': 0, '429': 0} 14.6s
