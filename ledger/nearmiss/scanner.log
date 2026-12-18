@@ -2105,3 +2105,7 @@
 2026-12-18T02:20:03-0500 SIGNAL R-band/R DMR AT1wGszQ5khHd4vjjkuptjQqLXFBbmzo48YhNaLh3zXn mc=9762544 liq=41133 m5=7124 mcap_outside_R_range_300k-5M(above);event_unconfirmed(research must verify novel event+catalyst tree)
 2026-12-18T02:20:03-0500 SIGNAL R-band/R swarms 74SBV4zDXxTRgv1pEMoECskKBkZHc2yGPnc7GYVepump mc=5691082 liq=949601 m5=251 mcap_outside_R_range_300k-5M(above);event_unconfirmed(research must verify novel event+catalyst tree)
 2026-12-18T02:20:03-0500 RUN ok seen=132 new=9 closed=17 open=31 total=2394 calls={'gecko': 5, 'dex': 5, 'errors': 0, '429': 0} 14.6s
+2026-12-18T02:25:35-0500 SIGNAL A-nearmiss/A 豆豆 77Tw6iXGaVLx1tQ9N79hEzZ2keDHU51ATBcwTBhYARFc mc=114258 liq=21524 m5=95430 liq<30k;catalyst=unverified
+2026-12-18T02:25:35-0500 SIGNAL B-shadow/B 豆豆 77Tw6iXGaVLx1tQ9N79hEzZ2keDHU51ATBcwTBhYARFc mc=114258 liq=21524 m5=95430 regime:B_paused_in_COLD;age_basis=pool
+2026-12-18T02:25:35-0500 SIGNAL R-band/R 豆豆 77Tw6iXGaVLx1tQ9N79hEzZ2keDHU51ATBcwTBhYARFc mc=114258 liq=21524 m5=95430 mcap_outside_R_range_300k-5M(below);event_unconfirmed(research must verify novel event+catalyst tree)
+2026-12-18T02:25:35-0500 RUN ok seen=128 new=3 closed=4 open=30 total=2397 calls={'gecko': 5, 'dex': 5, 'errors': 0, '429': 0} 14.6s
