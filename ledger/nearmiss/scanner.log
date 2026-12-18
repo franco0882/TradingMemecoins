@@ -2147,3 +2147,5 @@
 2026-12-18T09:15:35-0500 SIGNAL FULL-PASS/A GOOD  DAY Hf1RMswisvz89tZwoF9qcR9RTnTE4Ba155hhPkB78Bpr mc=71689 liq=120780 m5=186376 none_quant(all A volume/liquidity/price gates pass); catalyst=unverified(<10min X event not checked)
 2026-12-18T09:15:35-0500 SIGNAL B-shadow/B GOOD  DAY Hf1RMswisvz89tZwoF9qcR9RTnTE4Ba155hhPkB78Bpr mc=71689 liq=120780 m5=186376 regime:B_paused_in_COLD;age_basis=pool
 2026-12-18T09:15:35-0500 RUN ok seen=127 new=2 closed=1 open=45 total=2429 calls={'gecko': 5, 'dex': 5, 'errors': 0, '429': 0} 14.5s
+2026-12-18T09:20:35-0500 SIGNAL A-nearmiss/A QUOTA BCP7KBtun1QbJXRsqxqfAZHChtyFM85WCZdijoZ1pump mc=655870 liq=57500 m5=28273 vol5m<50k;catalyst=unverified
+2026-12-18T09:20:35-0500 RUN ok seen=127 new=1 closed=4 open=42 total=2430 calls={'gecko': 5, 'dex': 5, 'errors': 0, '429': 0} 14.6s
