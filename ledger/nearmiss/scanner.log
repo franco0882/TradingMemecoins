@@ -2082,3 +2082,12 @@
 2026-12-17T20:50:59-0500 SIGNAL B-shadow/B VAR 6LBwFhr2qCGrsVnbwgYjxwwgATY22dLpE36tbwzRpump mc=30446 liq=31217 m5=23538 regime:B_paused_in_COLD;age_basis=pool
 2026-12-17T20:50:59-0500 SIGNAL B-shadow/B CSM 4hvWeudgFvPhae6or4GYX5kVmDUvYM913HjkgVuEpump mc=29180 liq=30486 m5=23234 regime:B_paused_in_COLD;age_basis=pool
 2026-12-17T20:50:59-0500 RUN ok seen=127 new=4 closed=0 open=32 total=2375 calls={'gecko': 7, 'dex': 5, 'errors': 0, '429': 2} 38.7s
+2026-12-17T20:55:35-0500 SIGNAL FULL-PASS/A BYTE BEjY7UpzkHYdxihFbb39mZymWUJackgPPXeZbyZdK5bt mc=61680 liq=102754 m5=573186 none_quant(all A volume/liquidity/price gates pass); catalyst=unverified(<10min X event not checked)
+2026-12-17T20:55:35-0500 SIGNAL FULL-PASS/A BITCAT AVUjnmRnizm2g6mZEzidDbkdKdNhJbcQu95eufbiurJh mc=63440 liq=108123 m5=486085 none_quant(all A volume/liquidity/price gates pass); catalyst=unverified(<10min X event not checked)
+2026-12-17T20:55:35-0500 SIGNAL B-shadow/B BYTE BEjY7UpzkHYdxihFbb39mZymWUJackgPPXeZbyZdK5bt mc=61680 liq=102754 m5=573186 regime:B_paused_in_COLD;age_basis=pool
+2026-12-17T20:55:35-0500 SIGNAL B-shadow/B BITCAT AVUjnmRnizm2g6mZEzidDbkdKdNhJbcQu95eufbiurJh mc=63440 liq=108123 m5=486085 regime:B_paused_in_COLD;age_basis=pool
+2026-12-17T20:55:35-0500 SIGNAL A-nearmiss/A XPAY B64Q6BYShcVQCYVuvADZxP3GzzNkKGXQ6DW1wkA1pump mc=91814 liq=65839 m5=43982 vol5m<50k;catalyst=unverified
+2026-12-17T20:55:35-0500 SIGNAL A-nearmiss/A BTC 2WqJ35eJnJwL7tLxqnJxip74qs6SFRuskkmzk5fMpump mc=98074 liq=19021 m5=38777 vol5m<50k;liq<30k;catalyst=unverified
+2026-12-17T20:55:35-0500 SIGNAL B-shadow/B BTC 2WqJ35eJnJwL7tLxqnJxip74qs6SFRuskkmzk5fMpump mc=98074 liq=19021 m5=38777 regime:B_paused_in_COLD;age_basis=pool
+2026-12-17T20:55:35-0500 SIGNAL A-nearmiss/A MU MUxEsUKSMACyw5fZf68wxf5FLnZVhtU9CwH8uNNGay1 mc=4210529 liq=1799331 m5=26918 vol5m<50k;catalyst=unverified
+2026-12-17T20:55:35-0500 RUN ok seen=129 new=8 closed=2 open=38 total=2383 calls={'gecko': 5, 'dex': 5, 'errors': 0, '429': 0} 14.6s
