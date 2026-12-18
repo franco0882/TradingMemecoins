@@ -2199,3 +2199,8 @@
 2026-12-18T17:40:35-0500 SIGNAL B-shadow/B ATTENTION AuTqcAXu5C2MSpA9jHSiqe13wVXADp7uyiAh8BRspump mc=105449 liq=20410 m5=29237 regime:B_paused_in_COLD;age_basis=pool
 2026-12-18T17:40:35-0500 SIGNAL R-band/R ATTENTION AuTqcAXu5C2MSpA9jHSiqe13wVXADp7uyiAh8BRspump mc=105449 liq=20410 m5=29237 mcap_outside_R_range_300k-5M(below);event_unconfirmed(research must verify novel event+catalyst tree)
 2026-12-18T17:40:35-0500 RUN ok seen=120 new=7 closed=1 open=45 total=2472 calls={'gecko': 5, 'dex': 5, 'errors': 0, '429': 0} 14.6s
+2026-12-18T17:45:35-0500 SIGNAL FULL-PASS/A 梁杰财 EZNAUk1RD9U1L9dAAFLWyhT66xcXWgnPo9YHfDS9jzLq mc=85657 liq=144773 m5=373095 none_quant(all A volume/liquidity/price gates pass); catalyst=unverified(<10min X event not checked)
+2026-12-18T17:45:35-0500 SIGNAL FULL-PASS/A ANT ANTBTZQ1EUuTxUs3tfeampxdqTWPHmwyJmcWj4xoAyNe mc=5954293 liq=3589402 m5=75709 none_quant(all A volume/liquidity/price gates pass); catalyst=unverified(<10min X event not checked)
+2026-12-18T17:45:35-0500 SIGNAL B-shadow/B 梁杰财 EZNAUk1RD9U1L9dAAFLWyhT66xcXWgnPo9YHfDS9jzLq mc=85657 liq=144773 m5=373095 regime:B_paused_in_COLD;age_basis=pool
+2026-12-18T17:45:35-0500 SIGNAL B-shadow/B WALTER FRWhSxXYD7sH3TbUpuikJtg3bUZGwep7HMtA7irgjyWV mc=19459 liq=30310 m5=20460 regime:B_paused_in_COLD;age_basis=pool
+2026-12-18T17:45:35-0500 RUN ok seen=119 new=4 closed=0 open=49 total=2476 calls={'gecko': 5, 'dex': 5, 'errors': 0, '429': 0} 14.6s
