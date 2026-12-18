@@ -1,5 +1,5 @@
 {
- "updated_et": "2026-12-17T20:55:35-0500",
+ "updated_et": "2026-12-17T21:00:35-0500",
  "positions": [
   {
    "row_id": "NM1795028435-ERiM8N-R",
@@ -301,7 +301,7 @@
    "tp_done": [],
    "stop_px": 0.0001701,
    "peak": 0.0002835,
-   "low": 0.0002291,
+   "low": 0.000225,
    "trailing": false,
    "reached_10": false
   },
@@ -314,7 +314,7 @@
    "realized": 0.0,
    "tp_done": [],
    "stop_px": 82.43161019499975,
-   "peak": 137.79304881168406,
+   "peak": 137.91,
    "low": 137.16,
    "trailing": false,
    "reached_10": false
@@ -329,7 +329,7 @@
    "tp_done": [],
    "stop_px": 0.00017361421650662482,
    "peak": 0.00029975456860030606,
-   "low": 0.000267,
+   "low": 0.0002627,
    "trailing": false,
    "reached_10": false
   },
@@ -344,7 +344,7 @@
     0
    ],
    "stop_px": 9.650555724962605e-05,
-   "peak": 0.00014783858323538123,
+   "peak": 0.00014943101463257597,
    "low": 9.650555724962605e-05,
    "trailing": false,
    "reached_10": true
@@ -360,7 +360,7 @@
     0
    ],
    "stop_px": 9.650555724962605e-05,
-   "peak": 0.00014783858323538123,
+   "peak": 0.00014943101463257597,
    "low": 9.650555724962605e-05,
    "trailing": false,
    "reached_10": true
@@ -374,7 +374,7 @@
    "realized": 0.0,
    "tp_done": [],
    "stop_px": 8.74555775827012e-05,
-   "peak": 0.00014783858323538123,
+   "peak": 0.00014943101463257597,
    "low": 0.00014575929597116866,
    "trailing": false,
    "reached_10": false
@@ -388,7 +388,7 @@
    "realized": 0.0,
    "tp_done": [],
    "stop_px": 3.8381510634482734e-05,
-   "peak": 4.9451438272069317e-05,
+   "peak": 5.013e-05,
    "low": 4.797688829310341e-05,
    "trailing": false,
    "reached_10": false
@@ -402,7 +402,7 @@
    "realized": 0.0,
    "tp_done": [],
    "stop_px": 3.358382180517238e-05,
-   "peak": 4.9451438272069317e-05,
+   "peak": 5.013e-05,
    "low": 4.797688829310341e-05,
    "trailing": false,
    "reached_10": false
@@ -444,7 +444,7 @@
    "realized": 0.0,
    "tp_done": [],
    "stop_px": 4.935803235289255e-05,
-   "peak": 6.169754044111569e-05,
+   "peak": 6.302767731489038e-05,
    "low": 6.169754044111569e-05,
    "trailing": false,
    "reached_10": false
@@ -458,7 +458,7 @@
    "realized": 0.0,
    "tp_done": [],
    "stop_px": 5.1183059140887535e-05,
-   "peak": 6.397882392610942e-05,
+   "peak": 6.718370547790828e-05,
    "low": 6.397882392610942e-05,
    "trailing": false,
    "reached_10": false
@@ -472,7 +472,7 @@
    "realized": 0.0,
    "tp_done": [],
    "stop_px": 4.318827830878098e-05,
-   "peak": 6.169754044111569e-05,
+   "peak": 6.302767731489038e-05,
    "low": 6.169754044111569e-05,
    "trailing": false,
    "reached_10": false
@@ -486,7 +486,7 @@
    "realized": 0.0,
    "tp_done": [],
    "stop_px": 4.478517674827659e-05,
-   "peak": 6.397882392610942e-05,
+   "peak": 6.718370547790828e-05,
    "low": 6.397882392610942e-05,
    "trailing": false,
    "reached_10": false
@@ -501,7 +501,7 @@
    "tp_done": [],
    "stop_px": 7.65442460497509e-05,
    "peak": 9.568030756218863e-05,
-   "low": 9.568030756218863e-05,
+   "low": 9.413123070286473e-05,
    "trailing": false,
    "reached_10": false
   },
@@ -514,10 +514,10 @@
    "realized": 0.0,
    "tp_done": [],
    "stop_px": 7.8488e-05,
-   "peak": 9.811e-05,
+   "peak": 0.000113,
    "low": 9.811e-05,
    "trailing": false,
-   "reached_10": false
+   "reached_10": true
   },
   {
    "row_id": "NM1797558935-2WqJ35-B",
@@ -528,10 +528,10 @@
    "realized": 0.0,
    "tp_done": [],
    "stop_px": 6.867699999999999e-05,
-   "peak": 9.811e-05,
+   "peak": 0.000113,
    "low": 9.811e-05,
    "trailing": false,
-   "reached_10": false
+   "reached_10": true
   },
   {
    "row_id": "NM1797558935-MUxEsU-A",
@@ -542,8 +542,36 @@
    "realized": 0.0,
    "tp_done": [],
    "stop_px": 642.8603628596052,
-   "peak": 803.5754535745064,
+   "peak": 803.7674762983586,
    "low": 803.5754535745064,
+   "trailing": false,
+   "reached_10": false
+  },
+  {
+   "row_id": "NM1797559235-2WqJ35-R",
+   "lane": "R",
+   "entry": 0.000113,
+   "t0": 1797559235.0409067,
+   "rem": 1.0,
+   "realized": 0.0,
+   "tp_done": [],
+   "stop_px": 6.78e-05,
+   "peak": 0.000113,
+   "low": 0.000113,
+   "trailing": false,
+   "reached_10": false
+  },
+  {
+   "row_id": "NM1797559235-9Zbf2P-R",
+   "lane": "R",
+   "entry": 0.00010677587018555093,
+   "t0": 1797559235.0409067,
+   "rem": 1.0,
+   "realized": 0.0,
+   "tp_done": [],
+   "stop_px": 6.406552211133056e-05,
+   "peak": 0.00010677587018555093,
+   "low": 0.00010677587018555093,
    "trailing": false,
    "reached_10": false
   }

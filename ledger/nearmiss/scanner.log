@@ -2091,3 +2091,6 @@
 2026-12-17T20:55:35-0500 SIGNAL B-shadow/B BTC 2WqJ35eJnJwL7tLxqnJxip74qs6SFRuskkmzk5fMpump mc=98074 liq=19021 m5=38777 regime:B_paused_in_COLD;age_basis=pool
 2026-12-17T20:55:35-0500 SIGNAL A-nearmiss/A MU MUxEsUKSMACyw5fZf68wxf5FLnZVhtU9CwH8uNNGay1 mc=4210529 liq=1799331 m5=26918 vol5m<50k;catalyst=unverified
 2026-12-17T20:55:35-0500 RUN ok seen=129 new=8 closed=2 open=38 total=2383 calls={'gecko': 5, 'dex': 5, 'errors': 0, '429': 0} 14.6s
+2026-12-17T21:00:35-0500 SIGNAL R-band/R BTC 2WqJ35eJnJwL7tLxqnJxip74qs6SFRuskkmzk5fMpump mc=112955 liq=20490 m5=9162 mcap_outside_R_range_300k-5M(below);event_unconfirmed(research must verify novel event+catalyst tree)
+2026-12-17T21:00:35-0500 SIGNAL R-band/R 沙乐万 9Zbf2PxACdvMovtT7Nk6NXGjoMKQ5G2x1wHuHmuZRjB6 mc=106776 liq=34204 m5=0 mcap_outside_R_range_300k-5M(below);event_unconfirmed(research must verify novel event+catalyst tree)
+2026-12-17T21:00:35-0500 RUN ok seen=129 new=2 closed=0 open=40 total=2385 calls={'gecko': 5, 'dex': 5, 'errors': 0, '429': 0} 14.6s
