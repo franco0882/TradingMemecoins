@@ -2372,3 +2372,4 @@
 2026-12-19T18:25:35-0500 SIGNAL R-band/R DECLAUDE EAyUeqxTvXLizwAvLt6k65aQv72KvGf8mLYDjVHppump mc=299377 liq=37185 m5=24169 mcap_outside_R_range_300k-5M(below);event_unconfirmed(research must verify novel event+catalyst tree)
 2026-12-19T18:25:35-0500 SIGNAL B-shadow/B PUMPTRACK CihdJBjWdweRfBsVmaiTqnhPpqjUr1qiCeoFAYazqZDR mc=32516 liq=40261 m5=17341 regime:B_paused_in_COLD;age_basis=pool
 2026-12-19T18:25:35-0500 RUN ok seen=129 new=3 closed=0 open=50 total=2615 calls={'gecko': 5, 'dex': 5, 'errors': 0, '429': 0} 14.6s
+2026-12-19T18:30:35-0500 RUN ok seen=128 new=0 closed=5 open=45 total=2615 calls={'gecko': 5, 'dex': 5, 'errors': 0, '429': 0} 14.6s
