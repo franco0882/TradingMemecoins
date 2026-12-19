@@ -2266,3 +2266,8 @@
 2026-12-19T07:50:59-0500 SIGNAL B-shadow/B INUTILITY CYjV9Df1km6eBkBbQaFrjMpdkyTkqWF3mfwGA6mv7K3 mc=49595 liq=86681 m5=331377 regime:B_paused_in_COLD;age_basis=pool
 2026-12-19T07:50:59-0500 SIGNAL B-shadow/B SAPE EWo5noYoNScqPmXBX5ikVhNKkwL44i9mYQHQYnVKo5Qf mc=34865 liq=28167 m5=233815 regime:B_paused_in_COLD;age_basis=pool
 2026-12-19T07:50:59-0500 RUN ok seen=117 new=5 closed=0 open=32 total=2526 calls={'gecko': 7, 'dex': 5, 'errors': 0, '429': 2} 38.8s
+2026-12-19T07:55:35-0500 SIGNAL R-band/R 善绵绵 gFaqjy2dQ8ekANZMjBzpi8dufjQJAaCG5bzBKT1xX1C mc=107560 liq=23110 m5=126664 mcap_outside_R_range_300k-5M(below);event_unconfirmed(research must verify novel event+catalyst tree)
+2026-12-19T07:55:35-0500 SIGNAL A-nearmiss/A 𝕏troverts 8Rm5DhbYqERce7N448E6jo5bGDcBQFK1NboPr3Zqpump mc=122630 liq=25974 m5=38671 vol5m<50k;liq<30k;catalyst=unverified
+2026-12-19T07:55:35-0500 SIGNAL B-shadow/B 𝕏troverts 8Rm5DhbYqERce7N448E6jo5bGDcBQFK1NboPr3Zqpump mc=122630 liq=25974 m5=38671 regime:B_paused_in_COLD;age_basis=pool
+2026-12-19T07:55:35-0500 SIGNAL B-shadow/B ZGOAT 53esTEqBR9exmbQg9bVPnvJFWQCV9TB6qefVoDS73n4Z mc=33519 liq=33934 m5=24218 regime:B_paused_in_COLD;age_basis=pool
+2026-12-19T07:55:35-0500 RUN ok seen=120 new=4 closed=1 open=35 total=2530 calls={'gecko': 5, 'dex': 5, 'errors': 0, '429': 0} 14.7s
