@@ -2349,3 +2349,15 @@
 2026-12-19T18:12:46-0500 SIGNAL R-band/R OSTR 5kgQQTnQpfTKL1u4dEquQqTosUDMz7wqpKGrjmKWpump mc=197125 liq=30054 m5=12490 mcap_outside_R_range_300k-5M(below);event_unconfirmed(research must verify novel event+catalyst tree)
 2026-12-19T18:12:46-0500 SIGNAL R-band/R STONKMAS Fv22hpWNMbekMgVEWD8xT7JVhssoBkcjVjhvtc2Ppump mc=144131 liq=24063 m5=2139 mcap_outside_R_range_300k-5M(below);event_unconfirmed(research must verify novel event+catalyst tree)
 2026-12-19T18:12:46-0500 RUN ok seen=139 new=5 closed=24 open=32 total=2595 calls={'gecko': 5, 'dex': 5, 'errors': 0, '429': 0} 14.7s
+2026-12-19T18:15:34-0500 SIGNAL FULL-PASS/A UGOS 9L7KdiwsMpXcYMxvgAh9DCR1sW5cLttdEYJAXpVJoZMJ mc=61076 liq=105485 m5=453789 none_quant(all A volume/liquidity/price gates pass); catalyst=unverified(<10min X event not checked)
+2026-12-19T18:15:34-0500 SIGNAL FULL-PASS/A SCHRO 7W4PwsTGjn4ZQejkfpQigZfqXiPYwRxXfgC8GfJVnzyh mc=79202 liq=148314 m5=330242 none_quant(all A volume/liquidity/price gates pass); catalyst=unverified(<10min X event not checked)
+2026-12-19T18:15:34-0500 SIGNAL B-shadow/B UGOS 9L7KdiwsMpXcYMxvgAh9DCR1sW5cLttdEYJAXpVJoZMJ mc=61076 liq=105485 m5=453789 regime:B_paused_in_COLD;age_basis=pool
+2026-12-19T18:15:34-0500 SIGNAL B-shadow/B SCHRO 7W4PwsTGjn4ZQejkfpQigZfqXiPYwRxXfgC8GfJVnzyh mc=79202 liq=148314 m5=330242 regime:B_paused_in_COLD;age_basis=pool
+2026-12-19T18:15:34-0500 SIGNAL B-shadow/B OSTR 3eeRAauLNzxNEZqKU6xb1xo1j25Btty8xsdifRwBfA6T mc=25481 liq=24028 m5=101067 regime:B_paused_in_COLD;age_basis=pool
+2026-12-19T18:15:34-0500 SIGNAL A-nearmiss/A FOLIO E1VyA3Tc1UVaJ2mmwn4jmEuDdo9xb1CA9wwzXfA9pump mc=31923 liq=33274 m5=26491 vol5m<50k;catalyst=unverified
+2026-12-19T18:15:34-0500 SIGNAL B-shadow/B FOLIO E1VyA3Tc1UVaJ2mmwn4jmEuDdo9xb1CA9wwzXfA9pump mc=31923 liq=33274 m5=26491 regime:B_paused_in_COLD;age_basis=pool
+2026-12-19T18:15:34-0500 SIGNAL A-nearmiss/A CSM 67LJuAELhf4HwFUnijWYJLWoUFFLW1erwC9U9AvFpump mc=32397 liq=33698 m5=26291 vol5m<50k;catalyst=unverified
+2026-12-19T18:15:34-0500 SIGNAL B-shadow/B CSM 67LJuAELhf4HwFUnijWYJLWoUFFLW1erwC9U9AvFpump mc=32397 liq=33698 m5=26291 regime:B_paused_in_COLD;age_basis=pool
+2026-12-19T18:15:34-0500 SIGNAL A-nearmiss/A VAR 98Vi1ruMnehnBs6UgvhEegW8epy3brVQAxE5jHzepump mc=31781 liq=33444 m5=25322 vol5m<50k;catalyst=unverified
+2026-12-19T18:15:34-0500 SIGNAL B-shadow/B VAR 98Vi1ruMnehnBs6UgvhEegW8epy3brVQAxE5jHzepump mc=31781 liq=33444 m5=25322 regime:B_paused_in_COLD;age_basis=pool
+2026-12-19T18:15:34-0500 RUN ok seen=126 new=11 closed=0 open=43 total=2606 calls={'gecko': 5, 'dex': 5, 'errors': 0, '429': 0} 14.6s
