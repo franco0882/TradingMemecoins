@@ -2251,3 +2251,12 @@
 2026-12-19T02:05:34-0500 SIGNAL B-shadow/B SuperGeorg CQFefByDVUhsfVHRFE2h5UGCyKDc5WZAbeTayf9QFUZB mc=121622 liq=158181 m5=459154 regime:B_paused_in_COLD;age_basis=pool
 2026-12-19T02:05:34-0500 SIGNAL R-band/R QED DrYNXQkcxi7QHjfRWogQqLvwVosrmRRPg4F3A3rrpbGS mc=120550 liq=21776 m5=125734 mcap_outside_R_range_300k-5M(below);event_unconfirmed(research must verify novel event+catalyst tree)
 2026-12-19T02:05:34-0500 RUN ok seen=129 new=4 closed=0 open=35 total=2513 calls={'gecko': 5, 'dex': 5, 'errors': 0, '429': 0} 14.6s
+2026-12-19T07:49:38-0500 SIGNAL R-band/R 梁杰财 EbQ6U2brvdveabgvhfucYVJX5RnaL6ZZDX7GXaqmyDgq mc=129837 liq=171925 m5=316295 mcap_outside_R_range_300k-5M(below);event_unconfirmed(research must verify novel event+catalyst tree)
+2026-12-19T07:49:38-0500 SIGNAL R-band/R GEMINI HEL 29e3t2z64Z6T3oceyWpa1dYXAPiW5CgzdCjzgXxD9wAr mc=294040 liq=137027 m5=185614 mcap_outside_R_range_300k-5M(below);event_unconfirmed(research must verify novel event+catalyst tree)
+2026-12-19T07:49:38-0500 SIGNAL R-band/R WHOSRIGHT g4KU8Pbpu9LJEyM9f4PvJSgBoBFvV1jiuJRzadHpgiw mc=131072 liq=27633 m5=18605 mcap_outside_R_range_300k-5M(below);event_unconfirmed(research must verify novel event+catalyst tree)
+2026-12-19T07:49:38-0500 SIGNAL R-band/R INUTILITY 595qbnYgrnwHDSrCN9FbX2u8LQD8BKEaAgeEQfnTUUx8 mc=177599 liq=29089 m5=8839 mcap_outside_R_range_300k-5M(below);event_unconfirmed(research must verify novel event+catalyst tree)
+2026-12-19T07:49:38-0500 SIGNAL R-band/R SANTAMUS GX7guB3Hhmvh5YCD4DwijPh1aP1Wwwy1bwP77DuNpump mc=146460 liq=25014 m5=7356 mcap_outside_R_range_300k-5M(below);event_unconfirmed(research must verify novel event+catalyst tree)
+2026-12-19T07:49:38-0500 SIGNAL R-band/R SKYNET H1UJx3NyvrKhF3Bcp8jRK8ryPEmam8VkRJYxo4tXk9x6 mc=6998684 liq=50384 m5=6931 mcap_outside_R_range_300k-5M(above);event_unconfirmed(research must verify novel event+catalyst tree)
+2026-12-19T07:49:38-0500 SIGNAL R-band/R 𝕏troverts 8Rm5DhbYqERce7N448E6jo5bGDcBQFK1NboPr3Zqpump mc=103718 liq=21000 m5=6385 mcap_outside_R_range_300k-5M(below);event_unconfirmed(research must verify novel event+catalyst tree)
+2026-12-19T07:49:38-0500 SIGNAL R-band/R WHOSRIGHT DVQMnYGWBA4VXFcf8Eswv5dmNvNPo39o4LF1akLLpump mc=130818 liq=24154 m5=2377 mcap_outside_R_range_300k-5M(below);event_unconfirmed(research must verify novel event+catalyst tree)
+2026-12-19T07:49:38-0500 RUN ok seen=124 new=8 closed=16 open=27 total=2521 calls={'gecko': 5, 'dex': 5, 'errors': 0, '429': 0} 14.7s
