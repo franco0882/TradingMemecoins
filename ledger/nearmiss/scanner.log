@@ -2303,3 +2303,7 @@
 2026-12-19T12:25:34-0500 SIGNAL B-shadow/B three XyCdN5e5VcEiFCPWia2DwFwrmdjJG1pjTJJBTgAM3bd mc=38039 liq=39762 m5=13784 regime:B_paused_in_COLD;age_basis=pool
 2026-12-19T12:25:34-0500 RUN ok seen=113 new=9 closed=0 open=39 total=2557 calls={'gecko': 5, 'dex': 4, 'errors': 0, '429': 0} 13.5s
 2026-12-19T12:30:34-0500 RUN ok seen=112 new=0 closed=0 open=39 total=2557 calls={'gecko': 5, 'dex': 4, 'errors': 0, '429': 0} 13.4s
+2026-12-19T12:35:33-0500 SIGNAL A-nearmiss/A TENEO AsomhXkvsp4jbVyGBRttgXC3jnXqSawBJNDSmTnbpump mc=42857 liq=41389 m5=29872 vol5m<50k;catalyst=unverified
+2026-12-19T12:35:33-0500 SIGNAL B-shadow/B TENEO AsomhXkvsp4jbVyGBRttgXC3jnXqSawBJNDSmTnbpump mc=42857 liq=41389 m5=29872 regime:B_paused_in_COLD;age_basis=pool
+2026-12-19T12:35:33-0500 SIGNAL B-shadow/B PIKACHU JCXE5MVxvJHbw6pUFdibYEqQ6J6sp7UbkcdHx9rPpump mc=77542 liq=17492 m5=15718 regime:B_paused_in_COLD;age_basis=pool
+2026-12-19T12:35:34-0500 RUN ok seen=113 new=3 closed=1 open=41 total=2560 calls={'gecko': 5, 'dex': 4, 'errors': 0, '429': 0} 13.5s
