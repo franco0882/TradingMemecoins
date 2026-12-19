@@ -2204,3 +2204,9 @@
 2026-12-18T17:45:35-0500 SIGNAL B-shadow/B 梁杰财 EZNAUk1RD9U1L9dAAFLWyhT66xcXWgnPo9YHfDS9jzLq mc=85657 liq=144773 m5=373095 regime:B_paused_in_COLD;age_basis=pool
 2026-12-18T17:45:35-0500 SIGNAL B-shadow/B WALTER FRWhSxXYD7sH3TbUpuikJtg3bUZGwep7HMtA7irgjyWV mc=19459 liq=30310 m5=20460 regime:B_paused_in_COLD;age_basis=pool
 2026-12-18T17:45:35-0500 RUN ok seen=119 new=4 closed=0 open=49 total=2476 calls={'gecko': 5, 'dex': 5, 'errors': 0, '429': 0} 14.6s
+2026-12-18T20:30:31-0500 SIGNAL FULL-PASS/A 梁杰财 Cg1gQ9ZDNmUcD7Bb5rNpvye6htPS1CpKQR3L5rbMBw4i mc=77869 liq=133361 m5=448791 none_quant(all A volume/liquidity/price gates pass); catalyst=unverified(<10min X event not checked)
+2026-12-18T20:30:31-0500 SIGNAL B-shadow/B 梁杰财 Cg1gQ9ZDNmUcD7Bb5rNpvye6htPS1CpKQR3L5rbMBw4i mc=77869 liq=133361 m5=448791 regime:B_paused_in_COLD;age_basis=pool
+2026-12-18T20:30:31-0500 SIGNAL R-band/R ANGELS DoxqufJmcBrdXMkNPKTjdAxtcnBaogJjm4qr6Ay7pump mc=201879 liq=29014 m5=9175 mcap_outside_R_range_300k-5M(below);event_unconfirmed(research must verify novel event+catalyst tree)
+2026-12-18T20:30:31-0500 SIGNAL R-band/R TRD Dzsv2RBKoJBa67VqxjXuPjfERz8AWCb3RWQdEGsjpump mc=242529 liq=34181 m5=6887 mcap_outside_R_range_300k-5M(below);event_unconfirmed(research must verify novel event+catalyst tree)
+2026-12-18T20:30:31-0500 SIGNAL R-band/R Claude ErpLqEnRVLYNbyNCDsbkdyh4HHyZXH9QRKHqkdXgpump mc=241170 liq=57231 m5=4592 mcap_outside_R_range_300k-5M(below);event_unconfirmed(research must verify novel event+catalyst tree)
+2026-12-18T20:30:31-0500 RUN ok seen=132 new=5 closed=20 open=34 total=2481 calls={'gecko': 5, 'dex': 5, 'errors': 0, '429': 0} 14.6s
