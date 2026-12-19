@@ -2338,3 +2338,8 @@
 2026-12-19T15:30:35-0500 RUN ok seen=127 new=6 closed=0 open=51 total=2585 calls={'gecko': 5, 'dex': 5, 'errors': 0, '429': 0} 14.6s
 2026-12-19T15:35:35-0500 SIGNAL B-shadow/B KRUISE 3maFYbqwyqyRDjQMo5zCQdZw5JupfFQvX69fp96HsAxD mc=24668 liq=24145 m5=126943 regime:B_paused_in_COLD;age_basis=pool
 2026-12-19T15:35:35-0500 RUN ok seen=130 new=1 closed=2 open=50 total=2586 calls={'gecko': 5, 'dex': 5, 'errors': 0, '429': 0} 14.9s
+2026-12-19T15:40:35-0500 SIGNAL B-shadow/B APPUBOT ECY2efsHz7u5vWGtrmkP6dobF1mVTVEAYKVqYaE2jtb7 mc=104265 liq=22425 m5=124203 regime:B_paused_in_COLD;age_basis=pool
+2026-12-19T15:40:35-0500 SIGNAL R-band/R APPUBOT ECY2efsHz7u5vWGtrmkP6dobF1mVTVEAYKVqYaE2jtb7 mc=104265 liq=22425 m5=124203 mcap_outside_R_range_300k-5M(below);event_unconfirmed(research must verify novel event+catalyst tree)
+2026-12-19T15:40:35-0500 SIGNAL A-nearmiss/A RatX 3SxpsJrDdYTH2kp2zvn1SCzZuRLgxS9QeDs37jAiF2KS mc=195592 liq=29752 m5=91719 liq<30k;catalyst=unverified
+2026-12-19T15:40:35-0500 SIGNAL B-shadow/B INSTAR 9QCdCAh9NatDyWxAA9arvDv73GCFwcUGCizjrLApFYHe mc=33940 liq=32405 m5=30804 regime:B_paused_in_COLD;age_basis=pool
+2026-12-19T15:40:35-0500 RUN ok seen=130 new=4 closed=3 open=51 total=2590 calls={'gecko': 5, 'dex': 5, 'errors': 0, '429': 0} 14.6s
