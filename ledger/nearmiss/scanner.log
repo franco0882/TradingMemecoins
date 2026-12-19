@@ -2329,3 +2329,10 @@
 2026-12-19T15:25:35-0500 SIGNAL B-shadow/B 4 AN4AM2o4oCR8kFo68mrAnJ6zZPD6rHK6zGBkyWwskhTp mc=107741 liq=52830 m5=19501 regime:B_paused_in_COLD;age_basis=pool
 2026-12-19T15:25:35-0500 SIGNAL B-shadow/B MemeHub 9WVkvByXVczUVYuekcRvaQzAdCkAMbLRU9zwdKF24EYy mc=30392 liq=38516 m5=11936 regime:B_paused_in_COLD;age_basis=pool
 2026-12-19T15:25:35-0500 RUN ok seen=128 new=3 closed=1 open=45 total=2579 calls={'gecko': 5, 'dex': 5, 'errors': 0, '429': 0} 14.6s
+2026-12-19T15:30:35-0500 SIGNAL FULL-PASS/A BAWK 9C1hbxMGVe3aRBAsJt66vSpemmHnJhkP6asyGtAbd1F mc=40562 liq=73203 m5=261356 none_quant(all A volume/liquidity/price gates pass); catalyst=unverified(<10min X event not checked)
+2026-12-19T15:30:35-0500 SIGNAL FULL-PASS/A INSTAR 9pxxZhzPLxn8ANm5oYd5zeMMBnW6K6uLWqHTTwGCpump mc=411285 liq=44980 m5=81212 none_quant(all A volume/liquidity/price gates pass); catalyst=unverified(<10min X event not checked)
+2026-12-19T15:30:35-0500 SIGNAL FULL-PASS/A PUMPTRACK 4nmmAXjMDx3eVZsSAnVpdjeN9U3FFZDG7DhSy6ejpump mc=2018228 liq=93763 m5=61682 none_quant(all A volume/liquidity/price gates pass); catalyst=unverified(<10min X event not checked)
+2026-12-19T15:30:35-0500 SIGNAL B-shadow/B BAWK 9C1hbxMGVe3aRBAsJt66vSpemmHnJhkP6asyGtAbd1F mc=40562 liq=73203 m5=261356 regime:B_paused_in_COLD;age_basis=pool
+2026-12-19T15:30:35-0500 SIGNAL A-nearmiss/A BAWK 8J1rJYZN5S3zhFqm19mMY3pB7gW3CjJ3CM6VxczGpump mc=403709 liq=46546 m5=30073 vol5m<50k;catalyst=unverified
+2026-12-19T15:30:35-0500 SIGNAL B-shadow/B SixM HHZ7Mq8rGp8jSeFHqAB7KeC2RY3hzWfjsueGsJ6rpump mc=132935 liq=24809 m5=11152 regime:B_paused_in_COLD;age_basis=pool
+2026-12-19T15:30:35-0500 RUN ok seen=127 new=6 closed=0 open=51 total=2585 calls={'gecko': 5, 'dex': 5, 'errors': 0, '429': 0} 14.6s
