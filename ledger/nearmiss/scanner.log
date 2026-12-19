@@ -2307,3 +2307,7 @@
 2026-12-19T12:35:33-0500 SIGNAL B-shadow/B TENEO AsomhXkvsp4jbVyGBRttgXC3jnXqSawBJNDSmTnbpump mc=42857 liq=41389 m5=29872 regime:B_paused_in_COLD;age_basis=pool
 2026-12-19T12:35:33-0500 SIGNAL B-shadow/B PIKACHU JCXE5MVxvJHbw6pUFdibYEqQ6J6sp7UbkcdHx9rPpump mc=77542 liq=17492 m5=15718 regime:B_paused_in_COLD;age_basis=pool
 2026-12-19T12:35:34-0500 RUN ok seen=113 new=3 closed=1 open=41 total=2560 calls={'gecko': 5, 'dex': 4, 'errors': 0, '429': 0} 13.5s
+2026-12-19T12:40:34-0500 SIGNAL FULL-PASS/A GEN BY79DF8mCXVv2Ftga4AdbXMW9bd8VWTGUvBQ9e8HDEJk mc=80652 liq=149281 m5=242341 none_quant(all A volume/liquidity/price gates pass); catalyst=unverified(<10min X event not checked)
+2026-12-19T12:40:34-0500 SIGNAL B-shadow/B GEN BY79DF8mCXVv2Ftga4AdbXMW9bd8VWTGUvBQ9e8HDEJk mc=80652 liq=149281 m5=242341 regime:B_paused_in_COLD;age_basis=pool
+2026-12-19T12:40:34-0500 SIGNAL R-band/R AI Djx8Y1XMDgiHhWVii35bcBno8tan2FVEYFNEiRdUUK9f mc=220871 liq=30959 m5=74031 mcap_outside_R_range_300k-5M(below);event_unconfirmed(research must verify novel event+catalyst tree)
+2026-12-19T12:40:34-0500 RUN ok seen=113 new=3 closed=6 open=38 total=2563 calls={'gecko': 5, 'dex': 4, 'errors': 0, '429': 0} 13.5s
