@@ -2217,3 +2217,5 @@
 2026-12-18T20:35:35-0500 SIGNAL B-shadow/B BISCUIT 8uiRfCbrx5nyXUok5gG7eBkuzZXfqyKusY13PjtFxhzG mc=69380 liq=19099 m5=49157 regime:B_paused_in_COLD;age_basis=pool
 2026-12-18T20:35:35-0500 SIGNAL A-nearmiss/A ANT ANTBTZQ1EUuTxUs3tfeampxdqTWPHmwyJmcWj4xoAyNe mc=5902952 liq=3495949 m5=25445 vol5m<50k;catalyst=unverified
 2026-12-18T20:35:35-0500 RUN ok seen=124 new=6 closed=0 open=40 total=2487 calls={'gecko': 5, 'dex': 5, 'errors': 0, '429': 0} 14.5s
+2026-12-18T20:40:34-0500 SIGNAL R-band/R Clavicul 7z8bn1AkmfX6qKfYWgKVPgMfL6j58qdVVLFQnje5cjw3 mc=215142 liq=18541 m5=57155 mcap_outside_R_range_300k-5M(below);event_unconfirmed(research must verify novel event+catalyst tree)
+2026-12-18T20:40:34-0500 RUN ok seen=122 new=1 closed=2 open=39 total=2488 calls={'gecko': 5, 'dex': 5, 'errors': 0, '429': 0} 14.5s
