@@ -2210,3 +2210,10 @@
 2026-12-18T20:30:31-0500 SIGNAL R-band/R TRD Dzsv2RBKoJBa67VqxjXuPjfERz8AWCb3RWQdEGsjpump mc=242529 liq=34181 m5=6887 mcap_outside_R_range_300k-5M(below);event_unconfirmed(research must verify novel event+catalyst tree)
 2026-12-18T20:30:31-0500 SIGNAL R-band/R Claude ErpLqEnRVLYNbyNCDsbkdyh4HHyZXH9QRKHqkdXgpump mc=241170 liq=57231 m5=4592 mcap_outside_R_range_300k-5M(below);event_unconfirmed(research must verify novel event+catalyst tree)
 2026-12-18T20:30:31-0500 RUN ok seen=132 new=5 closed=20 open=34 total=2481 calls={'gecko': 5, 'dex': 5, 'errors': 0, '429': 0} 14.6s
+2026-12-18T20:35:35-0500 SIGNAL FULL-PASS/A ASTRA 6.3 9uShinH4akNZ83hv6BrqYU1H51tf6bNct4Q68e5wdLWX mc=178467 liq=121672 m5=171811 none_quant(all A volume/liquidity/price gates pass); catalyst=unverified(<10min X event not checked)
+2026-12-18T20:35:35-0500 SIGNAL FULL-PASS/A ANGELS DoxqufJmcBrdXMkNPKTjdAxtcnBaogJjm4qr6Ay7pump mc=268073 liq=33896 m5=67654 none_quant(all A volume/liquidity/price gates pass); catalyst=unverified(<10min X event not checked)
+2026-12-18T20:35:35-0500 SIGNAL R-band/R ASTRA 6.3 9uShinH4akNZ83hv6BrqYU1H51tf6bNct4Q68e5wdLWX mc=178467 liq=121672 m5=171811 mcap_outside_R_range_300k-5M(below);event_unconfirmed(research must verify novel event+catalyst tree)
+2026-12-18T20:35:35-0500 SIGNAL A-nearmiss/A BISCUIT 8uiRfCbrx5nyXUok5gG7eBkuzZXfqyKusY13PjtFxhzG mc=69380 liq=19099 m5=49157 vol5m<50k;liq<30k;catalyst=unverified
+2026-12-18T20:35:35-0500 SIGNAL B-shadow/B BISCUIT 8uiRfCbrx5nyXUok5gG7eBkuzZXfqyKusY13PjtFxhzG mc=69380 liq=19099 m5=49157 regime:B_paused_in_COLD;age_basis=pool
+2026-12-18T20:35:35-0500 SIGNAL A-nearmiss/A ANT ANTBTZQ1EUuTxUs3tfeampxdqTWPHmwyJmcWj4xoAyNe mc=5902952 liq=3495949 m5=25445 vol5m<50k;catalyst=unverified
+2026-12-18T20:35:35-0500 RUN ok seen=124 new=6 closed=0 open=40 total=2487 calls={'gecko': 5, 'dex': 5, 'errors': 0, '429': 0} 14.5s
