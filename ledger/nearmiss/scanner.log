@@ -2302,3 +2302,4 @@
 2026-12-19T12:25:34-0500 SIGNAL R-band/R GRIFFAIN KENJSUYLASHUMfHyy5o4Hp2FdNqZg1AsUPhfH2kYvEP mc=8320236 liq=1121471 m5=23496 mcap_outside_R_range_300k-5M(above);event_unconfirmed(research must verify novel event+catalyst tree)
 2026-12-19T12:25:34-0500 SIGNAL B-shadow/B three XyCdN5e5VcEiFCPWia2DwFwrmdjJG1pjTJJBTgAM3bd mc=38039 liq=39762 m5=13784 regime:B_paused_in_COLD;age_basis=pool
 2026-12-19T12:25:34-0500 RUN ok seen=113 new=9 closed=0 open=39 total=2557 calls={'gecko': 5, 'dex': 4, 'errors': 0, '429': 0} 13.5s
+2026-12-19T12:30:34-0500 RUN ok seen=112 new=0 closed=0 open=39 total=2557 calls={'gecko': 5, 'dex': 4, 'errors': 0, '429': 0} 13.4s
