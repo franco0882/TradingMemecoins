@@ -2453,3 +2453,9 @@
 2026-12-20T08:45:35-0500 RUN ok seen=130 new=11 closed=28 open=29 total=2683 calls={'gecko': 5, 'dex': 5, 'errors': 0, '429': 0} 14.6s
 2026-12-20T08:50:35-0500 SIGNAL FULL-PASS/A INSTAR 8j44hMVXVmyT5fgNd1aohY5jKifJ6w4wAPYh62EFofNr mc=230098 liq=142029 m5=266290 none_quant(all A volume/liquidity/price gates pass); catalyst=unverified(<10min X event not checked)
 2026-12-20T08:50:35-0500 RUN ok seen=114 new=1 closed=0 open=30 total=2684 calls={'gecko': 5, 'dex': 5, 'errors': 0, '429': 0} 14.7s
+2026-12-20T08:55:35-0500 SIGNAL FULL-PASS/A SECRETWARS E5UBnDodptgMnmtj1AfdCsdS4yh3o8pkzUDr6hmmR2p3 mc=93334 liq=139639 m5=230147 none_quant(all A volume/liquidity/price gates pass); catalyst=unverified(<10min X event not checked)
+2026-12-20T08:55:35-0500 SIGNAL B-shadow/B SECRETWARS E5UBnDodptgMnmtj1AfdCsdS4yh3o8pkzUDr6hmmR2p3 mc=93334 liq=139639 m5=230147 regime:B_paused_in_COLD;age_basis=pool
+2026-12-20T08:55:35-0500 SIGNAL R-band/R RYNDER HJHNtPKFwuTeVg2U4jQ2pctp3akyfaXSwhzkPp34EZSR mc=131416 liq=21674 m5=172868 mcap_outside_R_range_300k-5M(below);event_unconfirmed(research must verify novel event+catalyst tree)
+2026-12-20T08:55:35-0500 SIGNAL B-shadow/B BOB HTz5eW96PcGatEBTHWkqv1KThL5Qyzm5nibewAf6SZaa mc=100518 liq=18753 m5=140213 regime:B_paused_in_COLD;age_basis=pool
+2026-12-20T08:55:35-0500 SIGNAL R-band/R BOB HTz5eW96PcGatEBTHWkqv1KThL5Qyzm5nibewAf6SZaa mc=100518 liq=18753 m5=140213 mcap_outside_R_range_300k-5M(below);event_unconfirmed(research must verify novel event+catalyst tree)
+2026-12-20T08:55:35-0500 RUN ok seen=119 new=5 closed=1 open=34 total=2689 calls={'gecko': 5, 'dex': 5, 'errors': 0, '429': 0} 14.6s
