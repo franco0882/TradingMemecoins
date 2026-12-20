@@ -2392,3 +2392,15 @@
 2026-12-19T21:00:33-0500 RUN ok seen=125 new=2 closed=2 open=41 total=2629 calls={'gecko': 5, 'dex': 4, 'errors': 0, '429': 0} 13.4s
 2026-12-19T21:05:35-0500 SIGNAL R-band/R TFD J6nrtk9t7M6ArkBfskiXGwXNVCMYLA4d7kNHsQzvgArt mc=219310 liq=24968 m5=156704 mcap_outside_R_range_300k-5M(below);event_unconfirmed(research must verify novel event+catalyst tree)
 2026-12-19T21:05:35-0500 RUN ok seen=136 new=1 closed=1 open=41 total=2630 calls={'gecko': 5, 'dex': 5, 'errors': 0, '429': 0} 14.6s
+2026-12-19T21:10:35-0500 SIGNAL FULL-PASS/A LOLCOIN JGZFH35NT5MxRBkKekZH5K8Qd5jtbgK3M37REgFMXCo mc=46249 liq=79284 m5=449562 none_quant(all A volume/liquidity/price gates pass); catalyst=unverified(<10min X event not checked)
+2026-12-19T21:10:35-0500 SIGNAL B-shadow/B LOLCOIN JGZFH35NT5MxRBkKekZH5K8Qd5jtbgK3M37REgFMXCo mc=46249 liq=79284 m5=449562 regime:B_paused_in_COLD;age_basis=pool
+2026-12-19T21:10:35-0500 SIGNAL R-band/R TFD 9uqP5ubAFfARTTE8FxJyvQU9NJZbCUeTsr58RG8bN72v mc=126839 liq=24368 m5=138013 mcap_outside_R_range_300k-5M(below);event_unconfirmed(research must verify novel event+catalyst tree)
+2026-12-19T21:10:35-0500 SIGNAL R-band/R IMAGINE 6j5w9WwW1hfK4K4vJfgQk8J9DfB4ofPmYbrBgtf8LK57 mc=123830 liq=25214 m5=107891 mcap_outside_R_range_300k-5M(below);event_unconfirmed(research must verify novel event+catalyst tree)
+2026-12-19T21:10:35-0500 SIGNAL R-band/R LOLCOIN 6feQWtVcnx96As3P5Ry2vv5r7TFVbN7vuBbBfHHWETCH mc=104886 liq=27455 m5=43270 mcap_outside_R_range_300k-5M(below);event_unconfirmed(research must verify novel event+catalyst tree)
+2026-12-19T21:10:35-0500 SIGNAL A-nearmiss/A SANTABALLS GwNxtDhjTk8Mzz2mjGccKKf2V2GvC3YVJHRFpiWCpump mc=274726 liq=37546 m5=40494 vol5m<50k;catalyst=unverified
+2026-12-19T21:10:35-0500 SIGNAL B-shadow/B OSTR CBjbkVeHQa1hmLFdAnXPq7yh3Yfmv3zfCriPT5jupump mc=51325 liq=39566 m5=35591 regime:B_paused_in_COLD;age_basis=pool
+2026-12-19T21:10:35-0500 SIGNAL A-nearmiss/A XPAY 6jLjVBi9QBWKaSHXu1xREC5axCheQXzRFMF5q4nhpump mc=31634 liq=33211 m5=26040 vol5m<50k;catalyst=unverified
+2026-12-19T21:10:35-0500 SIGNAL B-shadow/B XPAY 6jLjVBi9QBWKaSHXu1xREC5axCheQXzRFMF5q4nhpump mc=31634 liq=33211 m5=26040 regime:B_paused_in_COLD;age_basis=pool
+2026-12-19T21:10:35-0500 SIGNAL B-shadow/B PUMPTRACK ChbvgzJz8XLCECcjPKwcLwBcZbrEzMbL17LbQMpDY5V3 mc=19131 liq=30916 m5=17979 regime:B_paused_in_COLD;age_basis=pool
+2026-12-19T21:10:35-0500 SIGNAL R-band/R XMASCOIN CU8Acz9rcgxTu87b4CBFPkrmhTENAKwsCvy4JPVPpump mc=100365 liq=19821 m5=5514 mcap_outside_R_range_300k-5M(below);event_unconfirmed(research must verify novel event+catalyst tree)
+2026-12-19T21:10:35-0500 RUN ok seen=127 new=11 closed=0 open=52 total=2641 calls={'gecko': 5, 'dex': 5, 'errors': 0, '429': 0} 14.6s
