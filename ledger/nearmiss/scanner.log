@@ -2436,3 +2436,6 @@
 2026-12-20T02:45:35-0500 SIGNAL B-shadow/B RENTR Cubs37keTQZ5yPi8ojBXBg9V3reX2rvxLYYU6as7gMHN mc=78283 liq=17591 m5=31570 regime:B_paused_in_COLD;age_basis=pool
 2026-12-20T02:45:35-0500 SIGNAL R-band/R INSTAR 3idSitVSQwC6XzkGKKSSxQ7dBsQMtSpa7nC412Y7gmff mc=5775577 liq=46102 m5=13432 mcap_outside_R_range_300k-5M(above);event_unconfirmed(research must verify novel event+catalyst tree)
 2026-12-20T02:45:35-0500 RUN ok seen=137 new=3 closed=8 open=44 total=2670 calls={'gecko': 5, 'dex': 5, 'errors': 0, '429': 0} 14.7s
+2026-12-20T02:50:35-0500 SIGNAL FULL-PASS/A RATTLE 8tKTnFhiPSEomXgoJbvaeGUBCZ2Ccm1UVedt93pMq1e3 mc=74588 liq=31720 m5=54015 none_quant(all A volume/liquidity/price gates pass); catalyst=unverified(<10min X event not checked)
+2026-12-20T02:50:35-0500 SIGNAL R-band/R ask the wa 6NNoKwpUdxRg1W4kMDDrN6VJDhyKHrKxQn3kcJZGALzu mc=106660 liq=140310 m5=216717 mcap_outside_R_range_300k-5M(below);event_unconfirmed(research must verify novel event+catalyst tree)
+2026-12-20T02:50:35-0500 RUN ok seen=137 new=2 closed=0 open=46 total=2672 calls={'gecko': 5, 'dex': 5, 'errors': 0, '429': 0} 14.7s
