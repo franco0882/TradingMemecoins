@@ -2387,3 +2387,6 @@
 2026-12-19T20:55:58-0500 SIGNAL FULL-PASS/A GUNGUN 3HMaYxGUaSJ7KzKDHmZGpjVmyzZ4MSJFeydTTAcyiy9k mc=89916 liq=162772 m5=369042 none_quant(all A volume/liquidity/price gates pass); catalyst=unverified(<10min X event not checked)
 2026-12-19T20:55:58-0500 SIGNAL B-shadow/B GUNGUN 3HMaYxGUaSJ7KzKDHmZGpjVmyzZ4MSJFeydTTAcyiy9k mc=89916 liq=162772 m5=369042 regime:B_paused_in_COLD;age_basis=pool
 2026-12-19T20:55:58-0500 RUN ok seen=124 new=2 closed=0 open=41 total=2627 calls={'gecko': 7, 'dex': 4, 'errors': 0, '429': 2} 37.4s
+2026-12-19T21:00:33-0500 SIGNAL A-nearmiss/A LOLCOIN 6feQWtVcnx96As3P5Ry2vv5r7TFVbN7vuBbBfHHWETCH mc=73772 liq=22808 m5=37394 vol5m<50k;liq<30k;catalyst=unverified
+2026-12-19T21:00:33-0500 SIGNAL B-shadow/B LOLCOIN 6feQWtVcnx96As3P5Ry2vv5r7TFVbN7vuBbBfHHWETCH mc=73772 liq=22808 m5=37394 regime:B_paused_in_COLD;age_basis=pool
+2026-12-19T21:00:33-0500 RUN ok seen=125 new=2 closed=2 open=41 total=2629 calls={'gecko': 5, 'dex': 4, 'errors': 0, '429': 0} 13.4s
