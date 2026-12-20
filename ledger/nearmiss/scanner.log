@@ -2384,3 +2384,6 @@
 2026-12-19T20:54:48-0500 SIGNAL R-band/R ETCHY GM8EysYT8NRSsoULdeYShbRsUdhoUoiB9EN4eW3YETCH mc=7537274 liq=242732 m5=1407 mcap_outside_R_range_300k-5M(above);event_unconfirmed(research must verify novel event+catalyst tree)
 2026-12-19T20:54:48-0500 SIGNAL R-band/R RATTLE AGaMrsHMrdAJ6ZdFLQirUtFidMzAL8qufVfaDqnTpump mc=147381 liq=26891 m5=882 mcap_outside_R_range_300k-5M(below);event_unconfirmed(research must verify novel event+catalyst tree)
 2026-12-19T20:54:49-0500 RUN ok seen=133 new=10 closed=16 open=39 total=2625 calls={'gecko': 5, 'dex': 4, 'errors': 0, '429': 0} 13.4s
+2026-12-19T20:55:58-0500 SIGNAL FULL-PASS/A GUNGUN 3HMaYxGUaSJ7KzKDHmZGpjVmyzZ4MSJFeydTTAcyiy9k mc=89916 liq=162772 m5=369042 none_quant(all A volume/liquidity/price gates pass); catalyst=unverified(<10min X event not checked)
+2026-12-19T20:55:58-0500 SIGNAL B-shadow/B GUNGUN 3HMaYxGUaSJ7KzKDHmZGpjVmyzZ4MSJFeydTTAcyiy9k mc=89916 liq=162772 m5=369042 regime:B_paused_in_COLD;age_basis=pool
+2026-12-19T20:55:58-0500 RUN ok seen=124 new=2 closed=0 open=41 total=2627 calls={'gecko': 7, 'dex': 4, 'errors': 0, '429': 2} 37.4s
