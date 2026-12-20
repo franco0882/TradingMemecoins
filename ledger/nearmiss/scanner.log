@@ -2501,3 +2501,5 @@
 2026-12-20T16:06:29-0500 SIGNAL R-band/R RUNES Bc7KjEZYsECE3hRap6srVfdHEDneQtQn1bxQewEUETCH mc=184421 liq=36916 m5=9762 mcap_outside_R_range_300k-5M(below);event_unconfirmed(research must verify novel event+catalyst tree)
 2026-12-20T16:06:29-0500 SIGNAL R-band/R PARTY 5T9YnDW64hib7tHBagDSZzW1EALswEX2qpG2d9GHpump mc=261035 liq=37591 m5=4748 mcap_outside_R_range_300k-5M(below);event_unconfirmed(research must verify novel event+catalyst tree)
 2026-12-20T16:06:29-0500 RUN ok seen=136 new=13 closed=15 open=37 total=2724 calls={'gecko': 5, 'dex': 5, 'errors': 0, '429': 0} 14.7s
+2026-12-20T16:10:34-0500 SIGNAL R-band/R FROGBOY BkkPbEMt9bDkfvZS3j6d4GSgiFVRsXBCbESkqd5zcG86 mc=100766 liq=18464 m5=147293 mcap_outside_R_range_300k-5M(below);event_unconfirmed(research must verify novel event+catalyst tree)
+2026-12-20T16:10:35-0500 RUN ok seen=126 new=1 closed=0 open=38 total=2725 calls={'gecko': 5, 'dex': 5, 'errors': 0, '429': 0} 14.6s
