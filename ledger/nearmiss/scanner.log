@@ -2390,3 +2390,5 @@
 2026-12-19T21:00:33-0500 SIGNAL A-nearmiss/A LOLCOIN 6feQWtVcnx96As3P5Ry2vv5r7TFVbN7vuBbBfHHWETCH mc=73772 liq=22808 m5=37394 vol5m<50k;liq<30k;catalyst=unverified
 2026-12-19T21:00:33-0500 SIGNAL B-shadow/B LOLCOIN 6feQWtVcnx96As3P5Ry2vv5r7TFVbN7vuBbBfHHWETCH mc=73772 liq=22808 m5=37394 regime:B_paused_in_COLD;age_basis=pool
 2026-12-19T21:00:33-0500 RUN ok seen=125 new=2 closed=2 open=41 total=2629 calls={'gecko': 5, 'dex': 4, 'errors': 0, '429': 0} 13.4s
+2026-12-19T21:05:35-0500 SIGNAL R-band/R TFD J6nrtk9t7M6ArkBfskiXGwXNVCMYLA4d7kNHsQzvgArt mc=219310 liq=24968 m5=156704 mcap_outside_R_range_300k-5M(below);event_unconfirmed(research must verify novel event+catalyst tree)
+2026-12-19T21:05:35-0500 RUN ok seen=136 new=1 closed=1 open=41 total=2630 calls={'gecko': 5, 'dex': 5, 'errors': 0, '429': 0} 14.6s
