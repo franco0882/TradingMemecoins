@@ -2451,3 +2451,5 @@
 2026-12-20T08:45:35-0500 SIGNAL R-band/R ANIME H766owCsEfFHdxipKz92ap5c9tweBfJqsHgx3VqLpump mc=125463 liq=22843 m5=3716 mcap_outside_R_range_300k-5M(below);event_unconfirmed(research must verify novel event+catalyst tree)
 2026-12-20T08:45:35-0500 SIGNAL R-band/R CA As3pZGRuqy9fKWksA821ika95m3zWG56aHvmydBepump mc=209181 liq=31281 m5=2931 mcap_outside_R_range_300k-5M(below);event_unconfirmed(research must verify novel event+catalyst tree)
 2026-12-20T08:45:35-0500 RUN ok seen=130 new=11 closed=28 open=29 total=2683 calls={'gecko': 5, 'dex': 5, 'errors': 0, '429': 0} 14.6s
+2026-12-20T08:50:35-0500 SIGNAL FULL-PASS/A INSTAR 8j44hMVXVmyT5fgNd1aohY5jKifJ6w4wAPYh62EFofNr mc=230098 liq=142029 m5=266290 none_quant(all A volume/liquidity/price gates pass); catalyst=unverified(<10min X event not checked)
+2026-12-20T08:50:35-0500 RUN ok seen=114 new=1 closed=0 open=30 total=2684 calls={'gecko': 5, 'dex': 5, 'errors': 0, '429': 0} 14.7s
