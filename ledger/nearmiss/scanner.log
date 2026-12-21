@@ -2603,3 +2603,16 @@
 2026-12-21T17:07:57-0500 SIGNAL R-band/R LAMPOS B5oAjYPNThvwAt1igYfpRt2ojTGBgUvfKEX777fQpump mc=141883 liq=26058 m5=2685 mcap_outside_R_range_300k-5M(below);event_unconfirmed(research must verify novel event+catalyst tree)
 2026-12-21T17:07:57-0500 SIGNAL R-band/R LAMPOS 9a1jb7RP4AjU33m3cHo9KcRm1HYMWjKd81p8ZQgiTdPe mc=277661 liq=34599 m5=0 mcap_outside_R_range_300k-5M(below);event_unconfirmed(research must verify novel event+catalyst tree)
 2026-12-21T17:07:57-0500 RUN ok seen=127 new=7 closed=14 open=22 total=2808 calls={'gecko': 5, 'dex': 5, 'errors': 0, '429': 0} 14.7s
+2026-12-21T17:10:35-0500 SIGNAL FULL-PASS/A SpaceX 5ueKfDUQZ2YE4fpzVyFvb1S3U6xtvyx3R8mox9VpsWmL mc=82505 liq=129693 m5=445774 none_quant(all A volume/liquidity/price gates pass); catalyst=unverified(<10min X event not checked)
+2026-12-21T17:10:35-0500 SIGNAL FULL-PASS/A LAMPOS 5ZdJ21N5mxefLSqkSUvpH6LcKmF3u2XSSZMjMhTntkmD mc=239671 liq=82550 m5=225856 none_quant(all A volume/liquidity/price gates pass); catalyst=unverified(<10min X event not checked)
+2026-12-21T17:10:35-0500 SIGNAL B-shadow/B SpaceX 5ueKfDUQZ2YE4fpzVyFvb1S3U6xtvyx3R8mox9VpsWmL mc=82505 liq=129693 m5=445774 regime:B_paused_in_COLD;age_basis=pool
+2026-12-21T17:10:35-0500 SIGNAL A-nearmiss/A TENEO DiDQcPa98AYUVDuwkAzhKpSeVoRATMMjJDPzyAbcpump mc=43057 liq=41358 m5=31272 vol5m<50k;catalyst=unverified
+2026-12-21T17:10:35-0500 SIGNAL B-shadow/B TENEO DiDQcPa98AYUVDuwkAzhKpSeVoRATMMjJDPzyAbcpump mc=43057 liq=41358 m5=31272 regime:B_paused_in_COLD;age_basis=pool
+2026-12-21T17:10:35-0500 SIGNAL A-nearmiss/A FOLIO CfnquhnzhPs3CEBEttYTCgTWk9wPYnkvK5aDDZmtpump mc=46781 liq=43113 m5=30134 vol5m<50k;catalyst=unverified
+2026-12-21T17:10:35-0500 SIGNAL B-shadow/B FOLIO CfnquhnzhPs3CEBEttYTCgTWk9wPYnkvK5aDDZmtpump mc=46781 liq=43113 m5=30134 regime:B_paused_in_COLD;age_basis=pool
+2026-12-21T17:10:35-0500 SIGNAL A-nearmiss/A VAR ELGSD4YGsSKjVorYVY5qUPk1t4j16NZpX97w5WsWpump mc=45052 liq=42079 m5=29187 vol5m<50k;catalyst=unverified
+2026-12-21T17:10:35-0500 SIGNAL B-shadow/B VAR ELGSD4YGsSKjVorYVY5qUPk1t4j16NZpX97w5WsWpump mc=45052 liq=42079 m5=29187 regime:B_paused_in_COLD;age_basis=pool
+2026-12-21T17:10:35-0500 SIGNAL A-nearmiss/A CSM 5XKuCAXHtrfPQSGEoEWy9VXnSmmcpYJK7zLi9FGRpump mc=33592 liq=34687 m5=27793 vol5m<50k;catalyst=unverified
+2026-12-21T17:10:35-0500 SIGNAL B-shadow/B CSM 5XKuCAXHtrfPQSGEoEWy9VXnSmmcpYJK7zLi9FGRpump mc=33592 liq=34687 m5=27793 regime:B_paused_in_COLD;age_basis=pool
+2026-12-21T17:10:35-0500 SIGNAL B-shadow/B LOOM 9pdsfcNCq2SxGXSam43kxW7DT16VTfenEejdFUetpump mc=74890 liq=17661 m5=17412 regime:B_paused_in_COLD;age_basis=pool
+2026-12-21T17:10:35-0500 RUN ok seen=119 new=12 closed=0 open=34 total=2820 calls={'gecko': 5, 'dex': 5, 'errors': 0, '429': 0} 14.6s
