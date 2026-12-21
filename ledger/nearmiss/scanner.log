@@ -2588,3 +2588,8 @@
 2026-12-21T09:15:55-0500 RUN ok seen=125 new=7 closed=23 open=24 total=2795 calls={'gecko': 5, 'dex': 4, 'errors': 0, '429': 0} 13.5s
 2026-12-21T09:20:34-0500 SIGNAL R-band/R FROGBOY 8i8uGyPfFnqDYmke4Dg3kNcXmKXZTxnrUnng112tYos4 mc=5170887 liq=42749 m5=8399 mcap_outside_R_range_300k-5M(above);event_unconfirmed(research must verify novel event+catalyst tree)
 2026-12-21T09:20:34-0500 RUN ok seen=117 new=1 closed=1 open=24 total=2796 calls={'gecko': 5, 'dex': 4, 'errors': 0, '429': 0} 13.4s
+2026-12-21T09:25:34-0500 SIGNAL A-nearmiss/A SPCX SPCXxcqXj6e5dJDVNovHN8744zkbhM2bYudU45BimGb mc=16300369 liq=812817 m5=39494 vol5m<50k;catalyst=unverified
+2026-12-21T09:25:34-0500 SIGNAL A-nearmiss/A OPENAI PreweJYECqtQwBtpxHL171nL2K6umo692gTm7Q3rpgF mc=3624561 liq=304075 m5=39460 vol5m<50k;catalyst=unverified
+2026-12-21T09:25:34-0500 SIGNAL B-shadow/B AUTON 6suWE1RP6pAGy7p2B2UrHrc31jfcQXCTTsZ5tCgXp6Bn mc=42769 liq=15176 m5=15207 regime:B_paused_in_COLD;age_basis=pool
+2026-12-21T09:25:34-0500 SIGNAL R-band/R GRIFFAIN KENJSUYLASHUMfHyy5o4Hp2FdNqZg1AsUPhfH2kYvEP mc=9201082 liq=1158920 m5=6736 mcap_outside_R_range_300k-5M(above);event_unconfirmed(research must verify novel event+catalyst tree)
+2026-12-21T09:25:34-0500 RUN ok seen=116 new=4 closed=0 open=28 total=2800 calls={'gecko': 5, 'dex': 4, 'errors': 0, '429': 0} 13.4s
