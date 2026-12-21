@@ -2535,3 +2535,6 @@
 2026-12-20T19:30:35-0500 SIGNAL R-band/R daughter L8Et8uZv2Xg1NPzo4TqVnuWYpLHV6RjZpKmT7UjviDE mc=220461 liq=77852 m5=194520 mcap_outside_R_range_300k-5M(below);event_unconfirmed(research must verify novel event+catalyst tree)
 2026-12-20T19:30:35-0500 SIGNAL B-shadow/B PUMPMAS 5wPonZgFnxwxHHvkfzjfrbMS4T1uM5jMCerDk3aqpump mc=129697 liq=22808 m5=13886 regime:B_paused_in_COLD;age_basis=pool
 2026-12-20T19:30:35-0500 RUN ok seen=134 new=2 closed=0 open=41 total=2751 calls={'gecko': 5, 'dex': 5, 'errors': 0, '429': 0} 14.6s
+2026-12-20T19:35:35-0500 SIGNAL FULL-PASS/A AgenC 7rKmRknEd6yNkTnVXtX9NRDXLi6MUup2fhKfTMki8U4E mc=207046 liq=145256 m5=130696 none_quant(all A volume/liquidity/price gates pass); catalyst=unverified(<10min X event not checked)
+2026-12-20T19:35:35-0500 SIGNAL A-nearmiss/A SCLAUDE 7mYmWMVN53AyMfCVTf73W1GKFPyRzVmP7fd6xnxzpump mc=353719 liq=38320 m5=26644 vol5m<50k;catalyst=unverified
+2026-12-20T19:35:35-0500 RUN ok seen=134 new=2 closed=3 open=40 total=2753 calls={'gecko': 5, 'dex': 5, 'errors': 0, '429': 0} 14.6s

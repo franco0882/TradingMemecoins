@@ -16,11 +16,11 @@
    "realized": 0.0,
    "done_tps": [],
    "stop": 1581.1295552999998,
-   "peak": 1867.8816203401586,
+   "peak": 1873.192956612661,
    "low": 1860.152418,
    "trailing": false,
    "gap": 0,
-   "n": 1,
+   "n": 2,
    "trade_id": "L0204",
    "mint": "PreweJYECqtQwBtpxHL171nL2K6umo692gTm7Q3rpgF",
    "symbol": "OPENAI",
@@ -32,7 +32,7 @@
  ],
  "next_id": 205,
  "created_et": "2026-11-18T15:40:35-0500",
- "updated_et": "2026-12-20T19:30:35-0500",
+ "updated_et": "2026-12-20T19:35:35-0500",
  "open_count": 0,
  "open_ids": [],
  "bankroll_sol": 0.072679,
@@ -51,7 +51,7 @@
   "reentry_cooldown_h": 6
  },
  "watch_mode": "off",
- "last_run_t": 1797813035.8034208,
+ "last_run_t": 1797813335.4483304,
  "f_realized_pnl_sol": -0.229904,
  "f_bankroll_sol": 0.770096,
  "f_start_bankroll": 1.0,
@@ -69,7 +69,7 @@
   "clone_minlen": 4
  },
  "bandit": {
-  "updated_et": "2026-12-20T19:30:35-0500",
+  "updated_et": "2026-12-20T19:35:35-0500",
   "method": "thompson_gaussian_clean_net_pct",
   "min_share": 0.15,
   "min_cap": 3,
@@ -138,7 +138,7 @@
   "open_ids": [
    "L0204"
   ],
-  "unrealized_pnl_sol": -0.00049,
+  "unrealized_pnl_sol": -0.000437,
   "deployed_sol": 0.01901,
   "closed_total": 70,
   "trades_total": 71,
