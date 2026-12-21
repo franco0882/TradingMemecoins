@@ -2578,3 +2578,11 @@
 2026-12-21T01:10:35-0500 SIGNAL FULL-PASS/A NoahAI 9JcW3NPQHd51KQhEf3RapkiLQ8aCY4UFbyfpPm1if7Er mc=86935 liq=148807 m5=440078 none_quant(all A volume/liquidity/price gates pass); catalyst=unverified(<10min X event not checked)
 2026-12-21T01:10:35-0500 SIGNAL B-shadow/B NoahAI 9JcW3NPQHd51KQhEf3RapkiLQ8aCY4UFbyfpPm1if7Er mc=86935 liq=148807 m5=440078 regime:B_paused_in_COLD;age_basis=pool
 2026-12-21T01:10:35-0500 RUN ok seen=138 new=2 closed=1 open=40 total=2788 calls={'gecko': 5, 'dex': 5, 'errors': 0, '429': 0} 14.6s
+2026-12-21T09:15:55-0500 SIGNAL FULL-PASS/A SantaMusk 3r5TnGjJSNVwZdLLAD7wqPCPGrZdA1s9UWWksSFJq6Sq mc=86012 liq=154012 m5=391861 none_quant(all A volume/liquidity/price gates pass); catalyst=unverified(<10min X event not checked)
+2026-12-21T09:15:55-0500 SIGNAL FULL-PASS/A FatBird PzZCjpvqNreEDksT78YL2vyd5YrsLkSfPAdv2miRfUw mc=48536 liq=84526 m5=328257 none_quant(all A volume/liquidity/price gates pass); catalyst=unverified(<10min X event not checked)
+2026-12-21T09:15:55-0500 SIGNAL FULL-PASS/A SOLC 9Dhqtqn6CbMobNBcEZVDD6MUNJjsxdx4RNrtKWAUSoLC mc=906420 liq=68505 m5=78894 none_quant(all A volume/liquidity/price gates pass); catalyst=unverified(<10min X event not checked)
+2026-12-21T09:15:55-0500 SIGNAL B-shadow/B SantaMusk 3r5TnGjJSNVwZdLLAD7wqPCPGrZdA1s9UWWksSFJq6Sq mc=86012 liq=154012 m5=391861 regime:B_paused_in_COLD;age_basis=pool
+2026-12-21T09:15:55-0500 SIGNAL B-shadow/B FatBird PzZCjpvqNreEDksT78YL2vyd5YrsLkSfPAdv2miRfUw mc=48536 liq=84526 m5=328257 regime:B_paused_in_COLD;age_basis=pool
+2026-12-21T09:15:55-0500 SIGNAL B-shadow/B Cheese 6Sw1N5DsRZ3xQuvLWb3TKK8iG7Sq5nsd1bWBzTMt4kTU mc=53388 liq=32232 m5=35709 regime:B_paused_in_COLD;age_basis=pool
+2026-12-21T09:15:55-0500 SIGNAL R-band/R SOLC 7CsZRbSwaZs9hJYsZsLyU8R4pSiEmf44dpVx2jprWf4S mc=160004 liq=36592 m5=27228 mcap_outside_R_range_300k-5M(below);event_unconfirmed(research must verify novel event+catalyst tree)
+2026-12-21T09:15:55-0500 RUN ok seen=125 new=7 closed=23 open=24 total=2795 calls={'gecko': 5, 'dex': 4, 'errors': 0, '429': 0} 13.5s
