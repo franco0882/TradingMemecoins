@@ -2563,3 +2563,9 @@
 2026-12-21T00:55:48-0500 SIGNAL R-band/R PEPEMAS E8Z4ik2oBmVSRCBtSFLf6bbGAXjEgrWZoUzjW6GF9Unh mc=7032607 liq=50458 m5=12408 mcap_outside_R_range_300k-5M(above);event_unconfirmed(research must verify novel event+catalyst tree)
 2026-12-21T00:55:48-0500 SIGNAL R-band/R DAUGHTER EhzPxdWR4EQnN3qRTMzLwEWMopCwQyhsj3vH6c4ozusG mc=6839531 liq=49635 m5=11961 mcap_outside_R_range_300k-5M(above);event_unconfirmed(research must verify novel event+catalyst tree)
 2026-12-21T00:55:48-0500 RUN ok seen=150 new=15 closed=27 open=33 total=2776 calls={'gecko': 5, 'dex': 5, 'errors': 0, '429': 0} 14.6s
+2026-12-21T01:00:35-0500 SIGNAL FULL-PASS/A SantaMusk 2zfdrTkuCtfWkTAjhnaK1kPYGL3QMGczXYq8pQEEo7Up mc=172053 liq=154259 m5=270161 none_quant(all A volume/liquidity/price gates pass); catalyst=unverified(<10min X event not checked)
+2026-12-21T01:00:35-0500 SIGNAL B-shadow/B BETKOIN 3JKyoLZzNAwgewTZh9k5UpWgV6vTAXxb9YyDLysn3wBD mc=140521 liq=26536 m5=146895 regime:B_paused_in_COLD;age_basis=pool
+2026-12-21T01:00:35-0500 SIGNAL R-band/R BETKOIN 3JKyoLZzNAwgewTZh9k5UpWgV6vTAXxb9YyDLysn3wBD mc=140521 liq=26536 m5=146895 mcap_outside_R_range_300k-5M(below);event_unconfirmed(research must verify novel event+catalyst tree)
+2026-12-21T01:00:35-0500 SIGNAL A-nearmiss/A env 5YrhtLD5Y1n5LU3tPR9pfdwERu9BMpHJuvcbtjbpZcdK mc=12063 liq=16151 m5=27389 vol5m<50k;liq<30k;catalyst=unverified
+2026-12-21T01:00:35-0500 SIGNAL R-band/R One J2zYDEQZB6rksjKbzmbDCj3tkVMaTf4ddY3AKrtPwbbN mc=106239 liq=29895 m5=0 mcap_outside_R_range_300k-5M(below);event_unconfirmed(research must verify novel event+catalyst tree)
+2026-12-21T01:00:35-0500 RUN ok seen=136 new=5 closed=0 open=38 total=2781 calls={'gecko': 5, 'dex': 5, 'errors': 0, '429': 0} 14.6s
