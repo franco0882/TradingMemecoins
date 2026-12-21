@@ -2538,3 +2538,12 @@
 2026-12-20T19:35:35-0500 SIGNAL FULL-PASS/A AgenC 7rKmRknEd6yNkTnVXtX9NRDXLi6MUup2fhKfTMki8U4E mc=207046 liq=145256 m5=130696 none_quant(all A volume/liquidity/price gates pass); catalyst=unverified(<10min X event not checked)
 2026-12-20T19:35:35-0500 SIGNAL A-nearmiss/A SCLAUDE 7mYmWMVN53AyMfCVTf73W1GKFPyRzVmP7fd6xnxzpump mc=353719 liq=38320 m5=26644 vol5m<50k;catalyst=unverified
 2026-12-20T19:35:35-0500 RUN ok seen=134 new=2 closed=3 open=40 total=2753 calls={'gecko': 5, 'dex': 5, 'errors': 0, '429': 0} 14.6s
+2026-12-20T19:40:35-0500 SIGNAL FULL-PASS/A GEN 8uUDafYakRhTRAmFgrV719YKiMreoxR8E4kjefuT1DT mc=27467 liq=48593 m5=106652 none_quant(all A volume/liquidity/price gates pass); catalyst=unverified(<10min X event not checked)
+2026-12-20T19:40:35-0500 SIGNAL R-band/R SOLC 4r4xxzotV4bnFteMMGyFmqaKkmGEBkWfsbmt9sfc4WEG mc=144792 liq=26409 m5=113299 mcap_outside_R_range_300k-5M(below);event_unconfirmed(research must verify novel event+catalyst tree)
+2026-12-20T19:40:35-0500 SIGNAL A-nearmiss/A SOLC GZbTdSVvUWABVdxiJk5iMLgYCT412xTBMgVBexbQyGow mc=119965 liq=22316 m5=109837 liq<30k;catalyst=unverified
+2026-12-20T19:40:35-0500 SIGNAL B-shadow/B SOLC GZbTdSVvUWABVdxiJk5iMLgYCT412xTBMgVBexbQyGow mc=119965 liq=22316 m5=109837 regime:B_paused_in_COLD;age_basis=pool
+2026-12-20T19:40:35-0500 SIGNAL R-band/R SOLC GZbTdSVvUWABVdxiJk5iMLgYCT412xTBMgVBexbQyGow mc=119965 liq=22316 m5=109837 mcap_outside_R_range_300k-5M(below);event_unconfirmed(research must verify novel event+catalyst tree)
+2026-12-20T19:40:35-0500 SIGNAL B-shadow/B GEN 8uUDafYakRhTRAmFgrV719YKiMreoxR8E4kjefuT1DT mc=27467 liq=48593 m5=106652 regime:B_paused_in_COLD;age_basis=pool
+2026-12-20T19:40:35-0500 SIGNAL R-band/R Cheese 5kMez1eEsZ8FVTaukwrn2vyuGLEXGBCpfK5SRkqPpump mc=188190 liq=28129 m5=46718 mcap_outside_R_range_300k-5M(below);event_unconfirmed(research must verify novel event+catalyst tree)
+2026-12-20T19:40:35-0500 SIGNAL A-nearmiss/A VAR Bvtgtj6SkZNbjAH1jiCmMJWwuxkbFD8sHoR3QSfApump mc=66640 liq=57650 m5=39821 vol5m<50k;catalyst=unverified
+2026-12-20T19:40:35-0500 RUN ok seen=134 new=8 closed=3 open=45 total=2761 calls={'gecko': 5, 'dex': 5, 'errors': 0, '429': 0} 14.6s
