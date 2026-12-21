@@ -2532,3 +2532,6 @@
 2026-12-20T19:25:34-0500 SIGNAL R-band/R ANTFUN CWZ6BsdnjkDVTGkmL6bGbJXXig6ceef12KvyGQW14cMt mc=9472261 liq=7620678 m5=21852 mcap_outside_R_range_300k-5M(above);event_unconfirmed(research must verify novel event+catalyst tree)
 2026-12-20T19:25:34-0500 SIGNAL R-band/R SCLAUDE 7mYmWMVN53AyMfCVTf73W1GKFPyRzVmP7fd6xnxzpump mc=242022 liq=32191 m5=13134 mcap_outside_R_range_300k-5M(below);event_unconfirmed(research must verify novel event+catalyst tree)
 2026-12-20T19:25:35-0500 RUN ok seen=133 new=3 closed=2 open=39 total=2749 calls={'gecko': 5, 'dex': 5, 'errors': 0, '429': 0} 14.6s
+2026-12-20T19:30:35-0500 SIGNAL R-band/R daughter L8Et8uZv2Xg1NPzo4TqVnuWYpLHV6RjZpKmT7UjviDE mc=220461 liq=77852 m5=194520 mcap_outside_R_range_300k-5M(below);event_unconfirmed(research must verify novel event+catalyst tree)
+2026-12-20T19:30:35-0500 SIGNAL B-shadow/B PUMPMAS 5wPonZgFnxwxHHvkfzjfrbMS4T1uM5jMCerDk3aqpump mc=129697 liq=22808 m5=13886 regime:B_paused_in_COLD;age_basis=pool
+2026-12-20T19:30:35-0500 RUN ok seen=134 new=2 closed=0 open=41 total=2751 calls={'gecko': 5, 'dex': 5, 'errors': 0, '429': 0} 14.6s
