@@ -2586,3 +2586,5 @@
 2026-12-21T09:15:55-0500 SIGNAL B-shadow/B Cheese 6Sw1N5DsRZ3xQuvLWb3TKK8iG7Sq5nsd1bWBzTMt4kTU mc=53388 liq=32232 m5=35709 regime:B_paused_in_COLD;age_basis=pool
 2026-12-21T09:15:55-0500 SIGNAL R-band/R SOLC 7CsZRbSwaZs9hJYsZsLyU8R4pSiEmf44dpVx2jprWf4S mc=160004 liq=36592 m5=27228 mcap_outside_R_range_300k-5M(below);event_unconfirmed(research must verify novel event+catalyst tree)
 2026-12-21T09:15:55-0500 RUN ok seen=125 new=7 closed=23 open=24 total=2795 calls={'gecko': 5, 'dex': 4, 'errors': 0, '429': 0} 13.5s
+2026-12-21T09:20:34-0500 SIGNAL R-band/R FROGBOY 8i8uGyPfFnqDYmke4Dg3kNcXmKXZTxnrUnng112tYos4 mc=5170887 liq=42749 m5=8399 mcap_outside_R_range_300k-5M(above);event_unconfirmed(research must verify novel event+catalyst tree)
+2026-12-21T09:20:34-0500 RUN ok seen=117 new=1 closed=1 open=24 total=2796 calls={'gecko': 5, 'dex': 4, 'errors': 0, '429': 0} 13.4s
