@@ -2593,3 +2593,5 @@
 2026-12-21T09:25:34-0500 SIGNAL B-shadow/B AUTON 6suWE1RP6pAGy7p2B2UrHrc31jfcQXCTTsZ5tCgXp6Bn mc=42769 liq=15176 m5=15207 regime:B_paused_in_COLD;age_basis=pool
 2026-12-21T09:25:34-0500 SIGNAL R-band/R GRIFFAIN KENJSUYLASHUMfHyy5o4Hp2FdNqZg1AsUPhfH2kYvEP mc=9201082 liq=1158920 m5=6736 mcap_outside_R_range_300k-5M(above);event_unconfirmed(research must verify novel event+catalyst tree)
 2026-12-21T09:25:34-0500 RUN ok seen=116 new=4 closed=0 open=28 total=2800 calls={'gecko': 5, 'dex': 4, 'errors': 0, '429': 0} 13.4s
+2026-12-21T09:30:34-0500 SIGNAL A-nearmiss/A XPAY Dgzk4v7M3g7FdpYWR6AVuevD26wqhFka3NXDnMHHpump mc=63851 liq=55478 m5=33720 vol5m<50k;catalyst=unverified
+2026-12-21T09:30:34-0500 RUN ok seen=114 new=1 closed=0 open=29 total=2801 calls={'gecko': 5, 'dex': 4, 'errors': 0, '429': 0} 13.5s
