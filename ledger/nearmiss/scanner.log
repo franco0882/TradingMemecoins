@@ -2701,3 +2701,13 @@
 2026-12-22T12:50:39-0500 SIGNAL B-shadow/B USERZERO 5zqj7o6umSxDA5DK9UZGed66W63hgtwMEVGNM8Ykpump mc=102896 liq=19826 m5=22853 regime:B_paused_in_COLD;age_basis=pool
 2026-12-22T12:50:39-0500 RUN ok seen=110 new=5 closed=3 open=32 total=2887 calls={'gecko': 5, 'dex': 5, 'errors': 0, '429': 0} 18.4s
 2026-12-22T12:55:36-0500 RUN ok seen=111 new=0 closed=3 open=29 total=2887 calls={'gecko': 5, 'dex': 5, 'errors': 0, '429': 0} 14.6s
+2026-12-22T17:25:39-0500 SIGNAL FULL-PASS/A SOLC 9Dhqtqn6CbMobNBcEZVDD6MUNJjsxdx4RNrtKWAUSoLC mc=1925465 liq=124761 m5=54893 none_quant(all A volume/liquidity/price gates pass); catalyst=unverified(<10min X event not checked)
+2026-12-22T17:25:39-0500 SIGNAL R-band/R CSM FVVtqULtiTtjcDQk9q39KFV5UZAYBHzWFi36aTy51sK6 mc=115222 liq=187337 m5=230339 mcap_outside_R_range_300k-5M(below);event_unconfirmed(research must verify novel event+catalyst tree)
+2026-12-22T17:25:39-0500 SIGNAL R-band/R zANT 6beEYCVeDAYhyPJYDt6rXz7KUEfhsTyUh5aAxUmaP4Bv mc=292643 liq=56529 m5=31921 mcap_outside_R_range_300k-5M(below);event_unconfirmed(research must verify novel event+catalyst tree)
+2026-12-22T17:25:39-0500 SIGNAL R-band/R ZSHIB 2uVrGFAKNZZrytXra3X5dN22CM15tBFpCucZnr2f1krv mc=128574 liq=24948 m5=12718 mcap_outside_R_range_300k-5M(below);event_unconfirmed(research must verify novel event+catalyst tree)
+2026-12-22T17:25:39-0500 SIGNAL R-band/R PILLMAS GZ5nxj37MmMob2NBaSEMH23qekij3K3LTET7Nma9pump mc=122130 liq=22416 m5=10370 mcap_outside_R_range_300k-5M(below);event_unconfirmed(research must verify novel event+catalyst tree)
+2026-12-22T17:25:39-0500 SIGNAL R-band/R NOTE 24vweWG3BBY1Bn8EyVRF34q9vKdaHP5eSuvFV18dyixu mc=152609 liq=30426 m5=9485 mcap_outside_R_range_300k-5M(below);event_unconfirmed(research must verify novel event+catalyst tree)
+2026-12-22T17:25:39-0500 SIGNAL R-band/R ROBO 12cM3EE5NFfJie8kQvwAv1NokXq5PqW3HBccFPjKpump mc=186168 liq=59427 m5=8042 mcap_outside_R_range_300k-5M(below);event_unconfirmed(research must verify novel event+catalyst tree)
+2026-12-22T17:25:39-0500 SIGNAL R-band/R SYRUP R5cJa46bYHMYrX1uCapJoHths1Y5Pd1uDtxbYZSyrUp mc=122604 liq=24246 m5=6752 mcap_outside_R_range_300k-5M(below);event_unconfirmed(research must verify novel event+catalyst tree)
+2026-12-22T17:25:39-0500 SIGNAL R-band/R GRINCH 6n6cTtJYF2o3PfhQhZ1gwLJvvq3NgLVWkZNphupypump mc=131371 liq=25607 m5=3508 mcap_outside_R_range_300k-5M(below);event_unconfirmed(research must verify novel event+catalyst tree)
+2026-12-22T17:25:39-0500 RUN ok seen=114 new=9 closed=15 open=23 total=2896 calls={'gecko': 5, 'dex': 5, 'errors': 0, '429': 0} 14.6s
