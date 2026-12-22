@@ -2691,3 +2691,6 @@
 2026-12-22T12:40:34-0500 SIGNAL A-nearmiss/A CSM 3ssoG4Uk8YGbAVCUiGZUWZbU7fSkvLuzLXRvmbVrpump mc=57671 liq=50099 m5=31417 vol5m<50k;catalyst=unverified
 2026-12-22T12:40:34-0500 SIGNAL A-nearmiss/A TENEO AkDihjNWbT5ieF3jUcR3kfyJFFFz1KyoT2VvHJRTpump mc=50539 liq=45626 m5=30549 vol5m<50k;catalyst=unverified
 2026-12-22T12:40:34-0500 RUN ok seen=109 new=3 closed=0 open=28 total=2880 calls={'gecko': 5, 'dex': 5, 'errors': 0, '429': 0} 14.5s
+2026-12-22T12:45:35-0500 SIGNAL FULL-PASS/A FIGHT 7eCzctjCWWEN8UwZ2WvjPubYqu59BnGNXETCnJee2TrB mc=392967 liq=152370 m5=259751 none_quant(all A volume/liquidity/price gates pass); catalyst=unverified(<10min X event not checked)
+2026-12-22T12:45:35-0500 SIGNAL A-nearmiss/A FOLIO 8aKo64i3AVjSYNQBHAxYX3dXCDpZt1gzKgU98RQYpump mc=58164 liq=50621 m5=33909 vol5m<50k;catalyst=unverified
+2026-12-22T12:45:35-0500 RUN ok seen=110 new=2 closed=0 open=30 total=2882 calls={'gecko': 5, 'dex': 5, 'errors': 0, '429': 0} 14.6s
