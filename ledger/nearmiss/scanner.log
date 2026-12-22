@@ -2694,3 +2694,9 @@
 2026-12-22T12:45:35-0500 SIGNAL FULL-PASS/A FIGHT 7eCzctjCWWEN8UwZ2WvjPubYqu59BnGNXETCnJee2TrB mc=392967 liq=152370 m5=259751 none_quant(all A volume/liquidity/price gates pass); catalyst=unverified(<10min X event not checked)
 2026-12-22T12:45:35-0500 SIGNAL A-nearmiss/A FOLIO 8aKo64i3AVjSYNQBHAxYX3dXCDpZt1gzKgU98RQYpump mc=58164 liq=50621 m5=33909 vol5m<50k;catalyst=unverified
 2026-12-22T12:45:35-0500 RUN ok seen=110 new=2 closed=0 open=30 total=2882 calls={'gecko': 5, 'dex': 5, 'errors': 0, '429': 0} 14.6s
+2026-12-22T12:50:39-0500 SIGNAL FULL-PASS/A CSM FZafPCMRo24qwwppHkeZKLtyct4hKgdDAZy7gHQ14AvB mc=69766 liq=113773 m5=538737 none_quant(all A volume/liquidity/price gates pass); catalyst=unverified(<10min X event not checked)
+2026-12-22T12:50:39-0500 SIGNAL B-shadow/B CSM FZafPCMRo24qwwppHkeZKLtyct4hKgdDAZy7gHQ14AvB mc=69766 liq=113773 m5=538737 regime:B_paused_in_COLD;age_basis=pool
+2026-12-22T12:50:39-0500 SIGNAL A-nearmiss/A SWEENY GPQDTzYRoAWVCwEQKGc6MGVjUY2s1g1xASE1LvoEpump mc=685096 liq=53895 m5=44895 vol5m<50k;catalyst=unverified
+2026-12-22T12:50:39-0500 SIGNAL A-nearmiss/A VAR FZzgfgH6XCtRgc5GcwKW3T3zHJEBBMjNHKaHgFetpump mc=55930 liq=49762 m5=34982 vol5m<50k;catalyst=unverified
+2026-12-22T12:50:39-0500 SIGNAL B-shadow/B USERZERO 5zqj7o6umSxDA5DK9UZGed66W63hgtwMEVGNM8Ykpump mc=102896 liq=19826 m5=22853 regime:B_paused_in_COLD;age_basis=pool
+2026-12-22T12:50:39-0500 RUN ok seen=110 new=5 closed=3 open=32 total=2887 calls={'gecko': 5, 'dex': 5, 'errors': 0, '429': 0} 18.4s
