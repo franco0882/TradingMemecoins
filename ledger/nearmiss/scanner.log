@@ -2650,3 +2650,4 @@
 2026-12-21T22:30:35-0500 SIGNAL FULL-PASS/A CATEXE HJWR8AxSWLhUaG8vK9a4fnofi8mudpeXia4UbPV4DGGi mc=152496 liq=197192 m5=226339 none_quant(all A volume/liquidity/price gates pass); catalyst=unverified(<10min X event not checked)
 2026-12-21T22:30:35-0500 SIGNAL FULL-PASS/A SOLC 9Dhqtqn6CbMobNBcEZVDD6MUNJjsxdx4RNrtKWAUSoLC mc=2196440 liq=120888 m5=56903 none_quant(all A volume/liquidity/price gates pass); catalyst=unverified(<10min X event not checked)
 2026-12-21T22:30:35-0500 RUN ok seen=124 new=2 closed=3 open=31 total=2847 calls={'gecko': 5, 'dex': 5, 'errors': 0, '429': 0} 14.6s
+2026-12-21T22:35:35-0500 RUN ok seen=120 new=0 closed=6 open=25 total=2847 calls={'gecko': 5, 'dex': 5, 'errors': 0, '429': 0} 14.6s
