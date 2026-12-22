@@ -2661,3 +2661,12 @@
 2026-12-22T05:30:33-0500 SIGNAL B-shadow/B 比特币 8FYLuEmuRfuKjViR63qyJxAkwXK4DJJ9A9iTUbLm36m mc=45962 liq=81313 m5=257171 regime:B_paused_in_COLD;age_basis=pool
 2026-12-22T05:30:33-0500 SIGNAL B-shadow/B VAR FZzgfgH6XCtRgc5GcwKW3T3zHJEBBMjNHKaHgFetpump mc=30077 liq=31419 m5=19856 regime:B_paused_in_COLD;age_basis=pool
 2026-12-22T05:30:33-0500 RUN ok seen=103 new=4 closed=0 open=19 total=2855 calls={'gecko': 5, 'dex': 4, 'errors': 0, '429': 0} 13.4s
+2026-12-22T05:35:34-0500 SIGNAL FULL-PASS/A 美绵绵 76Qr3ApvQR3EzF38RCtaDCH5DkC8YfBKVgtJ9w7CH6KZ mc=87487 liq=155972 m5=424765 none_quant(all A volume/liquidity/price gates pass); catalyst=unverified(<10min X event not checked)
+2026-12-22T05:35:34-0500 SIGNAL FULL-PASS/A Animals Fxq3DKutdPtuqf1gbsMnjX4uAVEGr9NKNGGUcp7zKYua mc=121816 liq=159010 m5=223578 none_quant(all A volume/liquidity/price gates pass); catalyst=unverified(<10min X event not checked)
+2026-12-22T05:35:34-0500 SIGNAL B-shadow/B 美绵绵 76Qr3ApvQR3EzF38RCtaDCH5DkC8YfBKVgtJ9w7CH6KZ mc=87487 liq=155972 m5=424765 regime:B_paused_in_COLD;age_basis=pool
+2026-12-22T05:35:34-0500 SIGNAL B-shadow/B Animals Fxq3DKutdPtuqf1gbsMnjX4uAVEGr9NKNGGUcp7zKYua mc=121816 liq=159010 m5=223578 regime:B_paused_in_COLD;age_basis=pool
+2026-12-22T05:35:34-0500 SIGNAL A-nearmiss/A Cheesemas FBd45nfNeVd5nS2FAns6jrZRcKuCj1dgrCcTQx6Cpump mc=167198 liq=27691 m5=36901 vol5m<50k;liq<30k;catalyst=unverified
+2026-12-22T05:35:34-0500 SIGNAL A-nearmiss/A XPAY EoDfiZpjyNZqSCayojGC5ZPs5DyqsiMW6tvQqhdapump mc=40206 liq=38923 m5=30119 vol5m<50k;catalyst=unverified
+2026-12-22T05:35:34-0500 SIGNAL B-shadow/B XPAY EoDfiZpjyNZqSCayojGC5ZPs5DyqsiMW6tvQqhdapump mc=40206 liq=38923 m5=30119 regime:B_paused_in_COLD;age_basis=pool
+2026-12-22T05:35:34-0500 SIGNAL B-shadow/B CSM 3ssoG4Uk8YGbAVCUiGZUWZbU7fSkvLuzLXRvmbVrpump mc=30293 liq=31526 m5=21334 regime:B_paused_in_COLD;age_basis=pool
+2026-12-22T05:35:34-0500 RUN ok seen=101 new=8 closed=0 open=27 total=2863 calls={'gecko': 5, 'dex': 4, 'errors': 0, '429': 0} 13.4s
