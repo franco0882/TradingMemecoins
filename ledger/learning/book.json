@@ -17,21 +17,22 @@
    "done_tps": [],
    "stop": 0.0005792634284400001,
    "peak": 0.0006814863864,
-   "low": 0.0006814863864,
+   "low": 0.0005871224184054097,
    "trailing": false,
    "gap": 0,
-   "n": 0,
+   "n": 1,
    "trade_id": "L0207",
    "mint": "GPQDTzYRoAWVCwEQKGc6MGVjUY2s1g1xASE1LvoEpump",
    "symbol": "SWEENY",
    "strategy": "A-NEARMISS-V4",
    "entry_liq": 53895.0,
-   "pool": "AYBq4dKeyRtvrHmhPvKtT2rMYRcNpG1Hv3fq6xmZ5F58"
+   "pool": "AYBq4dKeyRtvrHmhPvKtT2rMYRcNpG1Hv3fq6xmZ5F58",
+   "rug_strikes": 0
   }
  ],
  "next_id": 208,
  "created_et": "2026-11-18T15:40:35-0500",
- "updated_et": "2026-12-22T12:50:39-0500",
+ "updated_et": "2026-12-22T12:55:36-0500",
  "open_count": 0,
  "open_ids": [],
  "bankroll_sol": 0.072679,
@@ -50,7 +51,7 @@
   "reentry_cooldown_h": 6
  },
  "watch_mode": "off",
- "last_run_t": 1797961839.304232,
+ "last_run_t": 1797962136.3785925,
  "f_realized_pnl_sol": -0.229904,
  "f_bankroll_sol": 0.770096,
  "f_start_bankroll": 1.0,
@@ -68,7 +69,7 @@
   "clone_minlen": 4
  },
  "bandit": {
-  "updated_et": "2026-12-22T12:50:39-0500",
+  "updated_et": "2026-12-22T12:55:36-0500",
   "method": "thompson_gaussian_clean_net_pct",
   "min_share": 0.15,
   "min_cap": 3,
@@ -137,7 +138,7 @@
   "open_ids": [
    "L0207"
   ],
-  "unrealized_pnl_sol": -0.000565,
+  "unrealized_pnl_sol": -0.003171,
   "deployed_sol": 0.018817,
   "closed_total": 73,
   "trades_total": 74,
