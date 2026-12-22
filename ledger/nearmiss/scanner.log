@@ -2656,3 +2656,8 @@
 2026-12-22T05:26:53-0500 SIGNAL R-band/R Cheesemas FBd45nfNeVd5nS2FAns6jrZRcKuCj1dgrCcTQx6Cpump mc=233185 liq=33395 m5=3032 mcap_outside_R_range_300k-5M(below);event_unconfirmed(research must verify novel event+catalyst tree)
 2026-12-22T05:26:53-0500 SIGNAL R-band/R RYOSHI DKTPwb7sq8nWsNzet8MwBbqW8sbgTmbr7WwEsJF3pump mc=243037 liq=34330 m5=1438 mcap_outside_R_range_300k-5M(below);event_unconfirmed(research must verify novel event+catalyst tree)
 2026-12-22T05:26:53-0500 RUN ok seen=111 new=4 closed=14 open=15 total=2851 calls={'gecko': 5, 'dex': 5, 'errors': 0, '429': 0} 14.6s
+2026-12-22T05:30:33-0500 SIGNAL FULL-PASS/A 比特币 8FYLuEmuRfuKjViR63qyJxAkwXK4DJJ9A9iTUbLm36m mc=45962 liq=81313 m5=257171 none_quant(all A volume/liquidity/price gates pass); catalyst=unverified(<10min X event not checked)
+2026-12-22T05:30:33-0500 SIGNAL FULL-PASS/A SPILLY 47qrS2LT6Xf5EhXxxCTphJzudjp3fYzMkCAut4UApump mc=1127689 liq=67803 m5=107875 none_quant(all A volume/liquidity/price gates pass); catalyst=unverified(<10min X event not checked)
+2026-12-22T05:30:33-0500 SIGNAL B-shadow/B 比特币 8FYLuEmuRfuKjViR63qyJxAkwXK4DJJ9A9iTUbLm36m mc=45962 liq=81313 m5=257171 regime:B_paused_in_COLD;age_basis=pool
+2026-12-22T05:30:33-0500 SIGNAL B-shadow/B VAR FZzgfgH6XCtRgc5GcwKW3T3zHJEBBMjNHKaHgFetpump mc=30077 liq=31419 m5=19856 regime:B_paused_in_COLD;age_basis=pool
+2026-12-22T05:30:33-0500 RUN ok seen=103 new=4 closed=0 open=19 total=2855 calls={'gecko': 5, 'dex': 4, 'errors': 0, '429': 0} 13.4s
