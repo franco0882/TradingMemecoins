@@ -2651,3 +2651,8 @@
 2026-12-21T22:30:35-0500 SIGNAL FULL-PASS/A SOLC 9Dhqtqn6CbMobNBcEZVDD6MUNJjsxdx4RNrtKWAUSoLC mc=2196440 liq=120888 m5=56903 none_quant(all A volume/liquidity/price gates pass); catalyst=unverified(<10min X event not checked)
 2026-12-21T22:30:35-0500 RUN ok seen=124 new=2 closed=3 open=31 total=2847 calls={'gecko': 5, 'dex': 5, 'errors': 0, '429': 0} 14.6s
 2026-12-21T22:35:35-0500 RUN ok seen=120 new=0 closed=6 open=25 total=2847 calls={'gecko': 5, 'dex': 5, 'errors': 0, '429': 0} 14.6s
+2026-12-22T05:26:53-0500 SIGNAL R-band/R Animals Fxq3DKutdPtuqf1gbsMnjX4uAVEGr9NKNGGUcp7zKYua mc=112734 liq=151568 m5=64356 mcap_outside_R_range_300k-5M(below);event_unconfirmed(research must verify novel event+catalyst tree)
+2026-12-22T05:26:53-0500 SIGNAL B-shadow/B FOLIO 8aKo64i3AVjSYNQBHAxYX3dXCDpZt1gzKgU98RQYpump mc=29349 liq=30919 m5=18528 regime:B_paused_in_COLD;age_basis=pool
+2026-12-22T05:26:53-0500 SIGNAL R-band/R Cheesemas FBd45nfNeVd5nS2FAns6jrZRcKuCj1dgrCcTQx6Cpump mc=233185 liq=33395 m5=3032 mcap_outside_R_range_300k-5M(below);event_unconfirmed(research must verify novel event+catalyst tree)
+2026-12-22T05:26:53-0500 SIGNAL R-band/R RYOSHI DKTPwb7sq8nWsNzet8MwBbqW8sbgTmbr7WwEsJF3pump mc=243037 liq=34330 m5=1438 mcap_outside_R_range_300k-5M(below);event_unconfirmed(research must verify novel event+catalyst tree)
+2026-12-22T05:26:53-0500 RUN ok seen=111 new=4 closed=14 open=15 total=2851 calls={'gecko': 5, 'dex': 5, 'errors': 0, '429': 0} 14.6s
