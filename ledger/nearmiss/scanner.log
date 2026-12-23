@@ -2751,3 +2751,12 @@
 2026-12-22T22:00:35-0500 SIGNAL B-shadow/B TENEO A8FjgfwKrcHpQ35WG3BstKYSrFSwoVNubnyFVmMKpump mc=39927 liq=38983 m5=28238 regime:B_paused_in_COLD;age_basis=pool
 2026-12-22T22:00:35-0500 SIGNAL B-shadow/B SOLG GBrutL3SuQDybAhd8qgJjw3csKuYnkUh81hmENVcpump mc=73664 liq=17723 m5=12051 regime:B_paused_in_COLD;age_basis=pool
 2026-12-22T22:00:35-0500 RUN ok seen=115 new=4 closed=0 open=38 total=2928 calls={'gecko': 5, 'dex': 5, 'errors': 0, '429': 0} 14.6s
+2026-12-23T04:07:53-0500 SIGNAL R-band/R KIMCHI 7dcyUNeUxKscCbr7i5WmF76jaYN3KHwWW3yeUCpFFjbA mc=121748 liq=122266 m5=112012 mcap_outside_R_range_300k-5M(below);event_unconfirmed(research must verify novel event+catalyst tree)
+2026-12-23T04:07:53-0500 SIGNAL R-band/R TREEMAN AvdqCALq962PD1Er2ycTScNzyFjHYKQVqLrRmT6z6cSN mc=131740 liq=22652 m5=51384 mcap_outside_R_range_300k-5M(below);event_unconfirmed(research must verify novel event+catalyst tree)
+2026-12-23T04:07:53-0500 SIGNAL R-band/R BTCC 7U1x6vRB67XJvXefLygFpURJHQph3L1MDRttHaXpump mc=221689 liq=30431 m5=46923 mcap_outside_R_range_300k-5M(below);event_unconfirmed(research must verify novel event+catalyst tree)
+2026-12-23T04:07:53-0500 SIGNAL R-band/R DI 84eU2EZBkodVTSxB2Tz4fNhyqXXj7VCfYxA7pn8bpump mc=199904 liq=30190 m5=46224 mcap_outside_R_range_300k-5M(below);event_unconfirmed(research must verify novel event+catalyst tree)
+2026-12-23T04:07:53-0500 SIGNAL R-band/R ROBO 12cM3EE5NFfJie8kQvwAv1NokXq5PqW3HBccFPjKpump mc=155177 liq=41004 m5=5049 mcap_outside_R_range_300k-5M(below);event_unconfirmed(research must verify novel event+catalyst tree)
+2026-12-23T04:07:53-0500 SIGNAL R-band/R Monkey 56GLyLm9Aix4b55PxoYM6uhY51WPjUYLmjXkNPLepump mc=201776 liq=31724 m5=2328 mcap_outside_R_range_300k-5M(below);event_unconfirmed(research must verify novel event+catalyst tree)
+2026-12-23T04:07:53-0500 SIGNAL R-band/R ANT ANTBTZQ1EUuTxUs3tfeampxdqTWPHmwyJmcWj4xoAyNe mc=5755302 liq=3439946 m5=1585 mcap_outside_R_range_300k-5M(above);event_unconfirmed(research must verify novel event+catalyst tree)
+2026-12-23T04:07:53-0500 SIGNAL R-band/R CLANKER 3BcFMW1AbPnJeuuYw364BrPKs4bB9nwrwn7fwLMPZnhA mc=200276 liq=24287 m5=0 mcap_outside_R_range_300k-5M(below);event_unconfirmed(research must verify novel event+catalyst tree)
+2026-12-23T04:07:53-0500 RUN ok seen=135 new=8 closed=13 open=33 total=2936 calls={'gecko': 5, 'dex': 5, 'errors': 0, '429': 0} 14.6s
