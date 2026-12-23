@@ -2820,3 +2820,6 @@
 2026-12-23T16:40:35-0500 SIGNAL A-nearmiss/A MRBEAST FGDs6n2bUhsMibSsbCGv32WK7tK9VsDyu5WrXzbZpump mc=60171 liq=15227 m5=76600 liq<30k;catalyst=unverified
 2026-12-23T16:40:35-0500 SIGNAL R-band/R ELONIUS BEALaZLetsf2z2ug4vg3D11udy8ey8PPrRMP2taepump mc=254299 liq=53063 m5=6852 mcap_outside_R_range_300k-5M(below);event_unconfirmed(research must verify novel event+catalyst tree)
 2026-12-23T16:40:35-0500 RUN ok seen=114 new=5 closed=5 open=35 total=2984 calls={'gecko': 5, 'dex': 5, 'errors': 0, '429': 0} 14.6s
+2026-12-23T16:45:34-0500 SIGNAL FULL-PASS/A CASH HvnwzNqGPmUL81YvzgCZZmWuRNpBUQNCmJTxVkgEaonm mc=108639 liq=177858 m5=429553 none_quant(all A volume/liquidity/price gates pass); catalyst=unverified(<10min X event not checked)
+2026-12-23T16:45:34-0500 SIGNAL B-shadow/B CASH HvnwzNqGPmUL81YvzgCZZmWuRNpBUQNCmJTxVkgEaonm mc=108639 liq=177858 m5=429553 regime:B_paused_in_COLD;age_basis=pool
+2026-12-23T16:45:34-0500 RUN ok seen=118 new=2 closed=2 open=35 total=2986 calls={'gecko': 5, 'dex': 5, 'errors': 0, '429': 0} 14.6s
