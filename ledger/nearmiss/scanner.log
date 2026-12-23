@@ -2733,3 +2733,4 @@
 2026-12-22T21:43:31-0500 SIGNAL R-band/R Pilly 5b5prUum7FHfEhbsAkv2Y5SLxNu8xsg9p6PNhJ2kpump mc=235527 liq=50482 m5=4605 mcap_outside_R_range_300k-5M(below);event_unconfirmed(research must verify novel event+catalyst tree)
 2026-12-22T21:43:31-0500 SIGNAL R-band/R Sophisticat DnVQ1nZ26GNVJEdhfmRKEwFpoxZ1Q36QXzX3uDbo78gH mc=223744 liq=76578 m5=0 mcap_outside_R_range_300k-5M(below);event_unconfirmed(research must verify novel event+catalyst tree)
 2026-12-22T21:43:31-0500 RUN ok seen=116 new=5 closed=14 open=25 total=2914 calls={'gecko': 5, 'dex': 5, 'errors': 0, '429': 0} 14.6s
+2026-12-22T21:45:35-0500 RUN ok seen=114 new=0 closed=1 open=24 total=2914 calls={'gecko': 5, 'dex': 5, 'errors': 0, '429': 0} 14.6s
