@@ -16,22 +16,23 @@
    "realized": 0.0,
    "done_tps": [],
    "stop": 0.00654718828505,
-   "peak": 0.007702574453,
+   "peak": 0.008033239688152784,
    "low": 0.007702574453,
    "trailing": false,
    "gap": 0,
-   "n": 0,
+   "n": 1,
    "trade_id": "L0210",
    "mint": "KENJSUYLASHUMfHyy5o4Hp2FdNqZg1AsUPhfH2kYvEP",
    "symbol": "GRIFFAIN",
    "strategy": "A-FULLPASS-V4",
    "entry_liq": 1070675.0,
-   "pool": "CpsMssqi3P9VMvNqxrdWVbSBCwyUHbGgNcrw7MorBq3g"
+   "pool": "CpsMssqi3P9VMvNqxrdWVbSBCwyUHbGgNcrw7MorBq3g",
+   "rug_strikes": 0
   }
  ],
  "next_id": 211,
  "created_et": "2026-11-18T15:40:35-0500",
- "updated_et": "2026-12-23T11:40:35-0500",
+ "updated_et": "2026-12-23T11:45:35-0500",
  "open_count": 0,
  "open_ids": [],
  "bankroll_sol": 0.072679,
@@ -50,7 +51,7 @@
   "reentry_cooldown_h": 6
  },
  "watch_mode": "off",
- "last_run_t": 1798044035.5909357,
+ "last_run_t": 1798044335.613827,
  "f_realized_pnl_sol": -0.229904,
  "f_bankroll_sol": 0.770096,
  "f_start_bankroll": 1.0,
@@ -68,7 +69,7 @@
   "clone_minlen": 4
  },
  "bandit": {
-  "updated_et": "2026-12-23T11:40:35-0500",
+  "updated_et": "2026-12-23T11:45:35-0500",
   "method": "thompson_gaussian_clean_net_pct",
   "min_share": 0.15,
   "min_cap": 3,
@@ -137,7 +138,7 @@
   "open_ids": [
    "L0210"
   ],
-  "unrealized_pnl_sol": -0.000546,
+  "unrealized_pnl_sol": 0.000235,
   "deployed_sol": 0.01819,
   "closed_total": 76,
   "trades_total": 77,
