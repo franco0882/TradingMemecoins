@@ -2769,3 +2769,4 @@
 2026-12-23T04:15:35-0500 SIGNAL A-nearmiss/A ANT ANTBTZQ1EUuTxUs3tfeampxdqTWPHmwyJmcWj4xoAyNe mc=5781285 liq=3444374 m5=26978 vol5m<50k;catalyst=unverified
 2026-12-23T04:15:35-0500 RUN ok seen=128 new=3 closed=0 open=38 total=2942 calls={'gecko': 5, 'dex': 5, 'errors': 0, '429': 0} 14.7s
 2026-12-23T04:20:35-0500 RUN ok seen=127 new=0 closed=0 open=38 total=2942 calls={'gecko': 5, 'dex': 5, 'errors': 0, '429': 0} 14.7s
+2026-12-23T04:25:35-0500 RUN ok seen=128 new=0 closed=4 open=34 total=2942 calls={'gecko': 5, 'dex': 5, 'errors': 0, '429': 0} 14.6s
