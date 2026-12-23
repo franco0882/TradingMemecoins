@@ -2734,3 +2734,12 @@
 2026-12-22T21:43:31-0500 SIGNAL R-band/R Sophisticat DnVQ1nZ26GNVJEdhfmRKEwFpoxZ1Q36QXzX3uDbo78gH mc=223744 liq=76578 m5=0 mcap_outside_R_range_300k-5M(below);event_unconfirmed(research must verify novel event+catalyst tree)
 2026-12-22T21:43:31-0500 RUN ok seen=116 new=5 closed=14 open=25 total=2914 calls={'gecko': 5, 'dex': 5, 'errors': 0, '429': 0} 14.6s
 2026-12-22T21:45:35-0500 RUN ok seen=114 new=0 closed=1 open=24 total=2914 calls={'gecko': 5, 'dex': 5, 'errors': 0, '429': 0} 14.6s
+2026-12-22T21:50:35-0500 SIGNAL A-nearmiss/A KISHU cQeiCvTMwRGdmMsWR8ABaDFd5XEe3mDkFeg6LkNhq15 mc=98835 liq=17386 m5=94815 liq<30k;catalyst=unverified
+2026-12-22T21:50:35-0500 SIGNAL B-shadow/B KISHU cQeiCvTMwRGdmMsWR8ABaDFd5XEe3mDkFeg6LkNhq15 mc=98835 liq=17386 m5=94815 regime:B_paused_in_COLD;age_basis=pool
+2026-12-22T21:50:35-0500 SIGNAL A-nearmiss/A Grinch FmfvfVzs34gWQgCQ2w4qdP8ZBX9JvS3fPFJawJJJ6Ler mc=630858 liq=62655 m5=49854 vol5m<50k;catalyst=unverified
+2026-12-22T21:50:35-0500 SIGNAL A-nearmiss/A SYRUP R5cJa46bYHMYrX1uCapJoHths1Y5Pd1uDtxbYZSyrUp mc=251745 liq=34866 m5=38078 vol5m<50k;catalyst=unverified
+2026-12-22T21:50:35-0500 SIGNAL A-nearmiss/A CSM CbWTnFSXb3fqarvkhyxUoxNVieD86e4ekykBXABSpump mc=43932 liq=41802 m5=29179 vol5m<50k;catalyst=unverified
+2026-12-22T21:50:35-0500 SIGNAL B-shadow/B CSM CbWTnFSXb3fqarvkhyxUoxNVieD86e4ekykBXABSpump mc=43932 liq=41802 m5=29179 regime:B_paused_in_COLD;age_basis=pool
+2026-12-22T21:50:35-0500 SIGNAL A-nearmiss/A VAR 8mwuP6C23xcgYzW4XXaMwSq6hAdRN4xxYMiGcMgWpump mc=45893 liq=42929 m5=28930 vol5m<50k;catalyst=unverified
+2026-12-22T21:50:35-0500 SIGNAL B-shadow/B VAR 8mwuP6C23xcgYzW4XXaMwSq6hAdRN4xxYMiGcMgWpump mc=45893 liq=42929 m5=28930 regime:B_paused_in_COLD;age_basis=pool
+2026-12-22T21:50:35-0500 RUN ok seen=113 new=8 closed=0 open=32 total=2922 calls={'gecko': 5, 'dex': 5, 'errors': 0, '429': 0} 14.7s
