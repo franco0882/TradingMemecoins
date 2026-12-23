@@ -2782,3 +2782,5 @@
 2026-12-23T11:30:44-0500 SIGNAL R-band/R Grinch FmfvfVzs34gWQgCQ2w4qdP8ZBX9JvS3fPFJawJJJ6Ler mc=192682 liq=35490 m5=1912 mcap_outside_R_range_300k-5M(below);event_unconfirmed(research must verify novel event+catalyst tree)
 2026-12-23T11:30:44-0500 SIGNAL R-band/R SOLQ y1c7sgyTzCPcUzug47gkyKEQegHwBsnL5JRV4u8pump mc=140832 liq=22855 m5=1338 mcap_outside_R_range_300k-5M(below);event_unconfirmed(research must verify novel event+catalyst tree)
 2026-12-23T11:30:44-0500 RUN ok seen=117 new=11 closed=14 open=31 total=2953 calls={'gecko': 5, 'dex': 5, 'errors': 0, '429': 0} 14.7s
+2026-12-23T11:35:35-0500 SIGNAL A-nearmiss/A ANT ANTBTZQ1EUuTxUs3tfeampxdqTWPHmwyJmcWj4xoAyNe mc=6247938 liq=3468294 m5=26429 vol5m<50k;catalyst=unverified
+2026-12-23T11:35:35-0500 RUN ok seen=115 new=1 closed=0 open=32 total=2954 calls={'gecko': 5, 'dex': 5, 'errors': 0, '429': 0} 14.7s
