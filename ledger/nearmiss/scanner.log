@@ -2804,3 +2804,7 @@
 2026-12-23T16:28:03-0500 SIGNAL R-band/R Pnut 2qEHjDLDLbuBgRYvsxhc5D6uDWAivNFZGan56P1tpump mc=5259978 liq=841842 m5=1947 mcap_outside_R_range_300k-5M(above);event_unconfirmed(research must verify novel event+catalyst tree)
 2026-12-23T16:28:03-0500 SIGNAL R-band/R CLAUDIA 2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM mc=8502258 liq=454692 m5=402 mcap_outside_R_range_300k-5M(above);event_unconfirmed(research must verify novel event+catalyst tree)
 2026-12-23T16:28:03-0500 RUN ok seen=121 new=9 closed=18 open=29 total=2971 calls={'gecko': 5, 'dex': 5, 'errors': 0, '429': 0} 14.7s
+2026-12-23T16:30:35-0500 SIGNAL FULL-PASS/A Elephantidae E9tNYh1TNPiuParN4h56T38LAkdE5xSxiAaDQYmkpump mc=232379 liq=34227 m5=87590 none_quant(all A volume/liquidity/price gates pass); catalyst=unverified(<10min X event not checked)
+2026-12-23T16:30:35-0500 SIGNAL R-band/R GPRO GPRR2u6NS5yBQHWGauoJ9HXgjrTH8dDsrBfTV5zAYvDH mc=104551 liq=68312 m5=41544 mcap_outside_R_range_300k-5M(below);event_unconfirmed(research must verify novel event+catalyst tree)
+2026-12-23T16:30:35-0500 SIGNAL B-shadow/B Ladder 4MXBHE2wsq96Yb8AWfTALkBnj61SrU69dKJQFNm5pump mc=72353 liq=17206 m5=10377 regime:B_paused_in_COLD;age_basis=pool
+2026-12-23T16:30:35-0500 RUN ok seen=115 new=3 closed=0 open=32 total=2974 calls={'gecko': 5, 'dex': 5, 'errors': 0, '429': 0} 14.8s
