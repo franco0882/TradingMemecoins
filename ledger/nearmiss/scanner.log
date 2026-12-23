@@ -2764,3 +2764,7 @@
 2026-12-23T04:10:35-0500 SIGNAL B-shadow/B KIMCHI 7dcyUNeUxKscCbr7i5WmF76jaYN3KHwWW3yeUCpFFjbA mc=124630 liq=124593 m5=268446 regime:B_paused_in_COLD;age_basis=pool
 2026-12-23T04:10:35-0500 SIGNAL A-nearmiss/A CSM CbWTnFSXb3fqarvkhyxUoxNVieD86e4ekykBXABSpump mc=76662 liq=63372 m5=41209 vol5m<50k;catalyst=unverified
 2026-12-23T04:10:35-0500 RUN ok seen=130 new=3 closed=1 open=35 total=2939 calls={'gecko': 5, 'dex': 5, 'errors': 0, '429': 0} 14.6s
+2026-12-23T04:15:35-0500 SIGNAL A-nearmiss/A TENEO A8FjgfwKrcHpQ35WG3BstKYSrFSwoVNubnyFVmMKpump mc=72900 liq=60345 m5=41990 vol5m<50k;catalyst=unverified
+2026-12-23T04:15:35-0500 SIGNAL A-nearmiss/A FOLIO 9ffa3cxcaEd7VFfY65FeBSr4U7WCqAy73eNKUJ1Hpump mc=57767 liq=50720 m5=35941 vol5m<50k;catalyst=unverified
+2026-12-23T04:15:35-0500 SIGNAL A-nearmiss/A ANT ANTBTZQ1EUuTxUs3tfeampxdqTWPHmwyJmcWj4xoAyNe mc=5781285 liq=3444374 m5=26978 vol5m<50k;catalyst=unverified
+2026-12-23T04:15:35-0500 RUN ok seen=128 new=3 closed=0 open=38 total=2942 calls={'gecko': 5, 'dex': 5, 'errors': 0, '429': 0} 14.7s
