@@ -2875,3 +2875,11 @@
 2026-12-24T10:09:38-0500 SIGNAL R-band/R Assthropic 6EEd5FL8Ajhia88cSdcUqWLQzKPCMdubV9c8kDNepump mc=176562 liq=27897 m5=2002 mcap_outside_R_range_300k-5M(below);event_unconfirmed(research must verify novel event+catalyst tree)
 2026-12-24T10:09:38-0500 RUN ok seen=127 new=1 closed=16 open=23 total=3027 calls={'gecko': 5, 'dex': 5, 'errors': 0, '429': 0} 14.6s
 2026-12-24T10:10:59-0500 RUN ok seen=119 new=0 closed=0 open=23 total=3027 calls={'gecko': 7, 'dex': 5, 'errors': 0, '429': 2} 38.7s
+2026-12-24T10:15:34-0500 SIGNAL FULL-PASS/A BIT 14Bea5V4uKhKC88yqLs7RUneJHyhG4Jry6exDFCbPHfo mc=64259 liq=107318 m5=625170 none_quant(all A volume/liquidity/price gates pass); catalyst=unverified(<10min X event not checked)
+2026-12-24T10:15:34-0500 SIGNAL FULL-PASS/A USQR BRpkvjGxGx2xNLPru6Ju5x5KAWDyLsqr4X9A8VpRGHrw mc=76438 liq=124459 m5=600982 none_quant(all A volume/liquidity/price gates pass); catalyst=unverified(<10min X event not checked)
+2026-12-24T10:15:34-0500 SIGNAL FULL-PASS/A Wifmas 4eizd4reZ867PqZgaAkK23z7kPT5yAwgJQ6DTPswfowL mc=552190 liq=166156 m5=277417 none_quant(all A volume/liquidity/price gates pass); catalyst=unverified(<10min X event not checked)
+2026-12-24T10:15:34-0500 SIGNAL FULL-PASS/A QSOLC ToMBSVhfkq7xnkJRN4TfvHPBziq45AXizTwjxBcpump mc=1190223 liq=104204 m5=52903 none_quant(all A volume/liquidity/price gates pass); catalyst=unverified(<10min X event not checked)
+2026-12-24T10:15:34-0500 SIGNAL B-shadow/B BIT 14Bea5V4uKhKC88yqLs7RUneJHyhG4Jry6exDFCbPHfo mc=64259 liq=107318 m5=625170 regime:B_paused_in_COLD;age_basis=pool
+2026-12-24T10:15:34-0500 SIGNAL B-shadow/B USQR BRpkvjGxGx2xNLPru6Ju5x5KAWDyLsqr4X9A8VpRGHrw mc=76438 liq=124459 m5=600982 regime:B_paused_in_COLD;age_basis=pool
+2026-12-24T10:15:34-0500 SIGNAL R-band/R YANG Hi8CLK1c46rVVK9L3tEcTutxfJ6jPXzWezzS3QL8h6WY mc=111239 liq=193304 m5=403289 mcap_outside_R_range_300k-5M(below);event_unconfirmed(research must verify novel event+catalyst tree)
+2026-12-24T10:15:35-0500 RUN ok seen=116 new=7 closed=1 open=29 total=3034 calls={'gecko': 5, 'dex': 5, 'errors': 0, '429': 0} 14.6s
