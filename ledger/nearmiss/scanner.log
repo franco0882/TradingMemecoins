@@ -2909,3 +2909,4 @@
 2026-12-24T15:45:35-0500 SIGNAL R-band/R ZECT 6dU9sXRUWaVigbe6yrrTUtv8ic8a7Rpkk7zqCy5zxGt mc=160193 liq=29351 m5=41517 mcap_outside_R_range_300k-5M(below);event_unconfirmed(research must verify novel event+catalyst tree)
 2026-12-24T15:45:35-0500 RUN ok seen=118 new=1 closed=0 open=35 total=3054 calls={'gecko': 5, 'dex': 5, 'errors': 0, '429': 0} 14.7s
 2026-12-24T15:50:35-0500 RUN ok seen=120 new=0 closed=2 open=33 total=3054 calls={'gecko': 5, 'dex': 5, 'errors': 0, '429': 0} 14.8s
+2026-12-24T15:55:35-0500 RUN ok seen=122 new=0 closed=4 open=29 total=3054 calls={'gecko': 5, 'dex': 5, 'errors': 0, '429': 0} 14.8s
