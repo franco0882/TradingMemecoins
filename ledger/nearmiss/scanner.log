@@ -2886,3 +2886,4 @@
 2026-12-24T10:20:35-0500 SIGNAL FULL-PASS/A SPCX SPCXxcqXj6e5dJDVNovHN8744zkbhM2bYudU45BimGb mc=16484353 liq=2193341 m5=50293 none_quant(all A volume/liquidity/price gates pass); catalyst=unverified(<10min X event not checked)
 2026-12-24T10:20:35-0500 SIGNAL R-band/R ZECT 699K4kfFvvbn3yFgEt8UgXLBRrvqT2udut1JLCcKpump mc=155069 liq=35218 m5=5644 mcap_outside_R_range_300k-5M(below);event_unconfirmed(research must verify novel event+catalyst tree)
 2026-12-24T10:20:35-0500 RUN ok seen=119 new=2 closed=0 open=31 total=3036 calls={'gecko': 5, 'dex': 5, 'errors': 0, '429': 0} 14.6s
+2026-12-24T10:25:35-0500 RUN ok seen=116 new=0 closed=1 open=30 total=3036 calls={'gecko': 5, 'dex': 5, 'errors': 0, '429': 0} 14.6s
