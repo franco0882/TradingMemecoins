@@ -2854,3 +2854,6 @@
 2026-12-24T02:52:10-0500 RUN ok seen=128 new=8 closed=16 open=29 total=3010 calls={'gecko': 5, 'dex': 5, 'errors': 0, '429': 0} 14.6s
 2026-12-24T02:55:35-0500 SIGNAL R-band/R Christmas GCpYYR6AbyUUYMofxr49CuPEvb2UgvYPSjWL8sWripSF mc=101206 liq=136836 m5=199301 mcap_outside_R_range_300k-5M(below);event_unconfirmed(research must verify novel event+catalyst tree)
 2026-12-24T02:55:35-0500 RUN ok seen=125 new=1 closed=2 open=28 total=3011 calls={'gecko': 5, 'dex': 5, 'errors': 0, '429': 0} 14.6s
+2026-12-24T03:00:35-0500 SIGNAL A-nearmiss/A KEKIUS 2uW9KHyon84bmpiWttDHA9FT6Ykzmsh8V5JPALpSpump mc=90506 liq=18838 m5=25874 vol5m<50k;liq<30k;catalyst=unverified
+2026-12-24T03:00:35-0500 SIGNAL B-shadow/B KEKIUS 2uW9KHyon84bmpiWttDHA9FT6Ykzmsh8V5JPALpSpump mc=90506 liq=18838 m5=25874 regime:B_paused_in_COLD;age_basis=pool
+2026-12-24T03:00:35-0500 RUN ok seen=124 new=2 closed=1 open=29 total=3013 calls={'gecko': 5, 'dex': 5, 'errors': 0, '429': 0} 14.6s
