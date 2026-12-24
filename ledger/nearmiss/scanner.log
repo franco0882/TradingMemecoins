@@ -2896,3 +2896,13 @@
 2026-12-24T15:37:06-0500 SIGNAL R-band/R RUDOLPH HVXePzwPAz24N8WmhrisQa2L4SrCh1BAF6m3YEUWpump mc=116343 liq=22142 m5=1289 mcap_outside_R_range_300k-5M(below);event_unconfirmed(research must verify novel event+catalyst tree)
 2026-12-24T15:37:06-0500 SIGNAL R-band/R Ultron rvDRpebKGa5VaE6HLDAoMWkW7nyWKp5fL2ip5Hs3g13 mc=244575 liq=33538 m5=956 mcap_outside_R_range_300k-5M(below);event_unconfirmed(research must verify novel event+catalyst tree)
 2026-12-24T15:37:06-0500 RUN ok seen=119 new=8 closed=13 open=25 total=3044 calls={'gecko': 5, 'dex': 5, 'errors': 0, '429': 0} 14.8s
+2026-12-24T15:40:35-0500 SIGNAL FULL-PASS/A USFF 7ZgW77wgXpmoTMD2eovyQnVwwDP7jDQJMgH8uambSFuz mc=104516 liq=172131 m5=425255 none_quant(all A volume/liquidity/price gates pass); catalyst=unverified(<10min X event not checked)
+2026-12-24T15:40:35-0500 SIGNAL FULL-PASS/A GPRO D82AkNREQ8eYNbwZrQJGgeDkmmqaC8XDPkB8w1akKREX mc=385789 liq=147726 m5=271971 none_quant(all A volume/liquidity/price gates pass); catalyst=unverified(<10min X event not checked)
+2026-12-24T15:40:35-0500 SIGNAL FULL-PASS/A APEWIRE HjEnpnRRdqXcuTSPrSJA6WRbz6J36i2e5aSBWCK87UvN mc=254862 liq=85054 m5=238840 none_quant(all A volume/liquidity/price gates pass); catalyst=unverified(<10min X event not checked)
+2026-12-24T15:40:35-0500 SIGNAL FULL-PASS/A APEWIRE 6fdvXJr2sUYmyyiLE4CZFv4Pp5Vq7vyaBWnm5iHU7hCB mc=236294 liq=84242 m5=236694 none_quant(all A volume/liquidity/price gates pass); catalyst=unverified(<10min X event not checked)
+2026-12-24T15:40:35-0500 SIGNAL B-shadow/B USFF 7ZgW77wgXpmoTMD2eovyQnVwwDP7jDQJMgH8uambSFuz mc=104516 liq=172131 m5=425255 regime:B_paused_in_COLD;age_basis=pool
+2026-12-24T15:40:35-0500 SIGNAL R-band/R APEWIRE 4ekkPPryvpXnv4NXg51tuLzWNp8DruWVuPUiBBJLpump mc=282482 liq=58228 m5=103765 mcap_outside_R_range_300k-5M(below);event_unconfirmed(research must verify novel event+catalyst tree)
+2026-12-24T15:40:35-0500 SIGNAL A-nearmiss/A FOLIO 9bGr55DDdAfE6SdUNQqsmoiLwNUiqw1Khv3dTC1Gpump mc=50265 liq=46865 m5=32884 vol5m<50k;catalyst=unverified
+2026-12-24T15:40:35-0500 SIGNAL A-nearmiss/A XPAY GfoPowRkBdzX6BvW6KKyJy3fdYcZGv5EuWNihr3Epump mc=45657 liq=43964 m5=30054 vol5m<50k;catalyst=unverified
+2026-12-24T15:40:35-0500 SIGNAL B-shadow/B XPAY GfoPowRkBdzX6BvW6KKyJy3fdYcZGv5EuWNihr3Epump mc=45657 liq=43964 m5=30054 regime:B_paused_in_COLD;age_basis=pool
+2026-12-24T15:40:35-0500 RUN ok seen=115 new=9 closed=0 open=34 total=3053 calls={'gecko': 5, 'dex': 5, 'errors': 0, '429': 0} 14.7s
