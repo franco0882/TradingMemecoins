@@ -2852,3 +2852,5 @@
 2026-12-24T02:52:10-0500 SIGNAL R-band/R LEAR 6dC6bNpqqxgsdNPofHme2cCdfAsyu2P95x3pdHtApump mc=194776 liq=39412 m5=1960 mcap_outside_R_range_300k-5M(below);event_unconfirmed(research must verify novel event+catalyst tree)
 2026-12-24T02:52:10-0500 SIGNAL R-band/R QBTC FNgFwfkiJ53UNgoMrQWvPnKP3cjHUbpuKVDCh7V1pump mc=149798 liq=39254 m5=892 mcap_outside_R_range_300k-5M(below);event_unconfirmed(research must verify novel event+catalyst tree)
 2026-12-24T02:52:10-0500 RUN ok seen=128 new=8 closed=16 open=29 total=3010 calls={'gecko': 5, 'dex': 5, 'errors': 0, '429': 0} 14.6s
+2026-12-24T02:55:35-0500 SIGNAL R-band/R Christmas GCpYYR6AbyUUYMofxr49CuPEvb2UgvYPSjWL8sWripSF mc=101206 liq=136836 m5=199301 mcap_outside_R_range_300k-5M(below);event_unconfirmed(research must verify novel event+catalyst tree)
+2026-12-24T02:55:35-0500 RUN ok seen=125 new=1 closed=2 open=28 total=3011 calls={'gecko': 5, 'dex': 5, 'errors': 0, '429': 0} 14.6s
