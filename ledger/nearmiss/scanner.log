@@ -2976,3 +2976,6 @@
 2026-12-25T09:40:34-0500 SIGNAL A-nearmiss/A EMINEM CAxnLgZCUPaSHFUQ6zqKSDHYzyed9uyoCoe7gBt6kMF mc=190103 liq=28196 m5=114276 liq<30k;catalyst=unverified
 2026-12-25T09:40:34-0500 SIGNAL B-shadow/B JELLYPAY DtpLvE2sGD3EVpv6kuTSwDsny3oFRkKf95XF22G6pv53 mc=27510 liq=30728 m5=37768 regime:B_paused_in_COLD;age_basis=pool
 2026-12-25T09:40:34-0500 RUN ok seen=99 new=4 closed=0 open=36 total=3107 calls={'gecko': 5, 'dex': 4, 'errors': 0, '429': 0} 13.4s
+2026-12-25T09:45:34-0500 SIGNAL R-band/R riffborn CPsXKTUgHWwLj7WoY8CmckdaaLQZywSfDbSssK4sBmFf mc=100733 liq=24550 m5=27499 mcap_outside_R_range_300k-5M(below);event_unconfirmed(research must verify novel event+catalyst tree)
+2026-12-25T09:45:34-0500 SIGNAL R-band/R DSI 3Uc8RDJb3nyeVAqXTJyGpW6DpDUomce6TdkMvXuvpump mc=227519 liq=53655 m5=7494 mcap_outside_R_range_300k-5M(below);event_unconfirmed(research must verify novel event+catalyst tree)
+2026-12-25T09:45:34-0500 RUN ok seen=100 new=2 closed=2 open=36 total=3109 calls={'gecko': 5, 'dex': 4, 'errors': 0, '429': 0} 13.5s
