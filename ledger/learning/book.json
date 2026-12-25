@@ -16,17 +16,18 @@
    "realized": 0.0,
    "done_tps": [],
    "stop": 0.00790969160645,
-   "peak": 0.009305519537,
+   "peak": 0.010977177063244938,
    "low": 0.009305519537,
    "trailing": false,
    "gap": 0,
-   "n": 0,
+   "n": 1,
    "trade_id": "L0213",
    "mint": "rbCxVXkYJGTCzmt3YTusQTCy63UmnTHoboXM9eGpump",
    "symbol": "MEOWCIA",
    "strategy": "A-FULLPASS-V4",
    "entry_liq": 205333.0,
-   "pool": "2Zi5WRnFBVJUiKTmZ8WqNoBmdLySrY4X7USmEkTrfqqM"
+   "pool": "2Zi5WRnFBVJUiKTmZ8WqNoBmdLySrY4X7USmEkTrfqqM",
+   "rug_strikes": 0
   },
   {
    "row_id": "L0214",
@@ -40,22 +41,23 @@
    "realized": 0.0,
    "done_tps": [],
    "stop": 4.89789268565e-05,
-   "peak": 5.762226689e-05,
+   "peak": 7.425881163185301e-05,
    "low": 5.762226689e-05,
    "trailing": false,
    "gap": 0,
-   "n": 0,
+   "n": 1,
    "trade_id": "L0214",
    "mint": "CPsXKTUgHWwLj7WoY8CmckdaaLQZywSfDbSssK4sBmFf",
    "symbol": "riffborn",
    "strategy": "A-NEARMISS-V4",
    "entry_liq": 17942.0,
-   "pool": "8EmiaV2NyXWPRnpAuH7wJcvJzsxMDBgjHNfRtkedKB8u"
+   "pool": "8EmiaV2NyXWPRnpAuH7wJcvJzsxMDBgjHNfRtkedKB8u",
+   "rug_strikes": 0
   }
  ],
  "next_id": 215,
  "created_et": "2026-11-18T15:40:35-0500",
- "updated_et": "2026-12-25T09:31:52-0500",
+ "updated_et": "2026-12-25T09:35:34-0500",
  "open_count": 0,
  "open_ids": [],
  "bankroll_sol": 0.072679,
@@ -74,7 +76,7 @@
   "reentry_cooldown_h": 6
  },
  "watch_mode": "off",
- "last_run_t": 1798209112.7127335,
+ "last_run_t": 1798209334.6697676,
  "f_realized_pnl_sol": -0.229904,
  "f_bankroll_sol": 0.770096,
  "f_start_bankroll": 1.0,
@@ -92,7 +94,7 @@
   "clone_minlen": 4
  },
  "bandit": {
-  "updated_et": "2026-12-25T09:31:52-0500",
+  "updated_et": "2026-12-25T09:35:34-0500",
   "method": "thompson_gaussian_clean_net_pct",
   "min_share": 0.15,
   "min_cap": 3,
@@ -162,7 +164,7 @@
    "L0213",
    "L0214"
   ],
-  "unrealized_pnl_sol": -0.001086,
+  "unrealized_pnl_sol": 0.007385,
   "deployed_sol": 0.036176,
   "closed_total": 79,
   "trades_total": 81,

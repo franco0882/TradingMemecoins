@@ -1,5 +1,5 @@
 {
- "updated_et": "2026-12-25T09:31:52-0500",
+ "updated_et": "2026-12-25T09:35:34-0500",
  "positions": [
   {
    "row_id": "NM1795028435-ERiM8N-R",
@@ -231,24 +231,10 @@
    "realized": 0.0,
    "tp_done": [],
    "stop_px": 0.007444415629465286,
-   "peak": 0.009305519536831607,
+   "peak": 0.010977177063244938,
    "low": 0.009305519536831607,
    "trailing": false,
-   "reached_10": false
-  },
-  {
-   "row_id": "NM1798209112-9DPnZX-R",
-   "lane": "R",
-   "entry": 0.00021326764720798553,
-   "t0": 1798209112.7127335,
-   "rem": 1.0,
-   "realized": 0.0,
-   "tp_done": [],
-   "stop_px": 0.00012796058832479132,
-   "peak": 0.00021326764720798553,
-   "low": 0.00021326764720798553,
-   "trailing": false,
-   "reached_10": false
+   "reached_10": true
   },
   {
    "row_id": "NM1798209112-rbCxVX-R",
@@ -259,24 +245,26 @@
    "realized": 0.0,
    "tp_done": [],
    "stop_px": 0.005583311722098964,
-   "peak": 0.009305519536831607,
+   "peak": 0.010977177063244938,
    "low": 0.009305519536831607,
    "trailing": false,
-   "reached_10": false
+   "reached_10": true
   },
   {
    "row_id": "NM1798209112-CAxnLg-R",
    "lane": "R",
    "entry": 0.00012862422600719116,
    "t0": 1798209112.7127335,
-   "rem": 1.0,
-   "realized": 0.0,
-   "tp_done": [],
+   "rem": 0.8,
+   "realized": 0.30000000000000004,
+   "tp_done": [
+    0
+   ],
    "stop_px": 7.717453560431469e-05,
-   "peak": 0.00012862422600719116,
+   "peak": 0.00022062679734261316,
    "low": 0.00012862422600719116,
    "trailing": false,
-   "reached_10": false
+   "reached_10": true
   },
   {
    "row_id": "NM1798209112-CPsXKT-A",
@@ -287,10 +275,10 @@
    "realized": 0.0,
    "tp_done": [],
    "stop_px": 4.6097813511435695e-05,
-   "peak": 5.762226688929462e-05,
+   "peak": 7.425881163185301e-05,
    "low": 5.762226688929462e-05,
    "trailing": false,
-   "reached_10": false
+   "reached_10": true
   },
   {
    "row_id": "NM1798209112-CPsXKT-B",
@@ -301,10 +289,10 @@
    "realized": 0.0,
    "tp_done": [],
    "stop_px": 4.033558682250623e-05,
-   "peak": 5.762226688929462e-05,
+   "peak": 7.425881163185301e-05,
    "low": 5.762226688929462e-05,
    "trailing": false,
-   "reached_10": false
+   "reached_10": true
   },
   {
    "row_id": "NM1798209112-7H12Pe-A",
@@ -316,7 +304,7 @@
    "tp_done": [],
    "stop_px": 3.9893624783703424e-05,
    "peak": 4.986703097962928e-05,
-   "low": 4.986703097962928e-05,
+   "low": 4.8657719668416066e-05,
    "trailing": false,
    "reached_10": false
   },
@@ -330,7 +318,7 @@
    "tp_done": [],
    "stop_px": 3.490692168574049e-05,
    "peak": 4.986703097962928e-05,
-   "low": 4.986703097962928e-05,
+   "low": 4.8657719668416066e-05,
    "trailing": false,
    "reached_10": false
   },
@@ -344,7 +332,7 @@
    "tp_done": [],
    "stop_px": 5.412399999999999e-05,
    "peak": 7.732e-05,
-   "low": 7.732e-05,
+   "low": 6.242248569861027e-05,
    "trailing": false,
    "reached_10": false
   },
@@ -357,7 +345,7 @@
    "realized": 0.0,
    "tp_done": [],
    "stop_px": 0.004954989817021081,
-   "peak": 0.008258316361701802,
+   "peak": 0.008874619462411268,
    "low": 0.008258316361701802,
    "trailing": false,
    "reached_10": false
@@ -372,7 +360,7 @@
    "tp_done": [],
    "stop_px": 6.801227377907536e-05,
    "peak": 0.00011335378963179227,
-   "low": 0.00011335378963179227,
+   "low": 0.00010826448414922221,
    "trailing": false,
    "reached_10": false
   },
@@ -385,8 +373,92 @@
    "realized": 0.0,
    "tp_done": [],
    "stop_px": 0.0001580411526694112,
-   "peak": 0.0002634019211156853,
+   "peak": 0.0002696481813563152,
    "low": 0.0002634019211156853,
+   "trailing": false,
+   "reached_10": false
+  },
+  {
+   "row_id": "NM1798209334-3LvHJB-A",
+   "lane": "A",
+   "entry": 6.530417035182252e-05,
+   "t0": 1798209334.6697676,
+   "rem": 1.0,
+   "realized": 0.0,
+   "tp_done": [],
+   "stop_px": 5.224333628145802e-05,
+   "peak": 6.530417035182252e-05,
+   "low": 6.530417035182252e-05,
+   "trailing": false,
+   "reached_10": false
+  },
+  {
+   "row_id": "NM1798209334-7nbFtS-A",
+   "lane": "A",
+   "entry": 9.323617977851748e-05,
+   "t0": 1798209334.6697676,
+   "rem": 1.0,
+   "realized": 0.0,
+   "tp_done": [],
+   "stop_px": 7.4588943822814e-05,
+   "peak": 9.323617977851748e-05,
+   "low": 9.323617977851748e-05,
+   "trailing": false,
+   "reached_10": false
+  },
+  {
+   "row_id": "NM1798209334-3LvHJB-B",
+   "lane": "B",
+   "entry": 6.530417035182252e-05,
+   "t0": 1798209334.6697676,
+   "rem": 1.0,
+   "realized": 0.0,
+   "tp_done": [],
+   "stop_px": 4.571291924627576e-05,
+   "peak": 6.530417035182252e-05,
+   "low": 6.530417035182252e-05,
+   "trailing": false,
+   "reached_10": false
+  },
+  {
+   "row_id": "NM1798209334-7nbFtS-B",
+   "lane": "B",
+   "entry": 9.323617977851748e-05,
+   "t0": 1798209334.6697676,
+   "rem": 1.0,
+   "realized": 0.0,
+   "tp_done": [],
+   "stop_px": 6.526532584496224e-05,
+   "peak": 9.323617977851748e-05,
+   "low": 9.323617977851748e-05,
+   "trailing": false,
+   "reached_10": false
+  },
+  {
+   "row_id": "NM1798209334-FTd7eG-A",
+   "lane": "A",
+   "entry": 6.242248569861027e-05,
+   "t0": 1798209334.6697676,
+   "rem": 1.0,
+   "realized": 0.0,
+   "tp_done": [],
+   "stop_px": 4.993798855888822e-05,
+   "peak": 6.242248569861027e-05,
+   "low": 6.242248569861027e-05,
+   "trailing": false,
+   "reached_10": false
+  },
+  {
+   "row_id": "NM1798209334-EFVFJz-B",
+   "lane": "B",
+   "entry": 6.063e-05,
+   "t0": 1798209334.6697676,
+   "rem": 1.0,
+   "realized": 0.0,
+   "tp_done": [],
+   "stop_px": 4.2440999999999996e-05,
+   "peak": 6.063e-05,
+   "low": 6.063e-05,
    "trailing": false,
    "reached_10": false
   }
