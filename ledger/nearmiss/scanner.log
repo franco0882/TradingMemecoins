@@ -3007,3 +3007,5 @@
 2026-12-25T15:15:35-0500 SIGNAL B-shadow/B CLAWDE DYLPia8HgFcBicFyN28SUjvhrGnrxNkx3XUYKJ9JB8vU mc=92081 liq=45125 m5=13853 regime:B_paused_in_COLD;age_basis=pool
 2026-12-25T15:15:35-0500 SIGNAL B-shadow/B wobbles 49wR7hXJhdJQ5Ji6S6gvQFBkNE7wS6EZL87pz2YSpump mc=108258 liq=21262 m5=12522 regime:B_paused_in_COLD;age_basis=pool
 2026-12-25T15:15:35-0500 RUN ok seen=103 new=4 closed=1 open=33 total=3132 calls={'gecko': 5, 'dex': 5, 'errors': 0, '429': 0} 14.7s
+2026-12-25T15:20:35-0500 SIGNAL R-band/R CLAWDE DYLPia8HgFcBicFyN28SUjvhrGnrxNkx3XUYKJ9JB8vU mc=105860 liq=48266 m5=12010 mcap_outside_R_range_300k-5M(below);event_unconfirmed(research must verify novel event+catalyst tree)
+2026-12-25T15:20:35-0500 RUN ok seen=105 new=1 closed=3 open=31 total=3133 calls={'gecko': 5, 'dex': 5, 'errors': 0, '429': 0} 14.6s
