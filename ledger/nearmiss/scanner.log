@@ -2995,3 +2995,8 @@
 2026-12-25T15:03:20-0500 SIGNAL R-band/R JELLYTRADE 2u2kQ7yaUGLnB7TFC2CikpgdLXYCGFTcSfVTxCaCgRTX mc=143028 liq=27286 m5=0 mcap_outside_R_range_300k-5M(below);event_unconfirmed(research must verify novel event+catalyst tree)
 2026-12-25T15:03:20-0500 SIGNAL R-band/R FRED BZxzTEknd9F9pCTsZmhQ41F6vCzi5aQJnFzAMvhtEkr2 mc=107045 liq=23874 m5=0 mcap_outside_R_range_300k-5M(below);event_unconfirmed(research must verify novel event+catalyst tree)
 2026-12-25T15:03:20-0500 RUN ok seen=113 new=11 closed=20 open=29 total=3123 calls={'gecko': 5, 'dex': 5, 'errors': 0, '429': 0} 14.7s
+2026-12-25T15:05:35-0500 SIGNAL FULL-PASS/A CATCASH BkXDYFrSwiDCx6d3UQHJYvz16r4WYoFrKsAeyw192vtV mc=136280 liq=222652 m5=82444 none_quant(all A volume/liquidity/price gates pass); catalyst=unverified(<10min X event not checked)
+2026-12-25T15:05:35-0500 SIGNAL B-shadow/B GOAT 3Q936bguY615nQLvVKZH4xsTyxJTzCVTkW6V6aq5pump mc=73727 liq=56683 m5=128412 regime:B_paused_in_COLD;age_basis=pool
+2026-12-25T15:05:35-0500 SIGNAL B-shadow/B STARKT AUbALvvRHsxNBTWdhzjj7JTCRFNzzdjk6yAuYJSBpump mc=104263 liq=22429 m5=61410 regime:B_paused_in_COLD;age_basis=pool
+2026-12-25T15:05:35-0500 SIGNAL A-nearmiss/A FOLIO 8V8A4SVUVvbsC4svEMoMaGS6hNN6KWzBzLsZB4icpump mc=52332 liq=47637 m5=29938 vol5m<50k;catalyst=unverified
+2026-12-25T15:05:35-0500 RUN ok seen=105 new=4 closed=1 open=32 total=3127 calls={'gecko': 5, 'dex': 5, 'errors': 0, '429': 0} 14.7s
