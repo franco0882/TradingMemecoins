@@ -2971,3 +2971,8 @@
 2026-12-25T09:35:34-0500 SIGNAL A-nearmiss/A JELLYPAY FTd7eGndbcfKzSdqMZNjmv7waeoLQHr7evQm7LXMpump mc=59970 liq=16038 m5=30381 vol5m<50k;liq<30k;catalyst=unverified
 2026-12-25T09:35:34-0500 SIGNAL B-shadow/B REPL EFVFJzM2WsjzXim2gQmXsmS6T7H8tu8uA3LdeRCSREPL mc=58812 liq=16363 m5=20718 regime:B_paused_in_COLD;age_basis=pool
 2026-12-25T09:35:34-0500 RUN ok seen=100 new=6 closed=1 open=32 total=3103 calls={'gecko': 5, 'dex': 4, 'errors': 0, '429': 0} 13.7s
+2026-12-25T09:40:34-0500 SIGNAL FULL-PASS/A Christmas 4yYr7TK3s9MZXNBUWARbzemLPysLqCGj99CkCxBzsVEh mc=91231 liq=126790 m5=581165 none_quant(all A volume/liquidity/price gates pass); catalyst=unverified(<10min X event not checked)
+2026-12-25T09:40:34-0500 SIGNAL B-shadow/B Christmas 4yYr7TK3s9MZXNBUWARbzemLPysLqCGj99CkCxBzsVEh mc=91231 liq=126790 m5=581165 regime:B_paused_in_COLD;age_basis=pool
+2026-12-25T09:40:34-0500 SIGNAL A-nearmiss/A EMINEM CAxnLgZCUPaSHFUQ6zqKSDHYzyed9uyoCoe7gBt6kMF mc=190103 liq=28196 m5=114276 liq<30k;catalyst=unverified
+2026-12-25T09:40:34-0500 SIGNAL B-shadow/B JELLYPAY DtpLvE2sGD3EVpv6kuTSwDsny3oFRkKf95XF22G6pv53 mc=27510 liq=30728 m5=37768 regime:B_paused_in_COLD;age_basis=pool
+2026-12-25T09:40:34-0500 RUN ok seen=99 new=4 closed=0 open=36 total=3107 calls={'gecko': 5, 'dex': 4, 'errors': 0, '429': 0} 13.4s
