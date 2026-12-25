@@ -2920,3 +2920,7 @@
 2026-12-24T19:45:35-0500 RUN ok seen=111 new=2 closed=0 open=20 total=3060 calls={'gecko': 5, 'dex': 5, 'errors': 0, '429': 0} 14.6s
 2026-12-24T19:50:35-0500 SIGNAL A-nearmiss/A SANTAPEPE EWsLZWKAXgf8QdHMMNdP4gTauRs5fCoJHcnrTYdApump mc=315519 liq=38150 m5=47677 vol5m<50k;catalyst=unverified
 2026-12-24T19:50:35-0500 RUN ok seen=109 new=1 closed=0 open=21 total=3061 calls={'gecko': 5, 'dex': 5, 'errors': 0, '429': 0} 14.5s
+2026-12-24T19:55:35-0500 SIGNAL FULL-PASS/A FCR uFXk2XvXtxjL57E18dLQhkVHUKEKdNYMDw9WTqtpump mc=3667019 liq=127680 m5=403623 none_quant(all A volume/liquidity/price gates pass); catalyst=unverified(<10min X event not checked)
+2026-12-24T19:55:35-0500 SIGNAL FULL-PASS/A KM FThrNpdic79XRV6i9aCWQ2UTp7oRQuCXAgUWtZR2cs42 mc=686723 liq=129960 m5=53786 none_quant(all A volume/liquidity/price gates pass); catalyst=unverified(<10min X event not checked)
+2026-12-24T19:55:35-0500 SIGNAL R-band/R SANTAPEPE EWsLZWKAXgf8QdHMMNdP4gTauRs5fCoJHcnrTYdApump mc=259050 liq=33442 m5=11134 mcap_outside_R_range_300k-5M(below);event_unconfirmed(research must verify novel event+catalyst tree)
+2026-12-24T19:55:35-0500 RUN ok seen=110 new=3 closed=2 open=22 total=3064 calls={'gecko': 5, 'dex': 5, 'errors': 0, '429': 0} 14.6s
