@@ -3033,3 +3033,8 @@
 2026-12-25T19:00:34-0500 SIGNAL A-nearmiss/A TAPP 2DJHA6raumg7j1t5GFxzyYLij3sGoEBBsvs1wSs3pump mc=1125669 liq=81737 m5=43228 vol5m<50k;catalyst=unverified
 2026-12-25T19:00:34-0500 SIGNAL B-shadow/B TAPP 4Ro7ss3Y4m2Kp95QWHuLvnrzqgwpL8bBexxZ6jpZkZGX mc=37867 liq=39847 m5=15002 regime:B_paused_in_COLD;age_basis=pool
 2026-12-25T19:00:34-0500 RUN ok seen=117 new=4 closed=1 open=41 total=3154 calls={'gecko': 5, 'dex': 5, 'errors': 0, '429': 0} 14.6s
+2026-12-25T19:05:35-0500 SIGNAL A-nearmiss/A $AFTER ETUgxKoDNnnPd9UcoyRiBFSjwJhFemQvuPb9TNnfYXpJ mc=139927 liq=18575 m5=128808 liq<30k;catalyst=unverified
+2026-12-25T19:05:35-0500 SIGNAL B-shadow/B $AFTER ETUgxKoDNnnPd9UcoyRiBFSjwJhFemQvuPb9TNnfYXpJ mc=139927 liq=18575 m5=128808 regime:B_paused_in_COLD;age_basis=pool
+2026-12-25T19:05:35-0500 SIGNAL R-band/R $AFTER ETUgxKoDNnnPd9UcoyRiBFSjwJhFemQvuPb9TNnfYXpJ mc=139927 liq=18575 m5=128808 mcap_outside_R_range_300k-5M(below);event_unconfirmed(research must verify novel event+catalyst tree)
+2026-12-25T19:05:35-0500 SIGNAL A-nearmiss/A ZECARD BsdMaUepAxXymFEuKEmtkQo8VvFu3r35jGrpxPeEpump mc=413045 liq=66167 m5=27068 vol5m<50k;catalyst=unverified
+2026-12-25T19:05:35-0500 RUN ok seen=121 new=4 closed=3 open=42 total=3158 calls={'gecko': 5, 'dex': 5, 'errors': 0, '429': 0} 14.6s
