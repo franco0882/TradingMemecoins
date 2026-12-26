@@ -3145,3 +3145,8 @@
 2026-12-26T15:30:35-0500 SIGNAL R-band/R RFN 3QbyLqd3XffYnD6PBYXmBVt7xTmEUCJE3HXsmuCe5hmX mc=100524 liq=178208 m5=417004 mcap_outside_R_range_300k-5M(below);event_unconfirmed(research must verify novel event+catalyst tree)
 2026-12-26T15:30:35-0500 SIGNAL R-band/R GMC F3tFGkMrS1GjgRZw5PdtS6oNf3t9j7TvwGzj1YmYV4gE mc=204698 liq=72846 m5=210270 mcap_outside_R_range_300k-5M(below);event_unconfirmed(research must verify novel event+catalyst tree)
 2026-12-26T15:30:35-0500 RUN ok seen=123 new=2 closed=1 open=26 total=3248 calls={'gecko': 5, 'dex': 5, 'errors': 0, '429': 0} 14.6s
+2026-12-26T15:35:35-0500 SIGNAL FULL-PASS/A GMC NhA9G5hBHpe1hVzLUHVHqsZ5wpgNLx1rkrp5tkywVSw mc=58479 liq=100694 m5=539360 none_quant(all A volume/liquidity/price gates pass); catalyst=unverified(<10min X event not checked)
+2026-12-26T15:35:35-0500 SIGNAL FULL-PASS/A $1 GHichsGq8aPnqJyz6Jp1ASTK4PNLpB5KrD6XrfDjpump mc=1622509 liq=381324 m5=51171 none_quant(all A volume/liquidity/price gates pass); catalyst=unverified(<10min X event not checked)
+2026-12-26T15:35:35-0500 SIGNAL B-shadow/B GMC NhA9G5hBHpe1hVzLUHVHqsZ5wpgNLx1rkrp5tkywVSw mc=58479 liq=100694 m5=539360 regime:B_paused_in_COLD;age_basis=pool
+2026-12-26T15:35:35-0500 SIGNAL A-nearmiss/A UBERDRIVER 56PCdMWNiSFkkjiLhLDv6HxY1Uywuv3WkKezS4dxpump mc=48927 liq=15100 m5=39271 vol5m<50k;liq<30k;catalyst=unverified
+2026-12-26T15:35:35-0500 RUN ok seen=122 new=4 closed=0 open=30 total=3252 calls={'gecko': 5, 'dex': 5, 'errors': 0, '429': 0} 14.6s
