@@ -16,11 +16,11 @@
    "realized": 0.0,
    "done_tps": [],
    "stop": 0.796970138715,
-   "peak": 0.9376905059257539,
+   "peak": 0.9494444439419193,
    "low": 0.9376119279,
    "trailing": false,
    "gap": 0,
-   "n": 1,
+   "n": 2,
    "trade_id": "L0215",
    "mint": "58QyXQ1UDgHh64EiTsCeevVM9cLPqBDNf3qZE6EdfUhZ",
    "symbol": "FRONTIER",
@@ -32,7 +32,7 @@
  ],
  "next_id": 216,
  "created_et": "2026-11-18T15:40:35-0500",
- "updated_et": "2026-12-25T22:40:35-0500",
+ "updated_et": "2026-12-25T22:45:35-0500",
  "open_count": 0,
  "open_ids": [],
  "bankroll_sol": 0.072679,
@@ -51,7 +51,7 @@
   "reentry_cooldown_h": 6
  },
  "watch_mode": "off",
- "last_run_t": 1798256435.3694928,
+ "last_run_t": 1798256735.2852237,
  "f_realized_pnl_sol": -0.229904,
  "f_bankroll_sol": 0.770096,
  "f_start_bankroll": 1.0,
@@ -69,7 +69,7 @@
   "clone_minlen": 4
  },
  "bandit": {
-  "updated_et": "2026-12-25T22:40:35-0500",
+  "updated_et": "2026-12-25T22:45:35-0500",
   "method": "thompson_gaussian_clean_net_pct",
   "min_share": 0.15,
   "min_cap": 3,
@@ -138,7 +138,7 @@
   "open_ids": [
    "L0215"
   ],
-  "unrealized_pnl_sol": -0.000541,
+  "unrealized_pnl_sol": -0.000315,
   "deployed_sol": 0.01811,
   "closed_total": 81,
   "trades_total": 82,
