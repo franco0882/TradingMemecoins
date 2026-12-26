@@ -3038,3 +3038,4 @@
 2026-12-25T19:05:35-0500 SIGNAL R-band/R $AFTER ETUgxKoDNnnPd9UcoyRiBFSjwJhFemQvuPb9TNnfYXpJ mc=139927 liq=18575 m5=128808 mcap_outside_R_range_300k-5M(below);event_unconfirmed(research must verify novel event+catalyst tree)
 2026-12-25T19:05:35-0500 SIGNAL A-nearmiss/A ZECARD BsdMaUepAxXymFEuKEmtkQo8VvFu3r35jGrpxPeEpump mc=413045 liq=66167 m5=27068 vol5m<50k;catalyst=unverified
 2026-12-25T19:05:35-0500 RUN ok seen=121 new=4 closed=3 open=42 total=3158 calls={'gecko': 5, 'dex': 5, 'errors': 0, '429': 0} 14.6s
+2026-12-25T19:10:35-0500 RUN ok seen=120 new=0 closed=3 open=39 total=3158 calls={'gecko': 5, 'dex': 5, 'errors': 0, '429': 0} 14.6s
