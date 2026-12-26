@@ -3100,3 +3100,7 @@
 2026-12-26T05:40:35-0500 SIGNAL A-nearmiss/A Freenet 4fLuSiBTiMsJRmYqnY5sGuVsaDR7UwRt3cZTur4npump mc=240695 liq=34212 m5=40776 vol5m<50k;catalyst=unverified
 2026-12-26T05:40:35-0500 SIGNAL B-shadow/B FlyTrader AkTnuZ6rBywcZHcg5XnpV3ZqND2MeRuMMt55vPLFMj6Z mc=61338 liq=45607 m5=25922 regime:B_paused_in_COLD;age_basis=pool
 2026-12-26T05:40:35-0500 RUN ok seen=117 new=5 closed=2 open=32 total=3210 calls={'gecko': 5, 'dex': 5, 'errors': 0, '429': 0} 14.6s
+2026-12-26T05:45:34-0500 SIGNAL B-shadow/B SIGNAL DzXSbPr9DLgPQc9FuZtHzFc6N1ymZTHAwG6BpXwSUVKn mc=38063 liq=30819 m5=128885 regime:B_paused_in_COLD;age_basis=pool
+2026-12-26T05:45:34-0500 SIGNAL B-shadow/B Accel BbV2cXFV6K6r9GHw2nuvSfuLWaUc1DjbXPwWvFVHtybK mc=37266 liq=27977 m5=16196 regime:B_paused_in_COLD;age_basis=pool
+2026-12-26T05:45:34-0500 SIGNAL R-band/R DEXDATA 63jDWWFwp25ChLvsofbVRMprRbhiXuWoWVxrwFfypump mc=221975 liq=39071 m5=11844 mcap_outside_R_range_300k-5M(below);event_unconfirmed(research must verify novel event+catalyst tree)
+2026-12-26T05:45:34-0500 RUN ok seen=119 new=3 closed=3 open=32 total=3213 calls={'gecko': 5, 'dex': 5, 'errors': 0, '429': 0} 14.6s
