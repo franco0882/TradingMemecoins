@@ -3163,3 +3163,8 @@
 2026-12-26T18:53:03-0500 SIGNAL R-band/R Hako 89WGZBvXp3tkGsqcjccQTd4a4ptxgoSqPpLLJM5bpump mc=112742 liq=23834 m5=5907 mcap_outside_R_range_300k-5M(below);event_unconfirmed(research must verify novel event+catalyst tree)
 2026-12-26T18:53:03-0500 SIGNAL R-band/R BELIEVE HXfBbBtH3UDrAp1wkd23JXwrqW8EaAo8Vgh9aG17pump mc=113621 liq=21740 m5=1785 mcap_outside_R_range_300k-5M(below);event_unconfirmed(research must verify novel event+catalyst tree)
 2026-12-26T18:53:03-0500 RUN ok seen=133 new=4 closed=18 open=21 total=3263 calls={'gecko': 5, 'dex': 5, 'errors': 0, '429': 0} 14.6s
+2026-12-26T18:55:35-0500 SIGNAL A-nearmiss/A TENEO GvuWRAnwkrp4rZ4fhnL6VwiLEYYrEN2CEZCaLDCfpump mc=62341 liq=55052 m5=36930 vol5m<50k;catalyst=unverified
+2026-12-26T18:55:35-0500 SIGNAL A-nearmiss/A XPAY CedsNWqntKMJhuBCzdHXYr15pgRrVR7JN6swaiCupump mc=39701 liq=38825 m5=27836 vol5m<50k;catalyst=unverified
+2026-12-26T18:55:35-0500 SIGNAL B-shadow/B XPAY CedsNWqntKMJhuBCzdHXYr15pgRrVR7JN6swaiCupump mc=39701 liq=38825 m5=27836 regime:B_paused_in_COLD;age_basis=pool
+2026-12-26T18:55:35-0500 SIGNAL R-band/R $1T G8as6Ygh1mi3NLPBJ1ioUd3WYqvwSSYrfeDjThHipump mc=227369 liq=31511 m5=9468 mcap_outside_R_range_300k-5M(below);event_unconfirmed(research must verify novel event+catalyst tree)
+2026-12-26T18:55:35-0500 RUN ok seen=125 new=4 closed=1 open=24 total=3267 calls={'gecko': 5, 'dex': 5, 'errors': 0, '429': 0} 14.6s
