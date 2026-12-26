@@ -3094,3 +3094,9 @@
 2026-12-26T05:30:59-0500 RUN ok seen=118 new=10 closed=0 open=30 total=3204 calls={'gecko': 7, 'dex': 5, 'errors': 0, '429': 2} 38.6s
 2026-12-26T05:35:35-0500 SIGNAL B-shadow/B Freenet GF2awBumxE8WR7iYRCHHMYRCRs7bRVkpaxib9TB5DtM1 mc=99093 liq=67747 m5=19287 regime:B_paused_in_COLD;age_basis=pool
 2026-12-26T05:35:35-0500 RUN ok seen=118 new=1 closed=2 open=29 total=3205 calls={'gecko': 5, 'dex': 5, 'errors': 0, '429': 0} 14.6s
+2026-12-26T05:40:35-0500 SIGNAL FULL-PASS/A UGR 7FW6mLWmMQ56pVU4yq1dMYJ3nqE1KZY9nwNUgTRKsHkt mc=1023333 liq=138678 m5=3261024 none_quant(all A volume/liquidity/price gates pass); catalyst=unverified(<10min X event not checked)
+2026-12-26T05:40:35-0500 SIGNAL FULL-PASS/A CUBA Bvq7papeSb13vd9tuTbbeB5E7xoXTrLnWzvehvSMbAWF mc=65652 liq=113562 m5=211579 none_quant(all A volume/liquidity/price gates pass); catalyst=unverified(<10min X event not checked)
+2026-12-26T05:40:35-0500 SIGNAL B-shadow/B CUBA Bvq7papeSb13vd9tuTbbeB5E7xoXTrLnWzvehvSMbAWF mc=65652 liq=113562 m5=211579 regime:B_paused_in_COLD;age_basis=pool
+2026-12-26T05:40:35-0500 SIGNAL A-nearmiss/A Freenet 4fLuSiBTiMsJRmYqnY5sGuVsaDR7UwRt3cZTur4npump mc=240695 liq=34212 m5=40776 vol5m<50k;catalyst=unverified
+2026-12-26T05:40:35-0500 SIGNAL B-shadow/B FlyTrader AkTnuZ6rBywcZHcg5XnpV3ZqND2MeRuMMt55vPLFMj6Z mc=61338 liq=45607 m5=25922 regime:B_paused_in_COLD;age_basis=pool
+2026-12-26T05:40:35-0500 RUN ok seen=117 new=5 closed=2 open=32 total=3210 calls={'gecko': 5, 'dex': 5, 'errors': 0, '429': 0} 14.6s
