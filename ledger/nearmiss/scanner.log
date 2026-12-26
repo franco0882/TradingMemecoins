@@ -3054,3 +3054,12 @@
 2026-12-25T22:30:35-0500 SIGNAL R-band/R FCR FzkHdGJ6UViV11pheGWjptuy7tTJvwrJAWnKV2LwVLPH mc=100427 liq=82140 m5=3234922 mcap_outside_R_range_300k-5M(below);event_unconfirmed(research must verify novel event+catalyst tree)
 2026-12-25T22:30:35-0500 SIGNAL B-shadow/B JUNE Ff9zS4zVmEvo3KWSAtWpW48psW2ju188DAF8scanvMKL mc=35776 liq=38547 m5=13194 regime:B_paused_in_COLD;age_basis=pool
 2026-12-25T22:30:35-0500 RUN ok seen=113 new=2 closed=3 open=30 total=3171 calls={'gecko': 5, 'dex': 5, 'errors': 0, '429': 0} 14.6s
+2026-12-25T22:35:35-0500 SIGNAL FULL-PASS/A GOAT BXJ5YtFSobtmwtmcCRwMHL2d242FqqUBxcAZdbG9hG4P mc=71184 liq=119908 m5=589731 none_quant(all A volume/liquidity/price gates pass); catalyst=unverified(<10min X event not checked)
+2026-12-25T22:35:35-0500 SIGNAL B-shadow/B FCR FzkHdGJ6UViV11pheGWjptuy7tTJvwrJAWnKV2LwVLPH mc=108173 liq=94042 m5=3133447 regime:B_paused_in_COLD;age_basis=pool
+2026-12-25T22:35:35-0500 SIGNAL B-shadow/B GOAT BXJ5YtFSobtmwtmcCRwMHL2d242FqqUBxcAZdbG9hG4P mc=71184 liq=119908 m5=589731 regime:B_paused_in_COLD;age_basis=pool
+2026-12-25T22:35:35-0500 SIGNAL A-nearmiss/A POKE G2vMS6fFRvJAQnbKJnQiR4qjk7B6UAhs2zv7e6xfgTin mc=71168 liq=17609 m5=87206 liq<30k;catalyst=unverified
+2026-12-25T22:35:35-0500 SIGNAL B-shadow/B POKE G2vMS6fFRvJAQnbKJnQiR4qjk7B6UAhs2zv7e6xfgTin mc=71168 liq=17609 m5=87206 regime:B_paused_in_COLD;age_basis=pool
+2026-12-25T22:35:35-0500 SIGNAL A-nearmiss/A STARKT A324qhZFeGL5Eefi7TfbNPNnJ9g75FnKaSUxUTrdpump mc=176576 liq=26695 m5=82885 liq<30k;catalyst=unverified
+2026-12-25T22:35:35-0500 SIGNAL R-band/R STARKT A324qhZFeGL5Eefi7TfbNPNnJ9g75FnKaSUxUTrdpump mc=176576 liq=26695 m5=82885 mcap_outside_R_range_300k-5M(below);event_unconfirmed(research must verify novel event+catalyst tree)
+2026-12-25T22:35:35-0500 SIGNAL A-nearmiss/A FRONTIER 58QyXQ1UDgHh64EiTsCeevVM9cLPqBDNf3qZE6EdfUhZ mc=348470 liq=93361 m5=26830 vol5m<50k;catalyst=unverified
+2026-12-25T22:35:35-0500 RUN ok seen=110 new=8 closed=3 open=35 total=3179 calls={'gecko': 5, 'dex': 5, 'errors': 0, '429': 0} 14.6s
