@@ -3063,3 +3063,6 @@
 2026-12-25T22:35:35-0500 SIGNAL R-band/R STARKT A324qhZFeGL5Eefi7TfbNPNnJ9g75FnKaSUxUTrdpump mc=176576 liq=26695 m5=82885 mcap_outside_R_range_300k-5M(below);event_unconfirmed(research must verify novel event+catalyst tree)
 2026-12-25T22:35:35-0500 SIGNAL A-nearmiss/A FRONTIER 58QyXQ1UDgHh64EiTsCeevVM9cLPqBDNf3qZE6EdfUhZ mc=348470 liq=93361 m5=26830 vol5m<50k;catalyst=unverified
 2026-12-25T22:35:35-0500 RUN ok seen=110 new=8 closed=3 open=35 total=3179 calls={'gecko': 5, 'dex': 5, 'errors': 0, '429': 0} 14.6s
+2026-12-25T22:40:35-0500 SIGNAL FULL-PASS/A Pyon 4yQUECkfRATwCviuoyta7SAEWsdMRhoQTk49T4vecUa mc=62602 liq=107712 m5=592704 none_quant(all A volume/liquidity/price gates pass); catalyst=unverified(<10min X event not checked)
+2026-12-25T22:40:35-0500 SIGNAL B-shadow/B Pyon 4yQUECkfRATwCviuoyta7SAEWsdMRhoQTk49T4vecUa mc=62602 liq=107712 m5=592704 regime:B_paused_in_COLD;age_basis=pool
+2026-12-25T22:40:35-0500 RUN ok seen=109 new=2 closed=2 open=35 total=3181 calls={'gecko': 5, 'dex': 5, 'errors': 0, '429': 0} 14.6s
