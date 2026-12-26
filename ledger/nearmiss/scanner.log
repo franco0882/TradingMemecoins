@@ -3129,3 +3129,6 @@
 2026-12-26T11:45:35-0500 SIGNAL B-shadow/B Hinode 9FLhYmBcX2oGLZ1HnHqWAhPH6DPV3SsWQKDTBBf7pump mc=71478 liq=17299 m5=11792 regime:B_paused_in_COLD;age_basis=pool
 2026-12-26T11:45:35-0500 SIGNAL R-band/R Freenet 4fLuSiBTiMsJRmYqnY5sGuVsaDR7UwRt3cZTur4npump mc=100904 liq=23648 m5=2737 mcap_outside_R_range_300k-5M(below);event_unconfirmed(research must verify novel event+catalyst tree)
 2026-12-26T11:45:35-0500 RUN ok seen=118 new=5 closed=1 open=34 total=3235 calls={'gecko': 5, 'dex': 5, 'errors': 0, '429': 0} 14.8s
+2026-12-26T11:50:35-0500 SIGNAL A-nearmiss/A Hinode 9FLhYmBcX2oGLZ1HnHqWAhPH6DPV3SsWQKDTBBf7pump mc=72220 liq=16805 m5=30799 vol5m<50k;liq<30k;catalyst=unverified
+2026-12-26T11:50:35-0500 SIGNAL R-band/R DEXDATA 63jDWWFwp25ChLvsofbVRMprRbhiXuWoWVxrwFfypump mc=199718 liq=37758 m5=7102 mcap_outside_R_range_300k-5M(below);event_unconfirmed(research must verify novel event+catalyst tree)
+2026-12-26T11:50:35-0500 RUN ok seen=117 new=2 closed=4 open=32 total=3237 calls={'gecko': 5, 'dex': 5, 'errors': 0, '429': 0} 14.8s
