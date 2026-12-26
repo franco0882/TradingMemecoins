@@ -3081,3 +3081,14 @@
 2026-12-26T05:29:12-0500 SIGNAL R-band/R Freenet 4fLuSiBTiMsJRmYqnY5sGuVsaDR7UwRt3cZTur4npump mc=271301 liq=35945 m5=35981 mcap_outside_R_range_300k-5M(below);event_unconfirmed(research must verify novel event+catalyst tree)
 2026-12-26T05:29:12-0500 SIGNAL R-band/R FlyTrader 8vNF7pyB33EyUn6fJVi2j6RimGtV7DUaDYojRzmLpump mc=238838 liq=35208 m5=7216 mcap_outside_R_range_300k-5M(below);event_unconfirmed(research must verify novel event+catalyst tree)
 2026-12-26T05:29:12-0500 RUN ok seen=127 new=3 closed=23 open=20 total=3194 calls={'gecko': 5, 'dex': 5, 'errors': 0, '429': 0} 14.6s
+2026-12-26T05:30:59-0500 SIGNAL FULL-PASS/A UGR 9wv6hjp9RBJRRG4qFtsyM11f1BxgWTp4uB1ScsBz5hq7 mc=66476 liq=114495 m5=519422 none_quant(all A volume/liquidity/price gates pass); catalyst=unverified(<10min X event not checked)
+2026-12-26T05:30:59-0500 SIGNAL FULL-PASS/A Freenet PHMZyFyStDNnyYgYk4fbGUwB8ifbJrSE1v6p1ScnCXS mc=47264 liq=83349 m5=467927 none_quant(all A volume/liquidity/price gates pass); catalyst=unverified(<10min X event not checked)
+2026-12-26T05:30:59-0500 SIGNAL FULL-PASS/A DUET ACQuwQwGKBu9VfirL7eMDwk1mQ4NZ67KS3H1pggZgnkK mc=86916 liq=147846 m5=404105 none_quant(all A volume/liquidity/price gates pass); catalyst=unverified(<10min X event not checked)
+2026-12-26T05:30:59-0500 SIGNAL FULL-PASS/A HELP FYXEJgKPg1FByQ6nkbsbfL9ePgZWqzkfeRjguFzBHQbZ mc=427837 liq=142992 m5=277265 none_quant(all A volume/liquidity/price gates pass); catalyst=unverified(<10min X event not checked)
+2026-12-26T05:30:59-0500 SIGNAL B-shadow/B UGR 9wv6hjp9RBJRRG4qFtsyM11f1BxgWTp4uB1ScsBz5hq7 mc=66476 liq=114495 m5=519422 regime:B_paused_in_COLD;age_basis=pool
+2026-12-26T05:30:59-0500 SIGNAL B-shadow/B Freenet PHMZyFyStDNnyYgYk4fbGUwB8ifbJrSE1v6p1ScnCXS mc=47264 liq=83349 m5=467927 regime:B_paused_in_COLD;age_basis=pool
+2026-12-26T05:30:59-0500 SIGNAL B-shadow/B DUET ACQuwQwGKBu9VfirL7eMDwk1mQ4NZ67KS3H1pggZgnkK mc=86916 liq=147846 m5=404105 regime:B_paused_in_COLD;age_basis=pool
+2026-12-26T05:30:59-0500 SIGNAL A-nearmiss/A USOV B7nfgL2ayM5VabygCTKU42SaTfH7NrrD1exygmSwvF1C mc=28917 liq=41986 m5=25796 vol5m<50k;catalyst=unverified
+2026-12-26T05:30:59-0500 SIGNAL B-shadow/B USOV B7nfgL2ayM5VabygCTKU42SaTfH7NrrD1exygmSwvF1C mc=28917 liq=41986 m5=25796 regime:B_paused_in_COLD;age_basis=pool
+2026-12-26T05:30:59-0500 SIGNAL B-shadow/B FREENET AryvJTzrdEAuRu8VPzKC9LES9WqzGNviCfaKXfmK8w3K mc=32840 liq=36758 m5=13899 regime:B_paused_in_COLD;age_basis=pool
+2026-12-26T05:30:59-0500 RUN ok seen=118 new=10 closed=0 open=30 total=3204 calls={'gecko': 7, 'dex': 5, 'errors': 0, '429': 2} 38.6s
