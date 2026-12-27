@@ -3232,3 +3232,11 @@
 2026-12-27T11:41:01-0500 SIGNAL R-band/R mewzilla JAcvwj9Bo6JA6YZM5v92STgwFU4Bm8SRkBa5g7vDTbQJ mc=138613 liq=55237 m5=6217 mcap_outside_R_range_300k-5M(below);event_unconfirmed(research must verify novel event+catalyst tree)
 2026-12-27T11:41:01-0500 SIGNAL R-band/R SI ASbipPUTvR3dF1NhFC6xZPAtDXyjMMKYvG8zA2b9BJUd mc=104743 liq=21870 m5=4438 mcap_outside_R_range_300k-5M(below);event_unconfirmed(research must verify novel event+catalyst tree)
 2026-12-27T11:41:01-0500 RUN ok seen=115 new=12 closed=10 open=27 total=3319 calls={'gecko': 5, 'dex': 5, 'errors': 0, '429': 0} 14.7s
+2026-12-27T11:45:35-0500 SIGNAL FULL-PASS/A Layerstone 8Z2CZv9eXBHRmQpFeFrF4uxAmUysd2gQduiBVzXMBuBY mc=78831 liq=113116 m5=633234 none_quant(all A volume/liquidity/price gates pass); catalyst=unverified(<10min X event not checked)
+2026-12-27T11:45:35-0500 SIGNAL FULL-PASS/A clark 8BdHP3aQEJtMNSPMisousoPLqvWnE7Y9RvyXjdmoJCTi mc=262959 liq=89398 m5=546033 none_quant(all A volume/liquidity/price gates pass); catalyst=unverified(<10min X event not checked)
+2026-12-27T11:45:35-0500 SIGNAL FULL-PASS/A U.S.CUBA 4FXXin2q7Zo7ytYofNH6BTzx4zGVAsQScUD98wbuMoLr mc=88682 liq=146330 m5=505884 none_quant(all A volume/liquidity/price gates pass); catalyst=unverified(<10min X event not checked)
+2026-12-27T11:45:35-0500 SIGNAL FULL-PASS/A clark AkxWXMbRjNc1xntjuZM44Xx27SSSZ541vpT5reHeiVG4 mc=226846 liq=79907 m5=228290 none_quant(all A volume/liquidity/price gates pass); catalyst=unverified(<10min X event not checked)
+2026-12-27T11:45:35-0500 SIGNAL B-shadow/B Layerstone 8Z2CZv9eXBHRmQpFeFrF4uxAmUysd2gQduiBVzXMBuBY mc=78831 liq=113116 m5=633234 regime:B_paused_in_COLD;age_basis=pool
+2026-12-27T11:45:35-0500 SIGNAL B-shadow/B U.S.CUBA 4FXXin2q7Zo7ytYofNH6BTzx4zGVAsQScUD98wbuMoLr mc=88682 liq=146330 m5=505884 regime:B_paused_in_COLD;age_basis=pool
+2026-12-27T11:45:35-0500 SIGNAL A-nearmiss/A CHILLGUY Df6yfrKC8kZE3KNkrHERKzAetSxbrWeniQfyJY4Jpump mc=7288792 liq=859774 m5=34779 vol5m<50k;catalyst=unverified
+2026-12-27T11:45:35-0500 RUN ok seen=109 new=7 closed=0 open=34 total=3326 calls={'gecko': 5, 'dex': 5, 'errors': 0, '429': 0} 14.6s
