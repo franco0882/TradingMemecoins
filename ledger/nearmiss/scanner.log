@@ -3251,3 +3251,6 @@
 2026-12-27T16:00:19-0500 SIGNAL R-band/R minecat CzjTDATmZD6Q4iueD4s9FxrShfGMEr2nyj3n12waK3Z4 mc=109583 liq=27401 m5=11517 mcap_outside_R_range_300k-5M(below);event_unconfirmed(research must verify novel event+catalyst tree)
 2026-12-27T16:00:19-0500 SIGNAL R-band/R NUKE EAaXCDQ7JBaJCaNA6JnVs3QiKVS3HoLghcbu1661KGEA mc=144467 liq=25385 m5=0 mcap_outside_R_range_300k-5M(below);event_unconfirmed(research must verify novel event+catalyst tree)
 2026-12-27T16:00:19-0500 RUN ok seen=120 new=6 closed=19 open=23 total=3334 calls={'gecko': 5, 'dex': 5, 'errors': 0, '429': 0} 14.6s
+2026-12-27T16:05:35-0500 SIGNAL A-nearmiss/A AgenC 5yC9BM8KUsJTPbWPLfA2N8qH1s9V8DQ3Vcw1G6Jdpump mc=1549933 liq=164019 m5=35287 vol5m<50k;catalyst=unverified
+2026-12-27T16:05:35-0500 SIGNAL R-band/R TESTNET DSenzxKkwWvsV1AFCmTuLVs6M5oiv1KUBkfvrmogpump mc=170049 liq=29014 m5=15131 mcap_outside_R_range_300k-5M(below);event_unconfirmed(research must verify novel event+catalyst tree)
+2026-12-27T16:05:35-0500 RUN ok seen=114 new=2 closed=0 open=25 total=3336 calls={'gecko': 5, 'dex': 5, 'errors': 0, '429': 0} 14.6s
