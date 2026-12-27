@@ -3180,3 +3180,5 @@
 2026-12-26T19:05:35-0500 SIGNAL A-nearmiss/A $1PILLY 2qTro7ZyghAV1mGFVfboxtjBjSDwd32U6Pf69ThEpump mc=403235 liq=41510 m5=30775 vol5m<50k;catalyst=unverified
 2026-12-26T19:05:35-0500 SIGNAL A-nearmiss/A $1 GHichsGq8aPnqJyz6Jp1ASTK4PNLpB5KrD6XrfDjpump mc=1198224 liq=328763 m5=27596 vol5m<50k;catalyst=unverified
 2026-12-26T19:05:35-0500 RUN ok seen=127 new=6 closed=4 open=30 total=3277 calls={'gecko': 5, 'dex': 5, 'errors': 0, '429': 0} 14.6s
+2026-12-26T19:10:35-0500 SIGNAL R-band/R $1PILLY 2qTro7ZyghAV1mGFVfboxtjBjSDwd32U6Pf69ThEpump mc=293865 liq=35606 m5=18278 mcap_outside_R_range_300k-5M(below);event_unconfirmed(research must verify novel event+catalyst tree)
+2026-12-26T19:10:35-0500 RUN ok seen=125 new=1 closed=3 open=28 total=3278 calls={'gecko': 5, 'dex': 5, 'errors': 0, '429': 0} 14.6s
