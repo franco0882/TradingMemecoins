@@ -3173,3 +3173,10 @@
 2026-12-26T19:00:35-0500 SIGNAL B-shadow/B Cryptokoin DmGzd5vTGZB8ntiFxE8ZarGBw8HVxPzTKKyyZiBapump mc=126024 liq=24676 m5=79411 regime:B_paused_in_COLD;age_basis=pool
 2026-12-26T19:00:35-0500 SIGNAL R-band/R Lorenzo Ft9Xr526En4YCTqqCEnUGSpF8EMf2oNW8HPkPfRTEzp mc=268543 liq=27694 m5=0 mcap_outside_R_range_300k-5M(below);event_unconfirmed(research must verify novel event+catalyst tree)
 2026-12-26T19:00:35-0500 RUN ok seen=125 new=4 closed=0 open=28 total=3271 calls={'gecko': 5, 'dex': 5, 'errors': 0, '429': 0} 14.6s
+2026-12-26T19:05:35-0500 SIGNAL FULL-PASS/A Eve AMSrGVa1e2LHWsMp9DJYNAuN4QvhWeMCVJmJDU8xQjcZ mc=84049 liq=117535 m5=648223 none_quant(all A volume/liquidity/price gates pass); catalyst=unverified(<10min X event not checked)
+2026-12-26T19:05:35-0500 SIGNAL FULL-PASS/A FORK 85WNVoAq3P9d9xZ8NJmED9Qg9fmzmei8FRXGoi9wM6Hd mc=209355 liq=72650 m5=241072 none_quant(all A volume/liquidity/price gates pass); catalyst=unverified(<10min X event not checked)
+2026-12-26T19:05:35-0500 SIGNAL B-shadow/B Eve AMSrGVa1e2LHWsMp9DJYNAuN4QvhWeMCVJmJDU8xQjcZ mc=84049 liq=117535 m5=648223 regime:B_paused_in_COLD;age_basis=pool
+2026-12-26T19:05:35-0500 SIGNAL R-band/R FORK 85WNVoAq3P9d9xZ8NJmED9Qg9fmzmei8FRXGoi9wM6Hd mc=209355 liq=72650 m5=241072 mcap_outside_R_range_300k-5M(below);event_unconfirmed(research must verify novel event+catalyst tree)
+2026-12-26T19:05:35-0500 SIGNAL A-nearmiss/A $1PILLY 2qTro7ZyghAV1mGFVfboxtjBjSDwd32U6Pf69ThEpump mc=403235 liq=41510 m5=30775 vol5m<50k;catalyst=unverified
+2026-12-26T19:05:35-0500 SIGNAL A-nearmiss/A $1 GHichsGq8aPnqJyz6Jp1ASTK4PNLpB5KrD6XrfDjpump mc=1198224 liq=328763 m5=27596 vol5m<50k;catalyst=unverified
+2026-12-26T19:05:35-0500 RUN ok seen=127 new=6 closed=4 open=30 total=3277 calls={'gecko': 5, 'dex': 5, 'errors': 0, '429': 0} 14.6s
