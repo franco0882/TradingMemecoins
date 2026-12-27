@@ -3241,3 +3241,6 @@
 2026-12-27T11:45:35-0500 SIGNAL A-nearmiss/A CHILLGUY Df6yfrKC8kZE3KNkrHERKzAetSxbrWeniQfyJY4Jpump mc=7288792 liq=859774 m5=34779 vol5m<50k;catalyst=unverified
 2026-12-27T11:45:35-0500 RUN ok seen=109 new=7 closed=0 open=34 total=3326 calls={'gecko': 5, 'dex': 5, 'errors': 0, '429': 0} 14.6s
 2026-12-27T11:50:35-0500 RUN ok seen=109 new=0 closed=0 open=34 total=3326 calls={'gecko': 5, 'dex': 5, 'errors': 0, '429': 0} 14.6s
+2026-12-27T11:55:35-0500 SIGNAL R-band/R CHILLGUY Df6yfrKC8kZE3KNkrHERKzAetSxbrWeniQfyJY4Jpump mc=7287183 liq=860913 m5=48721 mcap_outside_R_range_300k-5M(above);event_unconfirmed(research must verify novel event+catalyst tree)
+2026-12-27T11:55:35-0500 SIGNAL R-band/R 道吉 6FPFZtnVPpCyLKX6zSeVNn3txf3ALZ2SkyR9Eutcrsbm mc=278858 liq=34642 m5=22180 mcap_outside_R_range_300k-5M(below);event_unconfirmed(research must verify novel event+catalyst tree)
+2026-12-27T11:55:35-0500 RUN ok seen=110 new=2 closed=0 open=36 total=3328 calls={'gecko': 5, 'dex': 5, 'errors': 0, '429': 0} 14.7s
