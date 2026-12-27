@@ -3195,3 +3195,8 @@
 2026-12-26T22:00:35-0500 RUN ok seen=121 new=4 closed=0 open=26 total=3287 calls={'gecko': 5, 'dex': 5, 'errors': 0, '429': 0} 14.6s
 2026-12-26T22:05:34-0500 SIGNAL R-band/R organoid AoiA1BPjnFUiPDsGQpShb8G86DxHKsbkuvd75zJcPGWP mc=129412 liq=27300 m5=24450 mcap_outside_R_range_300k-5M(below);event_unconfirmed(research must verify novel event+catalyst tree)
 2026-12-26T22:05:34-0500 RUN ok seen=130 new=1 closed=0 open=27 total=3288 calls={'gecko': 5, 'dex': 5, 'errors': 0, '429': 0} 14.6s
+2026-12-26T22:10:35-0500 SIGNAL FULL-PASS/A RFN 6mDtJN2bDC8CSh4PqWGbgciBQY7bqGP44NJ4uKcDDuRY mc=86259 liq=156705 m5=334980 none_quant(all A volume/liquidity/price gates pass); catalyst=unverified(<10min X event not checked)
+2026-12-26T22:10:35-0500 SIGNAL B-shadow/B RFN 6mDtJN2bDC8CSh4PqWGbgciBQY7bqGP44NJ4uKcDDuRY mc=86259 liq=156705 m5=334980 regime:B_paused_in_COLD;age_basis=pool
+2026-12-26T22:10:35-0500 SIGNAL A-nearmiss/A ZANT dtnW33eVqxCNvt3cFTHe6hYWmBwPyHtjnwdQ6Cjpump mc=212970 liq=50474 m5=42592 vol5m<50k;catalyst=unverified
+2026-12-26T22:10:35-0500 SIGNAL R-band/R ZANT dtnW33eVqxCNvt3cFTHe6hYWmBwPyHtjnwdQ6Cjpump mc=212970 liq=50474 m5=42592 mcap_outside_R_range_300k-5M(below);event_unconfirmed(research must verify novel event+catalyst tree)
+2026-12-26T22:10:35-0500 RUN ok seen=131 new=4 closed=2 open=29 total=3292 calls={'gecko': 5, 'dex': 5, 'errors': 0, '429': 0} 14.6s
