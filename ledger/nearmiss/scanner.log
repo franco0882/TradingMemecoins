@@ -3213,3 +3213,8 @@
 2026-12-27T04:55:33-0500 SIGNAL R-band/R OLANO CxAk6Yo6N7WXnqyt5oo7EGY5S2EGjzkVtiaDDrFxGExu mc=100489 liq=179622 m5=368665 mcap_outside_R_range_300k-5M(below);event_unconfirmed(research must verify novel event+catalyst tree)
 2026-12-27T04:55:33-0500 SIGNAL A-nearmiss/A Hedwig Hna3aY2gu8wad7JdNw7HRNQjMGat19Gs48AKCo1DqcE4 mc=12885 liq=15551 m5=42369 vol5m<50k;liq<30k;catalyst=unverified
 2026-12-27T04:55:34-0500 RUN ok seen=111 new=2 closed=1 open=23 total=3303 calls={'gecko': 5, 'dex': 4, 'errors': 0, '429': 0} 13.5s
+2026-12-27T05:00:34-0500 SIGNAL B-shadow/B XPAY 4HVWHXb8i1a9Ec782DoCwXkQfimSEBV6dwsjE2nepump mc=42462 liq=41008 m5=24331 regime:B_paused_in_COLD;age_basis=pool
+2026-12-27T05:00:34-0500 SIGNAL B-shadow/B Milo 3pVjPDaoTvgDT7a6iLNjmoruW6Y8Ru2YM5wbcMjCWw8G mc=26946 liq=34333 m5=22434 regime:B_paused_in_COLD;age_basis=pool
+2026-12-27T05:00:34-0500 SIGNAL B-shadow/B CUBA 4EHamFCksD586oY6g3AjNB6unTs4LNaRPDu1P6XHgBwK mc=19570 liq=30746 m5=15791 regime:B_paused_in_COLD;age_basis=pool
+2026-12-27T05:00:34-0500 SIGNAL R-band/R TESTNET DSenzxKkwWvsV1AFCmTuLVs6M5oiv1KUBkfvrmogpump mc=129133 liq=24253 m5=8355 mcap_outside_R_range_300k-5M(below);event_unconfirmed(research must verify novel event+catalyst tree)
+2026-12-27T05:00:34-0500 RUN ok seen=109 new=4 closed=2 open=25 total=3307 calls={'gecko': 5, 'dex': 4, 'errors': 0, '429': 0} 13.5s
