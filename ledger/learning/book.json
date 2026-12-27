@@ -16,22 +16,23 @@
    "realized": 0.0,
    "done_tps": [],
    "stop": 0.00584384407205,
-   "peak": 0.006875110673,
+   "peak": 0.007885536869943111,
    "low": 0.006875110673,
    "trailing": false,
    "gap": 0,
-   "n": 0,
+   "n": 1,
    "trade_id": "L0220",
    "mint": "svd6AfM6VTQdQWvF81YXBGy1cSNYunPwdpxdUA9pump",
    "symbol": "PRECIOUS",
    "strategy": "A-FULLPASS-V4",
    "entry_liq": 198629.0,
-   "pool": "GgwjQaHvx1JCctqPBgxfnYLHqc5SvEQs1rgY2gqtXb2A"
+   "pool": "GgwjQaHvx1JCctqPBgxfnYLHqc5SvEQs1rgY2gqtXb2A",
+   "rug_strikes": 0
   }
  ],
  "next_id": 221,
  "created_et": "2026-11-18T15:40:35-0500",
- "updated_et": "2026-12-27T04:50:03-0500",
+ "updated_et": "2026-12-27T04:55:33-0500",
  "open_count": 0,
  "open_ids": [],
  "bankroll_sol": 0.072679,
@@ -50,7 +51,7 @@
   "reentry_cooldown_h": 6
  },
  "watch_mode": "off",
- "last_run_t": 1798365003.9909797,
+ "last_run_t": 1798365333.9958098,
  "f_realized_pnl_sol": -0.229904,
  "f_bankroll_sol": 0.770096,
  "f_start_bankroll": 1.0,
@@ -68,7 +69,7 @@
   "clone_minlen": 4
  },
  "bandit": {
-  "updated_et": "2026-12-27T04:50:03-0500",
+  "updated_et": "2026-12-27T04:55:33-0500",
   "method": "thompson_gaussian_clean_net_pct",
   "min_share": 0.15,
   "min_cap": 3,
@@ -137,7 +138,7 @@
   "open_ids": [
    "L0220"
   ],
-  "unrealized_pnl_sol": -0.000522,
+  "unrealized_pnl_sol": 0.002036,
   "deployed_sol": 0.017398,
   "closed_total": 86,
   "trades_total": 87,

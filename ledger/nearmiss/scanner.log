@@ -3210,3 +3210,6 @@
 2026-12-27T04:50:03-0500 SIGNAL R-band/R JOB 9Pq7aLAbhDG2tTnS22cm6kuysZVcZpLFE368HWuypump mc=210633 liq=67354 m5=1626 mcap_outside_R_range_300k-5M(below);event_unconfirmed(research must verify novel event+catalyst tree)
 2026-12-27T04:50:03-0500 SIGNAL R-band/R Accelerate BmAGsMMJvVk7hNSbiKzDhDU4p2zB8ijmADPTHfK9harY mc=117550 liq=22684 m5=0 mcap_outside_R_range_300k-5M(below);event_unconfirmed(research must verify novel event+catalyst tree)
 2026-12-27T04:50:04-0500 RUN ok seen=116 new=9 closed=16 open=22 total=3301 calls={'gecko': 5, 'dex': 4, 'errors': 0, '429': 0} 13.5s
+2026-12-27T04:55:33-0500 SIGNAL R-band/R OLANO CxAk6Yo6N7WXnqyt5oo7EGY5S2EGjzkVtiaDDrFxGExu mc=100489 liq=179622 m5=368665 mcap_outside_R_range_300k-5M(below);event_unconfirmed(research must verify novel event+catalyst tree)
+2026-12-27T04:55:33-0500 SIGNAL A-nearmiss/A Hedwig Hna3aY2gu8wad7JdNw7HRNQjMGat19Gs48AKCo1DqcE4 mc=12885 liq=15551 m5=42369 vol5m<50k;liq<30k;catalyst=unverified
+2026-12-27T04:55:34-0500 RUN ok seen=111 new=2 closed=1 open=23 total=3303 calls={'gecko': 5, 'dex': 4, 'errors': 0, '429': 0} 13.5s
