@@ -3218,3 +3218,4 @@
 2026-12-27T05:00:34-0500 SIGNAL B-shadow/B CUBA 4EHamFCksD586oY6g3AjNB6unTs4LNaRPDu1P6XHgBwK mc=19570 liq=30746 m5=15791 regime:B_paused_in_COLD;age_basis=pool
 2026-12-27T05:00:34-0500 SIGNAL R-band/R TESTNET DSenzxKkwWvsV1AFCmTuLVs6M5oiv1KUBkfvrmogpump mc=129133 liq=24253 m5=8355 mcap_outside_R_range_300k-5M(below);event_unconfirmed(research must verify novel event+catalyst tree)
 2026-12-27T05:00:34-0500 RUN ok seen=109 new=4 closed=2 open=25 total=3307 calls={'gecko': 5, 'dex': 4, 'errors': 0, '429': 0} 13.5s
+2026-12-27T05:05:34-0500 RUN ok seen=109 new=0 closed=0 open=25 total=3307 calls={'gecko': 5, 'dex': 4, 'errors': 0, '429': 0} 13.5s
