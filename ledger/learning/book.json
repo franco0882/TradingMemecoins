@@ -16,22 +16,23 @@
    "realized": 0.0,
    "done_tps": [],
    "stop": 0.00131635735775,
-   "peak": 0.001548655715,
+   "peak": 0.0015596762331937602,
    "low": 0.001548655715,
    "trailing": false,
    "gap": 0,
-   "n": 0,
+   "n": 1,
    "trade_id": "L0222",
    "mint": "5yC9BM8KUsJTPbWPLfA2N8qH1s9V8DQ3Vcw1G6Jdpump",
    "symbol": "AgenC",
    "strategy": "A-NEARMISS-V4",
    "entry_liq": 164019.0,
-   "pool": "BUMh6YebpBvAh4by4oTGJUvzQ9CvH6dqPgrZvXFDMwC1"
+   "pool": "BUMh6YebpBvAh4by4oTGJUvzQ9CvH6dqPgrZvXFDMwC1",
+   "rug_strikes": 0
   }
  ],
  "next_id": 223,
  "created_et": "2026-11-18T15:40:35-0500",
- "updated_et": "2026-12-27T16:05:35-0500",
+ "updated_et": "2026-12-27T16:10:35-0500",
  "open_count": 0,
  "open_ids": [],
  "bankroll_sol": 0.072679,
@@ -50,7 +51,7 @@
   "reentry_cooldown_h": 6
  },
  "watch_mode": "off",
- "last_run_t": 1798405535.0734868,
+ "last_run_t": 1798405835.0626965,
  "f_realized_pnl_sol": -0.229904,
  "f_bankroll_sol": 0.770096,
  "f_start_bankroll": 1.0,
@@ -68,7 +69,7 @@
   "clone_minlen": 4
  },
  "bandit": {
-  "updated_et": "2026-12-27T16:05:35-0500",
+  "updated_et": "2026-12-27T16:10:35-0500",
   "method": "thompson_gaussian_clean_net_pct",
   "min_share": 0.15,
   "min_cap": 3,
@@ -137,7 +138,7 @@
   "open_ids": [
    "L0222"
   ],
-  "unrealized_pnl_sol": -0.000518,
+  "unrealized_pnl_sol": -0.000395,
   "deployed_sol": 0.017267,
   "closed_total": 88,
   "trades_total": 89,
