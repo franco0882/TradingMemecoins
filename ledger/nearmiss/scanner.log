@@ -3240,3 +3240,4 @@
 2026-12-27T11:45:35-0500 SIGNAL B-shadow/B U.S.CUBA 4FXXin2q7Zo7ytYofNH6BTzx4zGVAsQScUD98wbuMoLr mc=88682 liq=146330 m5=505884 regime:B_paused_in_COLD;age_basis=pool
 2026-12-27T11:45:35-0500 SIGNAL A-nearmiss/A CHILLGUY Df6yfrKC8kZE3KNkrHERKzAetSxbrWeniQfyJY4Jpump mc=7288792 liq=859774 m5=34779 vol5m<50k;catalyst=unverified
 2026-12-27T11:45:35-0500 RUN ok seen=109 new=7 closed=0 open=34 total=3326 calls={'gecko': 5, 'dex': 5, 'errors': 0, '429': 0} 14.6s
+2026-12-27T11:50:35-0500 RUN ok seen=109 new=0 closed=0 open=34 total=3326 calls={'gecko': 5, 'dex': 5, 'errors': 0, '429': 0} 14.6s
