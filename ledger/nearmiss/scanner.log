@@ -3182,3 +3182,9 @@
 2026-12-26T19:05:35-0500 RUN ok seen=127 new=6 closed=4 open=30 total=3277 calls={'gecko': 5, 'dex': 5, 'errors': 0, '429': 0} 14.6s
 2026-12-26T19:10:35-0500 SIGNAL R-band/R $1PILLY 2qTro7ZyghAV1mGFVfboxtjBjSDwd32U6Pf69ThEpump mc=293865 liq=35606 m5=18278 mcap_outside_R_range_300k-5M(below);event_unconfirmed(research must verify novel event+catalyst tree)
 2026-12-26T19:10:35-0500 RUN ok seen=125 new=1 closed=3 open=28 total=3278 calls={'gecko': 5, 'dex': 5, 'errors': 0, '429': 0} 14.6s
+2026-12-26T21:55:28-0500 SIGNAL R-band/R CUBA 2A4q9GzgRHo8MQr79nHxEe9cd2Ecc9aSnF5Y76HSpTYW mc=130955 liq=189071 m5=424074 mcap_outside_R_range_300k-5M(below);event_unconfirmed(research must verify novel event+catalyst tree)
+2026-12-26T21:55:28-0500 SIGNAL A-nearmiss/A MEOWCIA rbCxVXkYJGTCzmt3YTusQTCy63UmnTHoboXM9eGpump mc=2664624 liq=118253 m5=27755 vol5m<50k;catalyst=unverified
+2026-12-26T21:55:28-0500 SIGNAL R-band/R TAPP 4veAdPwvLtQAgjesroQgWtrfkMvriXHTyhiczu1EjTkf mc=113755 liq=48426 m5=4002 mcap_outside_R_range_300k-5M(below);event_unconfirmed(research must verify novel event+catalyst tree)
+2026-12-26T21:55:28-0500 SIGNAL R-band/R CatCursor 8nvb91gRtQXC73HpwTGSJu74iiCGsHQacApUtsrHpump mc=116373 liq=21981 m5=2543 mcap_outside_R_range_300k-5M(below);event_unconfirmed(research must verify novel event+catalyst tree)
+2026-12-26T21:55:28-0500 SIGNAL R-band/R JOB 9Pq7aLAbhDG2tTnS22cm6kuysZVcZpLFE368HWuypump mc=209035 liq=68165 m5=2225 mcap_outside_R_range_300k-5M(below);event_unconfirmed(research must verify novel event+catalyst tree)
+2026-12-26T21:55:28-0500 RUN ok seen=134 new=5 closed=11 open=22 total=3283 calls={'gecko': 5, 'dex': 5, 'errors': 0, '429': 0} 14.6s
