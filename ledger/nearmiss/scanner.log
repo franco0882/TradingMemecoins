@@ -3306,3 +3306,4 @@
 2026-12-28T13:15:35-0500 SIGNAL R-band/R SOULJA AJpLHDGQNv2yLDrKAz84YwxWcbhikFro2jc1pjy4zQxt mc=281138 liq=34254 m5=89186 mcap_outside_R_range_300k-5M(below);event_unconfirmed(research must verify novel event+catalyst tree)
 2026-12-28T13:15:35-0500 SIGNAL R-band/R US.CUBA 4Yss7qXR8qWz3zvhcANqsucVfi83fWP46D7bno6gD1oU mc=100787 liq=165311 m5=552 mcap_outside_R_range_300k-5M(below);event_unconfirmed(research must verify novel event+catalyst tree)
 2026-12-28T13:15:35-0500 RUN ok seen=107 new=2 closed=1 open=26 total=3373 calls={'gecko': 5, 'dex': 5, 'errors': 0, '429': 0} 14.8s
+2026-12-28T13:20:35-0500 RUN ok seen=111 new=0 closed=2 open=24 total=3373 calls={'gecko': 5, 'dex': 5, 'errors': 0, '429': 0} 14.6s
