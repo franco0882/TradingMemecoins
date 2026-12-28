@@ -3280,3 +3280,10 @@
 2026-12-28T02:30:02-0500 SIGNAL R-band/R CTO 8UN2oSjtNjALbepuy9BvKnTr7dngSSKmgtZyr41hczAC mc=101767 liq=21650 m5=23588 mcap_outside_R_range_300k-5M(below);event_unconfirmed(research must verify novel event+catalyst tree)
 2026-12-28T02:30:02-0500 SIGNAL R-band/R baton Hg5Ja55T5wESq4vyFoiVCMeHXtGyVA69X2UHq8hgpump mc=5105907 liq=382871 m5=3129 mcap_outside_R_range_300k-5M(above);event_unconfirmed(research must verify novel event+catalyst tree)
 2026-12-28T02:30:02-0500 RUN ok seen=111 new=4 closed=5 open=22 total=3354 calls={'gecko': 5, 'dex': 5, 'errors': 0, '429': 0} 15.0s
+2026-12-28T02:35:35-0500 SIGNAL FULL-PASS/A 2027 48NRXGPUz8oVsqiNcN4whBzEMqDcj7Xj3ZhxiDm8vVtp mc=314307 liq=100389 m5=216883 none_quant(all A volume/liquidity/price gates pass); catalyst=unverified(<10min X event not checked)
+2026-12-28T02:35:35-0500 SIGNAL FULL-PASS/A 2027 8LfGm2V7n27JRxdNuJsWoWJxHCwtDGZUxU3SU1wpump mc=746232 liq=60047 m5=71295 none_quant(all A volume/liquidity/price gates pass); catalyst=unverified(<10min X event not checked)
+2026-12-28T02:35:35-0500 SIGNAL A-nearmiss/A TENEO 52oLZkJ5taBJhUMrbgKTRPx81sNMKGtvytGkqUvQpump mc=72755 liq=59483 m5=41486 vol5m<50k;catalyst=unverified
+2026-12-28T02:35:35-0500 SIGNAL A-nearmiss/A XPAY GDUYtraDTx8MNbrZeEh21dDhkMjQQFih79EYvvPQpump mc=49657 liq=44734 m5=31646 vol5m<50k;catalyst=unverified
+2026-12-28T02:35:35-0500 SIGNAL A-nearmiss/A MEOWZILLA 7c7ztKGreYR7fYyQQDeK2EHFNmyJjydqeZBtcymSpump mc=1811825 liq=91728 m5=29834 vol5m<50k;catalyst=unverified
+2026-12-28T02:35:35-0500 SIGNAL R-band/R PCT 5kaXfQUep7LDEueG5emg2EwFyD6PaBCh2PRq3vcTpump mc=112215 liq=24326 m5=7175 mcap_outside_R_range_300k-5M(below);event_unconfirmed(research must verify novel event+catalyst tree)
+2026-12-28T02:35:35-0500 RUN ok seen=111 new=6 closed=1 open=27 total=3360 calls={'gecko': 5, 'dex': 5, 'errors': 0, '429': 0} 14.6s
