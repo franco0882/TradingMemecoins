@@ -3300,3 +3300,5 @@
 2026-12-28T13:03:31-0500 SIGNAL R-band/R pippin Dfh5DzRgSvvCFDoYc2ciTkMrbDfRKybA4SoFbPmApump mc=9755660 liq=2285139 m5=5230 mcap_outside_R_range_300k-5M(above);event_unconfirmed(research must verify novel event+catalyst tree)
 2026-12-28T13:03:31-0500 SIGNAL R-band/R ASC J6h9mua2Nszm3ZCUJU1EnSfUZ48yiYxKxcdnHShMxASC mc=185249 liq=72075 m5=2770 mcap_outside_R_range_300k-5M(below);event_unconfirmed(research must verify novel event+catalyst tree)
 2026-12-28T13:03:31-0500 RUN ok seen=106 new=8 closed=8 open=27 total=3370 calls={'gecko': 5, 'dex': 5, 'errors': 0, '429': 0} 14.6s
+2026-12-28T13:05:35-0500 SIGNAL A-nearmiss/A Snape 4xiJeoxuZxuHURTLWfWtvbNdbhz1kEAPjPh7s7Zcpump mc=877955 liq=69071 m5=33274 vol5m<50k;catalyst=unverified
+2026-12-28T13:05:35-0500 RUN ok seen=105 new=1 closed=3 open=25 total=3371 calls={'gecko': 5, 'dex': 5, 'errors': 0, '429': 0} 14.9s
