@@ -3302,3 +3302,4 @@
 2026-12-28T13:03:31-0500 RUN ok seen=106 new=8 closed=8 open=27 total=3370 calls={'gecko': 5, 'dex': 5, 'errors': 0, '429': 0} 14.6s
 2026-12-28T13:05:35-0500 SIGNAL A-nearmiss/A Snape 4xiJeoxuZxuHURTLWfWtvbNdbhz1kEAPjPh7s7Zcpump mc=877955 liq=69071 m5=33274 vol5m<50k;catalyst=unverified
 2026-12-28T13:05:35-0500 RUN ok seen=105 new=1 closed=3 open=25 total=3371 calls={'gecko': 5, 'dex': 5, 'errors': 0, '429': 0} 14.9s
+2026-12-28T13:10:35-0500 RUN ok seen=108 new=0 closed=0 open=25 total=3371 calls={'gecko': 5, 'dex': 5, 'errors': 0, '429': 0} 14.6s
