@@ -3345,3 +3345,10 @@
 2026-12-29T04:05:35-0500 RUN ok seen=111 new=2 closed=0 open=30 total=3400 calls={'gecko': 5, 'dex': 5, 'errors': 0, '429': 0} 14.6s
 2026-12-29T04:10:35-0500 SIGNAL B-shadow/B QUANT HhJkbcquADvFfQzjhTEuVz6HpJ7kFw33mjaezqYwZny4 mc=23230 liq=25788 m5=14513 regime:B_paused_in_COLD;age_basis=pool
 2026-12-29T04:10:35-0500 RUN ok seen=115 new=1 closed=1 open=30 total=3401 calls={'gecko': 5, 'dex': 5, 'errors': 0, '429': 0} 14.6s
+2026-12-29T11:49:49-0500 SIGNAL R-band/R QUANT bZjKEkLJ6YSpRWgE9ASgxCXh5rCHMwCChtqxPiPJ7Fa mc=194099 liq=127641 m5=239386 mcap_outside_R_range_300k-5M(below);event_unconfirmed(research must verify novel event+catalyst tree)
+2026-12-29T11:49:49-0500 SIGNAL A-nearmiss/A 2028 DomJ37bn16GivmeJDdapg9CHFt3tfmfesCf61MhMpump mc=73794 liq=17289 m5=30490 vol5m<50k;liq<30k;catalyst=unverified
+2026-12-29T11:49:49-0500 SIGNAL B-shadow/B 2028 DomJ37bn16GivmeJDdapg9CHFt3tfmfesCf61MhMpump mc=73794 liq=17289 m5=30490 regime:B_paused_in_COLD;age_basis=pool
+2026-12-29T11:49:49-0500 SIGNAL R-band/R MOLLOP 6cRne8Uz2BaSkks1af4U7FMZCB9VjHNRmbbeENxxpump mc=160771 liq=28770 m5=13799 mcap_outside_R_range_300k-5M(below);event_unconfirmed(research must verify novel event+catalyst tree)
+2026-12-29T11:49:49-0500 SIGNAL R-band/R WOFL EhxwYnkgFB5aJcU7xeR9toJk9tk8PGKSSzpA96UgiFhX mc=230153 liq=31808 m5=1471 mcap_outside_R_range_300k-5M(below);event_unconfirmed(research must verify novel event+catalyst tree)
+2026-12-29T11:49:49-0500 SIGNAL R-band/R OBLIT 6tnF34oy1V414TLG5ESR7k1JpfVVgtUe2BgCVFh2rKgR mc=212223 liq=38652 m5=509 mcap_outside_R_range_300k-5M(below);event_unconfirmed(research must verify novel event+catalyst tree)
+2026-12-29T11:49:49-0500 RUN ok seen=104 new=6 closed=11 open=25 total=3407 calls={'gecko': 5, 'dex': 5, 'errors': 0, '429': 0} 14.6s
