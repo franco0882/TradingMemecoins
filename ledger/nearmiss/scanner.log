@@ -3314,3 +3314,4 @@
 2026-12-28T20:47:30-0500 RUN ok seen=110 new=4 closed=5 open=23 total=3377 calls={'gecko': 5, 'dex': 5, 'errors': 0, '429': 0} 14.6s
 2026-12-28T20:50:35-0500 SIGNAL B-shadow/B GI CNTsDXMvx34x4okzLTz7kRa8L2CdbpC3UvMsmc1jtgDS mc=79128 liq=55740 m5=84571 regime:B_paused_in_COLD;age_basis=pool
 2026-12-28T20:50:35-0500 RUN ok seen=108 new=1 closed=0 open=24 total=3378 calls={'gecko': 5, 'dex': 5, 'errors': 0, '429': 0} 14.6s
+2026-12-28T20:55:35-0500 RUN ok seen=108 new=0 closed=1 open=23 total=3378 calls={'gecko': 5, 'dex': 5, 'errors': 0, '429': 0} 14.6s
