@@ -3382,3 +3382,4 @@
 2026-12-29T17:28:18-0500 RUN ok seen=109 new=8 closed=12 open=33 total=3430 calls={'gecko': 5, 'dex': 5, 'errors': 0, '429': 0} 14.6s
 2026-12-29T17:30:35-0500 RUN ok seen=106 new=0 closed=0 open=33 total=3430 calls={'gecko': 5, 'dex': 5, 'errors': 0, '429': 0} 14.7s
 2026-12-29T17:35:35-0500 RUN ok seen=107 new=0 closed=0 open=33 total=3430 calls={'gecko': 5, 'dex': 5, 'errors': 0, '429': 0} 14.6s
+2026-12-29T17:40:35-0500 RUN ok seen=108 new=0 closed=2 open=31 total=3430 calls={'gecko': 5, 'dex': 5, 'errors': 0, '429': 0} 14.6s
