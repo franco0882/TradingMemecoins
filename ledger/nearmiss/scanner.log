@@ -3323,3 +3323,6 @@
 2026-12-28T21:00:35-0500 SIGNAL A-nearmiss/A 2027 8LfGm2V7n27JRxdNuJsWoWJxHCwtDGZUxU3SU1wpump mc=1023086 liq=80755 m5=29701 vol5m<50k;catalyst=unverified
 2026-12-28T21:00:35-0500 SIGNAL R-band/R PQC 4J25bpU9TrD1AgFw1d8V2nu3BeF2mH4TaxDHydZGaUgW mc=150660 liq=27638 m5=0 mcap_outside_R_range_300k-5M(below);event_unconfirmed(research must verify novel event+catalyst tree)
 2026-12-28T21:00:35-0500 RUN ok seen=107 new=7 closed=0 open=30 total=3385 calls={'gecko': 5, 'dex': 5, 'errors': 0, '429': 0} 14.7s
+2026-12-28T21:05:35-0500 SIGNAL FULL-PASS/A warcoin 65CeyjZxWkvCAoES5yLThqsLfuhpyFaUdTnLdEqHpump mc=597347 liq=53081 m5=66098 none_quant(all A volume/liquidity/price gates pass); catalyst=unverified(<10min X event not checked)
+2026-12-28T21:05:35-0500 SIGNAL B-shadow/B CLANK 6jQc5gPrhEQwQFztyvhNMTdJABNmdzYVWu95cKaVpump mc=90014 liq=18972 m5=40456 regime:B_paused_in_COLD;age_basis=pool
+2026-12-28T21:05:35-0500 RUN ok seen=112 new=2 closed=4 open=28 total=3387 calls={'gecko': 5, 'dex': 5, 'errors': 0, '429': 0} 14.6s
