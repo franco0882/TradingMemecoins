@@ -3352,3 +3352,6 @@
 2026-12-29T11:49:49-0500 SIGNAL R-band/R WOFL EhxwYnkgFB5aJcU7xeR9toJk9tk8PGKSSzpA96UgiFhX mc=230153 liq=31808 m5=1471 mcap_outside_R_range_300k-5M(below);event_unconfirmed(research must verify novel event+catalyst tree)
 2026-12-29T11:49:49-0500 SIGNAL R-band/R OBLIT 6tnF34oy1V414TLG5ESR7k1JpfVVgtUe2BgCVFh2rKgR mc=212223 liq=38652 m5=509 mcap_outside_R_range_300k-5M(below);event_unconfirmed(research must verify novel event+catalyst tree)
 2026-12-29T11:49:49-0500 RUN ok seen=104 new=6 closed=11 open=25 total=3407 calls={'gecko': 5, 'dex': 5, 'errors': 0, '429': 0} 14.6s
+2026-12-29T11:50:59-0500 SIGNAL FULL-PASS/A US.CUBA B4fHqLbxZxgi9B3mpCnufqSRsuag1ECYyu4ejE6MRBwH mc=97197 liq=159921 m5=450806 none_quant(all A volume/liquidity/price gates pass); catalyst=unverified(<10min X event not checked)
+2026-12-29T11:50:59-0500 SIGNAL B-shadow/B US.CUBA B4fHqLbxZxgi9B3mpCnufqSRsuag1ECYyu4ejE6MRBwH mc=97197 liq=159921 m5=450806 regime:B_paused_in_COLD;age_basis=pool
+2026-12-29T11:50:59-0500 RUN ok seen=100 new=2 closed=0 open=27 total=3409 calls={'gecko': 7, 'dex': 5, 'errors': 0, '429': 2} 38.7s

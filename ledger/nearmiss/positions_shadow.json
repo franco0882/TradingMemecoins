@@ -1,5 +1,5 @@
 {
- "updated_et": "2026-12-29T11:49:49-0500",
+ "updated_et": "2026-12-29T11:50:59-0500",
  "positions": [
   {
    "row_id": "NM1795028435-ERiM8N-R",
@@ -301,10 +301,10 @@
    "realized": 0.0,
    "tp_done": [],
    "stop_px": 5.9032e-05,
-   "peak": 7.379e-05,
+   "peak": 8.688e-05,
    "low": 7.379e-05,
    "trailing": false,
-   "reached_10": false
+   "reached_10": true
   },
   {
    "row_id": "NM1798562989-DomJ37-B",
@@ -315,10 +315,10 @@
    "realized": 0.0,
    "tp_done": [],
    "stop_px": 5.1652999999999995e-05,
-   "peak": 7.379e-05,
+   "peak": 8.688e-05,
    "low": 7.379e-05,
    "trailing": false,
-   "reached_10": false
+   "reached_10": true
   },
   {
    "row_id": "NM1798562989-6cRne8-R",
@@ -344,7 +344,7 @@
    "tp_done": [],
    "stop_px": 0.00013806,
    "peak": 0.0002301,
-   "low": 0.0002301,
+   "low": 0.0002297,
    "trailing": false,
    "reached_10": false
   },
@@ -359,6 +359,34 @@
    "stop_px": 0.00012859442051211503,
    "peak": 0.0002143240341868584,
    "low": 0.0002143240341868584,
+   "trailing": false,
+   "reached_10": false
+  },
+  {
+   "row_id": "NM1798563059-B4fHqL-A",
+   "lane": "A",
+   "entry": 9.812108604593676e-05,
+   "t0": 1798563059.9609735,
+   "rem": 1.0,
+   "realized": 0.0,
+   "tp_done": [],
+   "stop_px": 7.849686883674941e-05,
+   "peak": 9.812108604593676e-05,
+   "low": 9.812108604593676e-05,
+   "trailing": false,
+   "reached_10": false
+  },
+  {
+   "row_id": "NM1798563059-B4fHqL-B",
+   "lane": "B",
+   "entry": 9.812108604593676e-05,
+   "t0": 1798563059.9609735,
+   "rem": 1.0,
+   "realized": 0.0,
+   "tp_done": [],
+   "stop_px": 6.868476023215573e-05,
+   "peak": 9.812108604593676e-05,
+   "low": 9.812108604593676e-05,
    "trailing": false,
    "reached_10": false
   }
