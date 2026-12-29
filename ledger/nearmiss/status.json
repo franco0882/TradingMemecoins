@@ -1,13 +1,13 @@
 {
- "last_run_et": "2026-12-29T17:30:35-0500",
- "duration_s": 14.7,
+ "last_run_et": "2026-12-29T17:35:35-0500",
+ "duration_s": 14.6,
  "calls": {
   "gecko": 5,
   "dex": 5,
   "errors": 0,
   "429": 0
  },
- "tokens_seen": 106,
+ "tokens_seen": 107,
  "new_rows": 0,
  "new_by_class": {},
  "skipped_by_cap": 0,
@@ -16,5 +16,5 @@
  "open_positions": 33,
  "closed_total": 3397,
  "errors_this_run": 0,
- "pid": 2389
+ "pid": 2466
 }
