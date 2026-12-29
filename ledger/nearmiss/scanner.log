@@ -3364,3 +3364,7 @@
 2026-12-29T11:55:35-0500 SIGNAL B-shadow/B TENEO Ertpg4zHSESvvwDmv1WLv7h8BpypZLLjTi2DDFnEpump mc=36214 liq=35522 m5=10998 regime:B_paused_in_COLD;age_basis=pool
 2026-12-29T11:55:35-0500 SIGNAL B-shadow/B VAR 8pJJtioqHtwwAJjB8YKB3RZeWWJaqiKuwijzhXwqpump mc=38486 liq=36552 m5=10861 regime:B_paused_in_COLD;age_basis=pool
 2026-12-29T11:55:35-0500 RUN ok seen=100 new=8 closed=0 open=35 total=3417 calls={'gecko': 5, 'dex': 5, 'errors': 0, '429': 0} 14.6s
+2026-12-29T12:00:35-0500 SIGNAL R-band/R US.CUBA B4fHqLbxZxgi9B3mpCnufqSRsuag1ECYyu4ejE6MRBwH mc=100222 liq=164660 m5=443205 mcap_outside_R_range_300k-5M(below);event_unconfirmed(research must verify novel event+catalyst tree)
+2026-12-29T12:00:35-0500 SIGNAL R-band/R ZOE 5pbdDuWqwkYP162YLAL8zfyx1vRh72teC7jXeccEpump mc=126664 liq=22978 m5=10528 mcap_outside_R_range_300k-5M(below);event_unconfirmed(research must verify novel event+catalyst tree)
+2026-12-29T12:00:35-0500 SIGNAL R-band/R ZEC BWrLS6oLNidj8i8Sm8KgcuEBYRJ8kS3LyYELwGBR37xq mc=109364 liq=22254 m5=9875 mcap_outside_R_range_300k-5M(below);event_unconfirmed(research must verify novel event+catalyst tree)
+2026-12-29T12:00:35-0500 RUN ok seen=98 new=3 closed=0 open=38 total=3420 calls={'gecko': 5, 'dex': 5, 'errors': 0, '429': 0} 14.7s
