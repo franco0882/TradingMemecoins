@@ -3368,3 +3368,6 @@
 2026-12-29T12:00:35-0500 SIGNAL R-band/R ZOE 5pbdDuWqwkYP162YLAL8zfyx1vRh72teC7jXeccEpump mc=126664 liq=22978 m5=10528 mcap_outside_R_range_300k-5M(below);event_unconfirmed(research must verify novel event+catalyst tree)
 2026-12-29T12:00:35-0500 SIGNAL R-band/R ZEC BWrLS6oLNidj8i8Sm8KgcuEBYRJ8kS3LyYELwGBR37xq mc=109364 liq=22254 m5=9875 mcap_outside_R_range_300k-5M(below);event_unconfirmed(research must verify novel event+catalyst tree)
 2026-12-29T12:00:35-0500 RUN ok seen=98 new=3 closed=0 open=38 total=3420 calls={'gecko': 5, 'dex': 5, 'errors': 0, '429': 0} 14.7s
+2026-12-29T12:05:36-0500 SIGNAL FULL-PASS/A SPCX SPCXxcqXj6e5dJDVNovHN8744zkbhM2bYudU45BimGb mc=17020481 liq=2328183 m5=54242 none_quant(all A volume/liquidity/price gates pass); catalyst=unverified(<10min X event not checked)
+2026-12-29T12:05:36-0500 SIGNAL B-shadow/B ZOE 5pbdDuWqwkYP162YLAL8zfyx1vRh72teC7jXeccEpump mc=128448 liq=23310 m5=14785 regime:B_paused_in_COLD;age_basis=pool
+2026-12-29T12:05:36-0500 RUN ok seen=104 new=2 closed=3 open=37 total=3422 calls={'gecko': 5, 'dex': 5, 'errors': 0, '429': 0} 14.7s
