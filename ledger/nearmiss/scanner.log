@@ -3371,3 +3371,12 @@
 2026-12-29T12:05:36-0500 SIGNAL FULL-PASS/A SPCX SPCXxcqXj6e5dJDVNovHN8744zkbhM2bYudU45BimGb mc=17020481 liq=2328183 m5=54242 none_quant(all A volume/liquidity/price gates pass); catalyst=unverified(<10min X event not checked)
 2026-12-29T12:05:36-0500 SIGNAL B-shadow/B ZOE 5pbdDuWqwkYP162YLAL8zfyx1vRh72teC7jXeccEpump mc=128448 liq=23310 m5=14785 regime:B_paused_in_COLD;age_basis=pool
 2026-12-29T12:05:36-0500 RUN ok seen=104 new=2 closed=3 open=37 total=3422 calls={'gecko': 5, 'dex': 5, 'errors': 0, '429': 0} 14.7s
+2026-12-29T17:28:18-0500 SIGNAL R-band/R 2027 8d7sa9kMbCAvDtw4TeqUSnu4PA8nyxQoiVqQbej5r4j6 mc=103498 liq=169521 m5=208719 mcap_outside_R_range_300k-5M(below);event_unconfirmed(research must verify novel event+catalyst tree)
+2026-12-29T17:28:18-0500 SIGNAL R-band/R UAI DM3xtyV85y7rHGTu8d5fxe27Tfk2cqBKbiEzoKZDXfun mc=209949 liq=198686 m5=187162 mcap_outside_R_range_300k-5M(below);event_unconfirmed(research must verify novel event+catalyst tree)
+2026-12-29T17:28:18-0500 SIGNAL A-nearmiss/A 2027 GUXxtLxzx4WDJjgJA2mtJayJdvADUudVrqHahTmkpump mc=430907 liq=43633 m5=26009 vol5m<50k;catalyst=unverified
+2026-12-29T17:28:18-0500 SIGNAL R-band/R MEME2027 6pFHKEQdGizPEnA4dtjKUAcYDEazcFEYnRDD9tmMpump mc=165624 liq=36264 m5=14361 mcap_outside_R_range_300k-5M(below);event_unconfirmed(research must verify novel event+catalyst tree)
+2026-12-29T17:28:18-0500 SIGNAL B-shadow/B BRIAN GNTBQdEjoRZfxFeXJQJSw5rUXZtXqgfYzL1jZnhBpump mc=142291 liq=23778 m5=13634 regime:B_paused_in_COLD;age_basis=pool
+2026-12-29T17:28:18-0500 SIGNAL R-band/R BRIAN GNTBQdEjoRZfxFeXJQJSw5rUXZtXqgfYzL1jZnhBpump mc=142291 liq=23778 m5=13634 mcap_outside_R_range_300k-5M(below);event_unconfirmed(research must verify novel event+catalyst tree)
+2026-12-29T17:28:18-0500 SIGNAL B-shadow/B ETCHD 8uJPBSaXhVc4dHwN2GCSv4s5guHfNTdg6x3WnPHfsFBk mc=36510 liq=15755 m5=10468 regime:B_paused_in_COLD;age_basis=pool
+2026-12-29T17:28:18-0500 SIGNAL R-band/R HOGWARTS kwD1EmJwCxw7McLoQ3ayQh4zjBHZzXBqULGQGtJpump mc=257772 liq=72324 m5=2827 mcap_outside_R_range_300k-5M(below);event_unconfirmed(research must verify novel event+catalyst tree)
+2026-12-29T17:28:18-0500 RUN ok seen=109 new=8 closed=12 open=33 total=3430 calls={'gecko': 5, 'dex': 5, 'errors': 0, '429': 0} 14.6s
