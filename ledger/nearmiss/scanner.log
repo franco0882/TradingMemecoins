@@ -3343,3 +3343,5 @@
 2026-12-29T04:05:35-0500 SIGNAL FULL-PASS/A CATCASH ErdaJHY6Btu9ZhD3GBMgk8xv9Mogdz1TXT5G5REn6FF2 mc=77091 liq=139931 m5=285428 none_quant(all A volume/liquidity/price gates pass); catalyst=unverified(<10min X event not checked)
 2026-12-29T04:05:35-0500 SIGNAL B-shadow/B CATCASH ErdaJHY6Btu9ZhD3GBMgk8xv9Mogdz1TXT5G5REn6FF2 mc=77091 liq=139931 m5=285428 regime:B_paused_in_COLD;age_basis=pool
 2026-12-29T04:05:35-0500 RUN ok seen=111 new=2 closed=0 open=30 total=3400 calls={'gecko': 5, 'dex': 5, 'errors': 0, '429': 0} 14.6s
+2026-12-29T04:10:35-0500 SIGNAL B-shadow/B QUANT HhJkbcquADvFfQzjhTEuVz6HpJ7kFw33mjaezqYwZny4 mc=23230 liq=25788 m5=14513 regime:B_paused_in_COLD;age_basis=pool
+2026-12-29T04:10:35-0500 RUN ok seen=115 new=1 closed=1 open=30 total=3401 calls={'gecko': 5, 'dex': 5, 'errors': 0, '429': 0} 14.6s
