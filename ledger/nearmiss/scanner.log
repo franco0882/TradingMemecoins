@@ -3383,3 +3383,6 @@
 2026-12-29T17:30:35-0500 RUN ok seen=106 new=0 closed=0 open=33 total=3430 calls={'gecko': 5, 'dex': 5, 'errors': 0, '429': 0} 14.7s
 2026-12-29T17:35:35-0500 RUN ok seen=107 new=0 closed=0 open=33 total=3430 calls={'gecko': 5, 'dex': 5, 'errors': 0, '429': 0} 14.6s
 2026-12-29T17:40:35-0500 RUN ok seen=108 new=0 closed=2 open=31 total=3430 calls={'gecko': 5, 'dex': 5, 'errors': 0, '429': 0} 14.6s
+2026-12-29T17:45:35-0500 SIGNAL FULL-PASS/A Max DBnPnstQcwkPc4GHu3attE75SpTPq1wR87dvJhcTpump mc=1204916 liq=72480 m5=77463 none_quant(all A volume/liquidity/price gates pass); catalyst=unverified(<10min X event not checked)
+2026-12-29T17:45:35-0500 SIGNAL B-shadow/B FOLIO HTMk8TZcSYAXjVTQc8zN9FJXHwfrsSLbarWfK5qgpump mc=34922 liq=34468 m5=10761 regime:B_paused_in_COLD;age_basis=pool
+2026-12-29T17:45:35-0500 RUN ok seen=108 new=2 closed=2 open=31 total=3432 calls={'gecko': 5, 'dex': 5, 'errors': 0, '429': 0} 14.6s
