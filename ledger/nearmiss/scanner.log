@@ -3326,3 +3326,10 @@
 2026-12-28T21:05:35-0500 SIGNAL FULL-PASS/A warcoin 65CeyjZxWkvCAoES5yLThqsLfuhpyFaUdTnLdEqHpump mc=597347 liq=53081 m5=66098 none_quant(all A volume/liquidity/price gates pass); catalyst=unverified(<10min X event not checked)
 2026-12-28T21:05:35-0500 SIGNAL B-shadow/B CLANK 6jQc5gPrhEQwQFztyvhNMTdJABNmdzYVWu95cKaVpump mc=90014 liq=18972 m5=40456 regime:B_paused_in_COLD;age_basis=pool
 2026-12-28T21:05:35-0500 RUN ok seen=112 new=2 closed=4 open=28 total=3387 calls={'gecko': 5, 'dex': 5, 'errors': 0, '429': 0} 14.6s
+2026-12-29T03:51:44-0500 SIGNAL FULL-PASS/A Hedwig 8MQi6k6h3EqftsNCxRpps1ktyLAN9VA3WELZcRjHYq1X mc=758206 liq=173384 m5=276926 none_quant(all A volume/liquidity/price gates pass); catalyst=unverified(<10min X event not checked)
+2026-12-29T03:51:44-0500 SIGNAL R-band/R WUF 7arUCAkCJEdfGRQBDHYt43cgxMa6w9Da2yJQHU2mpump mc=104478 liq=20678 m5=50844 mcap_outside_R_range_300k-5M(below);event_unconfirmed(research must verify novel event+catalyst tree)
+2026-12-29T03:51:44-0500 SIGNAL R-band/R MALFOID tbyJpEkVBWeDEsCLmrctGvtKCPRpKWARdTnhysepump mc=189556 liq=42100 m5=28953 mcap_outside_R_range_300k-5M(below);event_unconfirmed(research must verify novel event+catalyst tree)
+2026-12-29T03:51:44-0500 SIGNAL B-shadow/B PINU GDXAzJ9w991HcYvHsH4xfLR7Rec89RMv3b6tqxYbpump mc=65129 liq=15616 m5=18604 regime:B_paused_in_COLD;age_basis=pool
+2026-12-29T03:51:44-0500 SIGNAL R-band/R CLANK 6jQc5gPrhEQwQFztyvhNMTdJABNmdzYVWu95cKaVpump mc=143498 liq=25661 m5=15466 mcap_outside_R_range_300k-5M(below);event_unconfirmed(research must verify novel event+catalyst tree)
+2026-12-29T03:51:44-0500 SIGNAL R-band/R FIDEL 4DQuaTikwvKPQVm6rnsAz6WuccXS6tLgdhsyNguupump mc=161219 liq=30849 m5=14639 mcap_outside_R_range_300k-5M(below);event_unconfirmed(research must verify novel event+catalyst tree)
+2026-12-29T03:51:44-0500 RUN ok seen=114 new=6 closed=10 open=24 total=3393 calls={'gecko': 5, 'dex': 5, 'errors': 0, '429': 0} 14.6s

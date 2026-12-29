@@ -6,7 +6,7 @@
  "positions": [],
  "next_id": 224,
  "created_et": "2026-11-18T15:40:35-0500",
- "updated_et": "2026-12-28T21:05:35-0500",
+ "updated_et": "2026-12-29T03:51:44-0500",
  "open_count": 0,
  "open_ids": [],
  "bankroll_sol": 0.072679,
@@ -25,7 +25,7 @@
   "reentry_cooldown_h": 6
  },
  "watch_mode": "off",
- "last_run_t": 1798509935.5477762,
+ "last_run_t": 1798534304.5198166,
  "f_realized_pnl_sol": -0.229904,
  "f_bankroll_sol": 0.770096,
  "f_start_bankroll": 1.0,
@@ -43,7 +43,7 @@
   "clone_minlen": 4
  },
  "bandit": {
-  "updated_et": "2026-12-28T21:05:35-0500",
+  "updated_et": "2026-12-29T03:51:44-0500",
   "method": "thompson_gaussian_clean_net_pct",
   "min_share": 0.15,
   "min_cap": 3,
@@ -52,7 +52,7 @@
     "n_clean": 11,
     "post_mean": -8.24,
     "post_sd": 6.93,
-    "p_best": 0.912,
+    "p_best": 0.913,
     "share": 0.789,
     "day_cap": 24
    },
@@ -84,16 +84,16 @@
     "n_clean": 4,
     "post_mean": -8.69,
     "post_sd": 11.11,
-    "p_best": 0.482,
-    "share": 0.487,
+    "p_best": 0.48,
+    "share": 0.486,
     "day_cap": 15
    },
    "A-NEARMISS-V4": {
     "n_clean": 3,
     "post_mean": -7.67,
     "post_sd": 15.77,
-    "p_best": 0.518,
-    "share": 0.513,
+    "p_best": 0.52,
+    "share": 0.514,
     "day_cap": 15
    }
   }
