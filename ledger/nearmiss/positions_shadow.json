@@ -1,5 +1,5 @@
 {
- "updated_et": "2026-12-30T18:00:59-0500",
+ "updated_et": "2026-12-30T18:05:35-0500",
  "positions": [
   {
    "row_id": "NM1795028435-ERiM8N-R",
@@ -215,7 +215,7 @@
    "tp_done": [],
    "stop_px": 0.0001798126106912715,
    "peak": 0.0003000505721757877,
-   "low": 0.0002177,
+   "low": 0.00021586715335449917,
    "trailing": false,
    "reached_10": false
   },
@@ -245,7 +245,7 @@
     1
    ],
    "stop_px": 0.00026802627239407473,
-   "peak": 0.0007047503082755064,
+   "peak": 0.0007163829922315444,
    "low": 0.00026802627239407473,
    "trailing": true,
    "reached_10": true
@@ -262,7 +262,7 @@
     1
    ],
    "stop_px": 0.00016081576343644484,
-   "peak": 0.0007047503082755064,
+   "peak": 0.0007163829922315444,
    "low": 0.00026802627239407473,
    "trailing": false,
    "reached_10": true
@@ -276,7 +276,7 @@
    "realized": 0.0,
    "tp_done": [],
    "stop_px": 0.0004986462596411929,
-   "peak": 0.0008212845750925585,
+   "peak": 0.0008254299877276269,
    "low": 0.0006233078245514911,
    "trailing": false,
    "reached_10": true
@@ -335,7 +335,7 @@
    "realized": 0.0,
    "tp_done": [],
    "stop_px": 7.035739454215554e-05,
-   "peak": 0.00011744768341915875,
+   "peak": 0.00012026787810632304,
    "low": 0.00011726232423692591,
    "trailing": false,
    "reached_10": false
@@ -349,10 +349,10 @@
    "realized": 0.0,
    "tp_done": [],
    "stop_px": 0.0001845439340183369,
-   "peak": 0.0003075732233638948,
+   "peak": 0.0003466,
    "low": 0.00030385238558553265,
    "trailing": false,
-   "reached_10": false
+   "reached_10": true
   },
   {
    "row_id": "NM1798671558-AedmiN-A",
@@ -363,10 +363,10 @@
    "realized": 0.0,
    "tp_done": [],
    "stop_px": 8.448e-05,
-   "peak": 0.0001056,
+   "peak": 0.0001184,
    "low": 9.909e-05,
    "trailing": false,
-   "reached_10": false
+   "reached_10": true
   },
   {
    "row_id": "NM1798671558-AedmiN-B",
@@ -377,10 +377,10 @@
    "realized": 0.0,
    "tp_done": [],
    "stop_px": 7.392e-05,
-   "peak": 0.0001056,
+   "peak": 0.0001184,
    "low": 9.909e-05,
    "trailing": false,
-   "reached_10": false
+   "reached_10": true
   },
   {
    "row_id": "NM1798671558-AedmiN-R",
@@ -391,10 +391,10 @@
    "realized": 0.0,
    "tp_done": [],
    "stop_px": 6.336e-05,
-   "peak": 0.0001056,
+   "peak": 0.0001184,
    "low": 9.909e-05,
    "trailing": false,
-   "reached_10": false
+   "reached_10": true
   },
   {
    "row_id": "NM1798671558-3dCmpC-B",
@@ -425,20 +425,6 @@
    "reached_10": false
   },
   {
-   "row_id": "NM1798671558-FECtJt-R",
-   "lane": "R",
-   "entry": 0.0001535076695781065,
-   "t0": 1798671558.723153,
-   "rem": 1.0,
-   "realized": 0.0,
-   "tp_done": [],
-   "stop_px": 9.21046017468639e-05,
-   "peak": 0.00018741907887891528,
-   "low": 0.0001535076695781065,
-   "trailing": false,
-   "reached_10": true
-  },
-  {
    "row_id": "NM1798671558-8WhVKG-R",
    "lane": "R",
    "entry": 0.0001937,
@@ -447,24 +433,10 @@
    "realized": 0.0,
    "tp_done": [],
    "stop_px": 0.00011622,
-   "peak": 0.0002095,
+   "peak": 0.000286,
    "low": 0.0001937,
    "trailing": false,
-   "reached_10": false
-  },
-  {
-   "row_id": "NM1798671558-9wmeF2-R",
-   "lane": "R",
-   "entry": 0.00011502151208619691,
-   "t0": 1798671558.723153,
-   "rem": 1.0,
-   "realized": 0.0,
-   "tp_done": [],
-   "stop_px": 6.901290725171815e-05,
-   "peak": 0.00011502151208619691,
-   "low": 0.00010989911777750338,
-   "trailing": false,
-   "reached_10": false
+   "reached_10": true
   },
   {
    "row_id": "NM1798671558-FfGgRp-R",
@@ -476,7 +448,7 @@
    "tp_done": [],
    "stop_px": 7.728276504750851e-05,
    "peak": 0.00012880460841251419,
-   "low": 0.000127,
+   "low": 0.00011915547387259087,
    "trailing": false,
    "reached_10": false
   },
@@ -490,7 +462,7 @@
    "tp_done": [],
    "stop_px": 0.00012518014178740223,
    "peak": 0.0002127354765981356,
-   "low": 0.00020863356964567038,
+   "low": 0.00019535482748450243,
    "trailing": false,
    "reached_10": false
   },
@@ -518,7 +490,7 @@
    "tp_done": [],
    "stop_px": 0.0029114071314041545,
    "peak": 0.0036392589142551926,
-   "low": 0.0036392589142551926,
+   "low": 0.003520717452589199,
    "trailing": false,
    "reached_10": false
   }
