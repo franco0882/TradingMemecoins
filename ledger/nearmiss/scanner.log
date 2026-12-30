@@ -3407,3 +3407,8 @@
 2026-12-30T05:25:34-0500 SIGNAL A-nearmiss/A NOVA JCBChV1jM4bUmqRVym6c5SEdRRSgnjhcdudPbR6Hpump mc=25622 liq=31934 m5=47012 vol5m<50k;catalyst=unverified
 2026-12-30T05:25:34-0500 SIGNAL B-shadow/B NOVA JCBChV1jM4bUmqRVym6c5SEdRRSgnjhcdudPbR6Hpump mc=25622 liq=31934 m5=47012 regime:B_paused_in_COLD;age_basis=pool
 2026-12-30T05:25:34-0500 RUN ok seen=117 new=2 closed=0 open=22 total=3445 calls={'gecko': 5, 'dex': 5, 'errors': 0, '429': 0} 14.6s
+2026-12-30T05:30:34-0500 SIGNAL R-band/R three men 47G1REzd8jaEvZZ7oWsvtimXh1DfUobBHqBpZrojZvj3 mc=111408 liq=154208 m5=201561 mcap_outside_R_range_300k-5M(below);event_unconfirmed(research must verify novel event+catalyst tree)
+2026-12-30T05:30:34-0500 SIGNAL A-nearmiss/A MAX 54XPNsstD7vv8TozX6cJQAnZMNyo36GpJy382ngapump mc=517373 liq=48713 m5=34145 vol5m<50k;catalyst=unverified
+2026-12-30T05:30:34-0500 SIGNAL A-nearmiss/A Claudinator GGUBQzLJSHoKnWj8bTQFTG5cHKS8EM5DD8GjB1rzpump mc=653379 liq=80874 m5=32069 vol5m<50k;catalyst=unverified
+2026-12-30T05:30:34-0500 SIGNAL B-shadow/B VERITY 6ztN42qMWvG2mPs3mgYY8RTBKGUgLkMbSzWnuPeApump mc=91890 liq=19479 m5=11541 regime:B_paused_in_COLD;age_basis=pool
+2026-12-30T05:30:34-0500 RUN ok seen=118 new=4 closed=0 open=26 total=3449 calls={'gecko': 5, 'dex': 5, 'errors': 0, '429': 0} 14.6s
