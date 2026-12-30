@@ -3424,3 +3424,8 @@
 2026-12-30T12:46:30-0500 SIGNAL R-band/R mimbo 4rHDzksmiLC7Lr9T1uxim9bmFHz7d5Y4wNMWe67zpump mc=161778 liq=29239 m5=7789 mcap_outside_R_range_300k-5M(below);event_unconfirmed(research must verify novel event+catalyst tree)
 2026-12-30T12:46:30-0500 SIGNAL R-band/R 2028 DomJ37bn16GivmeJDdapg9CHFt3tfmfesCf61MhMpump mc=180010 liq=33808 m5=1545 mcap_outside_R_range_300k-5M(below);event_unconfirmed(research must verify novel event+catalyst tree)
 2026-12-30T12:46:30-0500 RUN ok seen=123 new=9 closed=9 open=27 total=3459 calls={'gecko': 5, 'dex': 5, 'errors': 0, '429': 0} 14.5s
+2026-12-30T12:50:35-0500 SIGNAL FULL-PASS/A HANDS 5kqtrm6C8wwger4uM8sYhVeExXwfrxVPQWr9EMFUAm2 mc=38865 liq=68316 m5=315052 none_quant(all A volume/liquidity/price gates pass); catalyst=unverified(<10min X event not checked)
+2026-12-30T12:50:35-0500 SIGNAL FULL-PASS/A FRONTIER 58QyXQ1UDgHh64EiTsCeevVM9cLPqBDNf3qZE6EdfUhZ mc=413131 liq=64897 m5=64224 none_quant(all A volume/liquidity/price gates pass); catalyst=unverified(<10min X event not checked)
+2026-12-30T12:50:35-0500 SIGNAL B-shadow/B HANDS 5kqtrm6C8wwger4uM8sYhVeExXwfrxVPQWr9EMFUAm2 mc=38865 liq=68316 m5=315052 regime:B_paused_in_COLD;age_basis=pool
+2026-12-30T12:50:35-0500 SIGNAL A-nearmiss/A MM 7LpRAe2eSVZeEtJkFJafofWxBL6w5Jt8ZqSLKey8pump mc=461376 liq=46786 m5=46808 vol5m<50k;catalyst=unverified
+2026-12-30T12:50:35-0500 RUN ok seen=117 new=4 closed=1 open=30 total=3463 calls={'gecko': 5, 'dex': 5, 'errors': 0, '429': 0} 14.6s
