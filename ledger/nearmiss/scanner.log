@@ -3412,3 +3412,5 @@
 2026-12-30T05:30:34-0500 SIGNAL A-nearmiss/A Claudinator GGUBQzLJSHoKnWj8bTQFTG5cHKS8EM5DD8GjB1rzpump mc=653379 liq=80874 m5=32069 vol5m<50k;catalyst=unverified
 2026-12-30T05:30:34-0500 SIGNAL B-shadow/B VERITY 6ztN42qMWvG2mPs3mgYY8RTBKGUgLkMbSzWnuPeApump mc=91890 liq=19479 m5=11541 regime:B_paused_in_COLD;age_basis=pool
 2026-12-30T05:30:34-0500 RUN ok seen=118 new=4 closed=0 open=26 total=3449 calls={'gecko': 5, 'dex': 5, 'errors': 0, '429': 0} 14.6s
+2026-12-30T05:35:35-0500 SIGNAL R-band/R VERITY 6ztN42qMWvG2mPs3mgYY8RTBKGUgLkMbSzWnuPeApump mc=116847 liq=22188 m5=9129 mcap_outside_R_range_300k-5M(below);event_unconfirmed(research must verify novel event+catalyst tree)
+2026-12-30T05:35:35-0500 RUN ok seen=119 new=1 closed=0 open=27 total=3450 calls={'gecko': 5, 'dex': 5, 'errors': 0, '429': 0} 14.6s

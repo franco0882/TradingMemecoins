@@ -16,22 +16,23 @@
    "realized": 0.0,
    "done_tps": [],
    "stop": 0.000543489556725,
-   "peak": 0.0006393994785,
+   "peak": 0.0006860931836649969,
    "low": 0.0006393994785,
    "trailing": false,
    "gap": 0,
-   "n": 0,
+   "n": 1,
    "trade_id": "L0225",
    "mint": "GGUBQzLJSHoKnWj8bTQFTG5cHKS8EM5DD8GjB1rzpump",
    "symbol": "Claudinator",
    "strategy": "A-NEARMISS-V4",
    "entry_liq": 80874.0,
-   "pool": "8HENqQoaGxJ3G9wgX1dgPB5X6YxpdYFzjK3nfZq2Giym"
+   "pool": "8HENqQoaGxJ3G9wgX1dgPB5X6YxpdYFzjK3nfZq2Giym",
+   "rug_strikes": 0
   }
  ],
  "next_id": 226,
  "created_et": "2026-11-18T15:40:35-0500",
- "updated_et": "2026-12-30T05:30:34-0500",
+ "updated_et": "2026-12-30T05:35:35-0500",
  "open_count": 0,
  "open_ids": [],
  "bankroll_sol": 0.072679,
@@ -50,7 +51,7 @@
   "reentry_cooldown_h": 6
  },
  "watch_mode": "off",
- "last_run_t": 1798626634.9179158,
+ "last_run_t": 1798626935.6465826,
  "f_realized_pnl_sol": -0.229904,
  "f_bankroll_sol": 0.770096,
  "f_start_bankroll": 1.0,
@@ -68,7 +69,7 @@
   "clone_minlen": 4
  },
  "bandit": {
-  "updated_et": "2026-12-30T05:30:34-0500",
+  "updated_et": "2026-12-30T05:35:35-0500",
   "method": "thompson_gaussian_clean_net_pct",
   "min_share": 0.15,
   "min_cap": 3,
@@ -137,7 +138,7 @@
   "open_ids": [
    "L0225"
   ],
-  "unrealized_pnl_sol": -0.000509,
+  "unrealized_pnl_sol": 0.000729,
   "deployed_sol": 0.016964,
   "closed_total": 91,
   "trades_total": 92,
