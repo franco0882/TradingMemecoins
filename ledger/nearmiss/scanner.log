@@ -3430,3 +3430,5 @@
 2026-12-30T12:50:35-0500 SIGNAL A-nearmiss/A MM 7LpRAe2eSVZeEtJkFJafofWxBL6w5Jt8ZqSLKey8pump mc=461376 liq=46786 m5=46808 vol5m<50k;catalyst=unverified
 2026-12-30T12:50:35-0500 RUN ok seen=117 new=4 closed=1 open=30 total=3463 calls={'gecko': 5, 'dex': 5, 'errors': 0, '429': 0} 14.6s
 2026-12-30T12:55:34-0500 RUN ok seen=118 new=0 closed=1 open=29 total=3463 calls={'gecko': 5, 'dex': 5, 'errors': 0, '429': 0} 14.6s
+2026-12-30T13:00:35-0500 SIGNAL B-shadow/B SOCK DrC3PH4es5G8yDqyMeds9VV6x7qnvfZaZVEYSDp6pump mc=95004 liq=21370 m5=198749 regime:B_paused_in_COLD;age_basis=pool
+2026-12-30T13:00:35-0500 RUN ok seen=118 new=1 closed=2 open=28 total=3464 calls={'gecko': 5, 'dex': 5, 'errors': 0, '429': 0} 14.6s
