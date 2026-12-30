@@ -3450,3 +3450,6 @@
 2026-12-30T18:00:59-0500 RUN ok seen=105 new=1 closed=0 open=36 total=3478 calls={'gecko': 7, 'dex': 5, 'errors': 0, '429': 2} 38.7s
 2026-12-30T18:05:35-0500 RUN ok seen=115 new=0 closed=2 open=34 total=3478 calls={'gecko': 5, 'dex': 5, 'errors': 0, '429': 0} 14.7s
 2026-12-30T18:10:35-0500 RUN ok seen=115 new=0 closed=1 open=33 total=3478 calls={'gecko': 5, 'dex': 5, 'errors': 0, '429': 0} 14.6s
+2026-12-30T18:15:35-0500 SIGNAL A-nearmiss/A CRYPTOK EKPUmiyGSqPAJHq3C84b6jP3WAKW9nrJARr9nXETpump mc=62635 liq=15659 m5=52544 liq<30k;catalyst=unverified
+2026-12-30T18:15:35-0500 SIGNAL B-shadow/B CRYPTOK EKPUmiyGSqPAJHq3C84b6jP3WAKW9nrJARr9nXETpump mc=62635 liq=15659 m5=52544 regime:B_paused_in_COLD;age_basis=pool
+2026-12-30T18:15:35-0500 RUN ok seen=116 new=2 closed=0 open=35 total=3480 calls={'gecko': 5, 'dex': 5, 'errors': 0, '429': 0} 14.7s
