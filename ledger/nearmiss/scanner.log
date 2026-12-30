@@ -3446,3 +3446,5 @@
 2026-12-30T17:59:18-0500 SIGNAL R-band/R SOCK DrC3PH4es5G8yDqyMeds9VV6x7qnvfZaZVEYSDp6pump mc=208636 liq=34831 m5=2292 mcap_outside_R_range_300k-5M(below);event_unconfirmed(research must verify novel event+catalyst tree)
 2026-12-30T17:59:18-0500 SIGNAL R-band/R MM 7LpRAe2eSVZeEtJkFJafofWxBL6w5Jt8ZqSLKey8pump mc=298693 liq=39426 m5=1255 mcap_outside_R_range_300k-5M(below);event_unconfirmed(research must verify novel event+catalyst tree)
 2026-12-30T17:59:18-0500 RUN ok seen=114 new=13 closed=6 open=35 total=3477 calls={'gecko': 5, 'dex': 5, 'errors': 0, '429': 0} 14.6s
+2026-12-30T18:00:59-0500 SIGNAL A-nearmiss/A Max 6n4ev4EuFt4E782kJm4kg4D1ENVJmPCzwSA9WiqaGrHh mc=3590524 liq=168339 m5=28590 vol5m<50k;catalyst=unverified
+2026-12-30T18:00:59-0500 RUN ok seen=105 new=1 closed=0 open=36 total=3478 calls={'gecko': 7, 'dex': 5, 'errors': 0, '429': 2} 38.7s
