@@ -3399,3 +3399,4 @@
 2026-12-29T22:05:35-0500 SIGNAL A-nearmiss/A UAI DM3xtyV85y7rHGTu8d5fxe27Tfk2cqBKbiEzoKZDXfun mc=255391 liq=227902 m5=37386 vol5m<50k;catalyst=unverified
 2026-12-29T22:05:35-0500 SIGNAL R-band/R QUANT BVLW7v4iiorazpemtb16q2HyH5QcV7pLFpGACMy5pump mc=293472 liq=40363 m5=2182 mcap_outside_R_range_300k-5M(below);event_unconfirmed(research must verify novel event+catalyst tree)
 2026-12-29T22:05:35-0500 RUN ok seen=113 new=4 closed=0 open=34 total=3441 calls={'gecko': 5, 'dex': 5, 'errors': 0, '429': 0} 14.6s
+2026-12-29T22:10:35-0500 RUN ok seen=116 new=0 closed=1 open=33 total=3441 calls={'gecko': 5, 'dex': 5, 'errors': 0, '429': 0} 14.6s
