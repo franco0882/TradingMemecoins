@@ -3403,3 +3403,4 @@
 2026-12-30T05:19:03-0500 SIGNAL R-band/R QUANT 6VV53EpXvUzynuefsts7K8n7JvDBMMpc9TP1d2Mkw8D3 mc=166407 liq=164611 m5=156426 mcap_outside_R_range_300k-5M(below);event_unconfirmed(research must verify novel event+catalyst tree)
 2026-12-30T05:19:03-0500 SIGNAL R-band/R 2028 DomJ37bn16GivmeJDdapg9CHFt3tfmfesCf61MhMpump mc=138433 liq=29179 m5=2684 mcap_outside_R_range_300k-5M(below);event_unconfirmed(research must verify novel event+catalyst tree)
 2026-12-30T05:19:03-0500 RUN ok seen=120 new=2 closed=14 open=21 total=3443 calls={'gecko': 5, 'dex': 5, 'errors': 0, '429': 0} 14.6s
+2026-12-30T05:20:35-0500 RUN ok seen=116 new=0 closed=1 open=20 total=3443 calls={'gecko': 5, 'dex': 5, 'errors': 0, '429': 0} 14.6s
