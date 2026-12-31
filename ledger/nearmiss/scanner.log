@@ -3500,3 +3500,5 @@
 2026-12-31T14:00:35-0500 SIGNAL FULL-PASS/A FCR 3zTvsVzpZLHBPKDWp5QtBUJvp9RFFai4DLNY7CW3aSaQ mc=66821 liq=110614 m5=597582 none_quant(all A volume/liquidity/price gates pass); catalyst=unverified(<10min X event not checked)
 2026-12-31T14:00:35-0500 SIGNAL B-shadow/B FCR 3zTvsVzpZLHBPKDWp5QtBUJvp9RFFai4DLNY7CW3aSaQ mc=66821 liq=110614 m5=597582 regime:B_paused_in_COLD;age_basis=pool
 2026-12-31T14:00:35-0500 RUN ok seen=104 new=2 closed=0 open=23 total=3512 calls={'gecko': 5, 'dex': 5, 'errors': 0, '429': 0} 14.5s
+2026-12-31T14:05:35-0500 SIGNAL R-band/R 2027 6EXswafTjeCoJ89Fcuu7Zhkq4NFuixWq2rmQibphpump mc=225109 liq=37407 m5=958 mcap_outside_R_range_300k-5M(below);event_unconfirmed(research must verify novel event+catalyst tree)
+2026-12-31T14:05:35-0500 RUN ok seen=102 new=1 closed=1 open=23 total=3513 calls={'gecko': 5, 'dex': 5, 'errors': 0, '429': 0} 14.5s
