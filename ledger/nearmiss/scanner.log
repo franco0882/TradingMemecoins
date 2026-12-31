@@ -3469,3 +3469,5 @@
 2026-12-30T22:36:35-0500 SIGNAL B-shadow/B LUDLOW 2HHPFu729BDt14U8yAaJF84pWgfN6v7j79W4iamMpump mc=149639 liq=27617 m5=29622 regime:B_paused_in_COLD;age_basis=pool
 2026-12-30T22:36:35-0500 SIGNAL B-shadow/B ELON 78T3wpbmneNBLqtjWMTHU5w5S4K5z4Rtky2kqRGfpump mc=57830 liq=15048 m5=16079 regime:B_paused_in_COLD;age_basis=pool
 2026-12-30T22:36:35-0500 RUN ok seen=68 new=4 closed=0 open=28 total=3489 calls={'gecko': 10, 'dex': 5, 'errors': 4, '429': 9} 74.8s
+2026-12-30T22:40:35-0500 SIGNAL R-band/R YUTO Acz33FxfQW3FVQepu2S9rtVQP8i7XDLU8VYUqDRzmHB6 mc=125824 liq=23687 m5=41763 mcap_outside_R_range_300k-5M(below);event_unconfirmed(research must verify novel event+catalyst tree)
+2026-12-30T22:40:35-0500 RUN ok seen=120 new=1 closed=2 open=27 total=3490 calls={'gecko': 5, 'dex': 5, 'errors': 0, '429': 0} 14.7s

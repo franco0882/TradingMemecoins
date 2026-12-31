@@ -17,10 +17,10 @@
    "done_tps": [],
    "stop": 0.0016276885994,
    "peak": 0.001914927764,
-   "low": 0.001854,
+   "low": 0.0017206629775821883,
    "trailing": false,
    "gap": 0,
-   "n": 1,
+   "n": 2,
    "trade_id": "L0227",
    "mint": "kYviW4zcJdkZ4ChbCurxr1aZPKCtSgWwLgqceqjpump",
    "symbol": "AINN",
@@ -32,7 +32,7 @@
  ],
  "next_id": 228,
  "created_et": "2026-11-18T15:40:35-0500",
- "updated_et": "2026-12-30T22:36:35-0500",
+ "updated_et": "2026-12-30T22:40:35-0500",
  "open_count": 0,
  "open_ids": [],
  "bankroll_sol": 0.072679,
@@ -51,7 +51,7 @@
   "reentry_cooldown_h": 6
  },
  "watch_mode": "off",
- "last_run_t": 1798688195.4774551,
+ "last_run_t": 1798688435.4426003,
  "f_realized_pnl_sol": -0.229904,
  "f_bankroll_sol": 0.770096,
  "f_start_bankroll": 1.0,
@@ -69,7 +69,7 @@
   "clone_minlen": 4
  },
  "bandit": {
-  "updated_et": "2026-12-30T22:36:35-0500",
+  "updated_et": "2026-12-30T22:40:35-0500",
   "method": "thompson_gaussian_clean_net_pct",
   "min_share": 0.15,
   "min_cap": 3,
@@ -138,7 +138,7 @@
   "open_ids": [
    "L0227"
   ],
-  "unrealized_pnl_sol": -0.001022,
+  "unrealized_pnl_sol": -0.002174,
   "deployed_sol": 0.016542,
   "closed_total": 93,
   "trades_total": 94,
