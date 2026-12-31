@@ -3472,3 +3472,9 @@
 2026-12-30T22:40:35-0500 SIGNAL R-band/R YUTO Acz33FxfQW3FVQepu2S9rtVQP8i7XDLU8VYUqDRzmHB6 mc=125824 liq=23687 m5=41763 mcap_outside_R_range_300k-5M(below);event_unconfirmed(research must verify novel event+catalyst tree)
 2026-12-30T22:40:35-0500 RUN ok seen=120 new=1 closed=2 open=27 total=3490 calls={'gecko': 5, 'dex': 5, 'errors': 0, '429': 0} 14.7s
 2026-12-30T22:45:35-0500 RUN ok seen=118 new=0 closed=2 open=25 total=3490 calls={'gecko': 5, 'dex': 5, 'errors': 0, '429': 0} 14.6s
+2026-12-31T06:25:33-0500 SIGNAL A-nearmiss/A Katniss 6MSpyx7tvRpF9R65iciRkohnHbDPbLTi4ysnt9eCpump mc=209049 liq=31191 m5=39438 vol5m<50k;catalyst=unverified
+2026-12-31T06:25:33-0500 SIGNAL R-band/R Katniss 6MSpyx7tvRpF9R65iciRkohnHbDPbLTi4ysnt9eCpump mc=209049 liq=31191 m5=39438 mcap_outside_R_range_300k-5M(below);event_unconfirmed(research must verify novel event+catalyst tree)
+2026-12-31T06:25:33-0500 SIGNAL B-shadow/B VIRUS 4uV6MUjrjH6uJkM1kHEWDr5B3d8gfDR9dFtxaK3nEyMQ mc=148361 liq=25102 m5=20749 regime:B_paused_in_COLD;age_basis=pool
+2026-12-31T06:25:33-0500 SIGNAL R-band/R VIRUS 4uV6MUjrjH6uJkM1kHEWDr5B3d8gfDR9dFtxaK3nEyMQ mc=148361 liq=25102 m5=20749 mcap_outside_R_range_300k-5M(below);event_unconfirmed(research must verify novel event+catalyst tree)
+2026-12-31T06:25:33-0500 SIGNAL R-band/R 10M 6cz7V6oZuLoTneSG4o7pBoKPdHU681dmfDoPvGtEpump mc=106684 liq=21564 m5=11630 mcap_outside_R_range_300k-5M(below);event_unconfirmed(research must verify novel event+catalyst tree)
+2026-12-31T06:25:33-0500 RUN ok seen=105 new=5 closed=8 open=22 total=3495 calls={'gecko': 5, 'dex': 5, 'errors': 0, '429': 0} 14.6s
