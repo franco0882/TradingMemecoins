@@ -3453,3 +3453,6 @@
 2026-12-30T18:15:35-0500 SIGNAL A-nearmiss/A CRYPTOK EKPUmiyGSqPAJHq3C84b6jP3WAKW9nrJARr9nXETpump mc=62635 liq=15659 m5=52544 liq<30k;catalyst=unverified
 2026-12-30T18:15:35-0500 SIGNAL B-shadow/B CRYPTOK EKPUmiyGSqPAJHq3C84b6jP3WAKW9nrJARr9nXETpump mc=62635 liq=15659 m5=52544 regime:B_paused_in_COLD;age_basis=pool
 2026-12-30T18:15:35-0500 RUN ok seen=116 new=2 closed=0 open=35 total=3480 calls={'gecko': 5, 'dex': 5, 'errors': 0, '429': 0} 14.7s
+2026-12-30T22:27:53-0500 SIGNAL R-band/R LUDLOW 2HHPFu729BDt14U8yAaJF84pWgfN6v7j79W4iamMpump mc=225180 liq=33699 m5=5794 mcap_outside_R_range_300k-5M(below);event_unconfirmed(research must verify novel event+catalyst tree)
+2026-12-30T22:27:53-0500 SIGNAL R-band/R COPX CzLTZppPdZtTjyq3WGpHLstoc3GLhu7zH5Zg6xUa6Gv5 mc=120471 liq=62343 m5=3550 mcap_outside_R_range_300k-5M(below);event_unconfirmed(research must verify novel event+catalyst tree)
+2026-12-30T22:27:53-0500 RUN ok seen=124 new=2 closed=16 open=21 total=3482 calls={'gecko': 5, 'dex': 5, 'errors': 0, '429': 0} 14.6s
