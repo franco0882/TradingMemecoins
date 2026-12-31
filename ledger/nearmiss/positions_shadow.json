@@ -1,5 +1,5 @@
 {
- "updated_et": "2026-12-30T22:30:35-0500",
+ "updated_et": "2026-12-30T22:36:35-0500",
  "positions": [
   {
    "row_id": "NM1795028435-ERiM8N-R",
@@ -183,7 +183,7 @@
    "tp_done": [],
    "stop_px": 8.489271828261409e-05,
    "peak": 0.00016894071391026065,
-   "low": 0.0001115,
+   "low": 0.0001074,
    "trailing": false,
    "reached_10": true
   },
@@ -198,7 +198,7 @@
     0
    ],
    "stop_px": 0.0006233078245514911,
-   "peak": 0.0009581456611664686,
+   "peak": 0.0009882,
    "low": 0.0006233078245514911,
    "trailing": false,
    "reached_10": true
@@ -227,7 +227,7 @@
    "tp_done": [],
    "stop_px": 0.00010035460531779756,
    "peak": 0.00016894071391026065,
-   "low": 0.0001115,
+   "low": 0.0001074,
    "trailing": false,
    "reached_10": false
   },
@@ -240,7 +240,7 @@
    "realized": 0.0,
    "tp_done": [],
    "stop_px": 7.035739454215554e-05,
-   "peak": 0.00016226107781458604,
+   "peak": 0.0001624,
    "low": 0.00011726232423692591,
    "trailing": false,
    "reached_10": true
@@ -257,7 +257,7 @@
    ],
    "stop_px": 8.130383673648433e-05,
    "peak": 0.00022062315967765085,
-   "low": 0.00011294572523934405,
+   "low": 0.0001071,
    "trailing": false,
    "reached_10": true
   },
@@ -285,7 +285,7 @@
    "tp_done": [],
    "stop_px": 0.00013584387509483112,
    "peak": 0.00023379484018324278,
-   "low": 0.00022640645849138523,
+   "low": 0.0001498,
    "trailing": false,
    "reached_10": false
   },
@@ -299,7 +299,7 @@
    "tp_done": [],
    "stop_px": 38.766427106999394,
    "peak": 64.96744323898488,
-   "low": 64.61071184499899,
+   "low": 64.36,
    "trailing": false,
    "reached_10": false
   },
@@ -313,7 +313,7 @@
    "tp_done": [],
    "stop_px": 4.847379258194783e-05,
    "peak": 6.0592240727434784e-05,
-   "low": 6.0592240727434784e-05,
+   "low": 5.475e-05,
    "trailing": false,
    "reached_10": false
   },
@@ -327,7 +327,7 @@
    "tp_done": [],
    "stop_px": 4.2414568509204344e-05,
    "peak": 6.0592240727434784e-05,
-   "low": 6.0592240727434784e-05,
+   "low": 5.475e-05,
    "trailing": false,
    "reached_10": false
   },
@@ -341,7 +341,63 @@
    "tp_done": [],
    "stop_px": 0.0015319422114507828,
    "peak": 0.0019149277643134783,
-   "low": 0.0019149277643134783,
+   "low": 0.001854,
+   "trailing": false,
+   "reached_10": false
+  },
+  {
+   "row_id": "NM1798688195-8Q2GxR-R",
+   "lane": "R",
+   "entry": 0.0002608,
+   "t0": 1798688195.4774551,
+   "rem": 1.0,
+   "realized": 0.0,
+   "tp_done": [],
+   "stop_px": 0.00015648,
+   "peak": 0.0002608,
+   "low": 0.0002608,
+   "trailing": false,
+   "reached_10": false
+  },
+  {
+   "row_id": "NM1798688195-2HHPFu-A",
+   "lane": "A",
+   "entry": 0.0001498,
+   "t0": 1798688195.4774551,
+   "rem": 1.0,
+   "realized": 0.0,
+   "tp_done": [],
+   "stop_px": 0.00011984000000000002,
+   "peak": 0.0001498,
+   "low": 0.0001498,
+   "trailing": false,
+   "reached_10": false
+  },
+  {
+   "row_id": "NM1798688195-2HHPFu-B",
+   "lane": "B",
+   "entry": 0.0001498,
+   "t0": 1798688195.4774551,
+   "rem": 1.0,
+   "realized": 0.0,
+   "tp_done": [],
+   "stop_px": 0.00010486,
+   "peak": 0.0001498,
+   "low": 0.0001498,
+   "trailing": false,
+   "reached_10": false
+  },
+  {
+   "row_id": "NM1798688195-78T3wp-B",
+   "lane": "B",
+   "entry": 5.789e-05,
+   "t0": 1798688195.4774551,
+   "rem": 1.0,
+   "realized": 0.0,
+   "tp_done": [],
+   "stop_px": 4.0523e-05,
+   "peak": 5.789e-05,
+   "low": 5.789e-05,
    "trailing": false,
    "reached_10": false
   }

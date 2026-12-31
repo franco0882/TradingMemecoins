@@ -3460,3 +3460,12 @@
 2026-12-30T22:30:35-0500 SIGNAL B-shadow/B YUTO HSVdrcf4nsUuGKgP1Bds7dwtqQSU2UBwru3yi674pump mc=60772 liq=15346 m5=49681 regime:B_paused_in_COLD;age_basis=pool
 2026-12-30T22:30:35-0500 SIGNAL A-nearmiss/A AINN kYviW4zcJdkZ4ChbCurxr1aZPKCtSgWwLgqceqjpump mc=1850042 liq=110240 m5=28889 vol5m<50k;catalyst=unverified
 2026-12-30T22:30:35-0500 RUN ok seen=120 new=3 closed=0 open=24 total=3485 calls={'gecko': 5, 'dex': 5, 'errors': 0, '429': 0} 14.6s
+2026-12-30T22:35:32-0500 WARN http 429 https://api.geckoterminal.com/api/v2/networks/solana/trending_pools?duration=1h&page=1
+2026-12-30T22:35:47-0500 WARN http 429 https://api.geckoterminal.com/api/v2/networks/solana/trending_pools?duration=1h&page=2
+2026-12-30T22:36:01-0500 WARN http 429 https://api.geckoterminal.com/api/v2/networks/solana/trending_pools?duration=1h&page=3
+2026-12-30T22:36:30-0500 WARN http 429 https://api.geckoterminal.com/api/v2/networks/solana/pools?page=2&sort=h24_volume_usd_desc
+2026-12-30T22:36:35-0500 SIGNAL R-band/R PEPE2027 8Q2GxR8EqCRBtXQydsHYpZ41UpseasHX4tMX5XBppump mc=260784 liq=33333 m5=93775 mcap_outside_R_range_300k-5M(below);event_unconfirmed(research must verify novel event+catalyst tree)
+2026-12-30T22:36:35-0500 SIGNAL A-nearmiss/A LUDLOW 2HHPFu729BDt14U8yAaJF84pWgfN6v7j79W4iamMpump mc=149639 liq=27617 m5=29622 vol5m<50k;liq<30k;catalyst=unverified
+2026-12-30T22:36:35-0500 SIGNAL B-shadow/B LUDLOW 2HHPFu729BDt14U8yAaJF84pWgfN6v7j79W4iamMpump mc=149639 liq=27617 m5=29622 regime:B_paused_in_COLD;age_basis=pool
+2026-12-30T22:36:35-0500 SIGNAL B-shadow/B ELON 78T3wpbmneNBLqtjWMTHU5w5S4K5z4Rtky2kqRGfpump mc=57830 liq=15048 m5=16079 regime:B_paused_in_COLD;age_basis=pool
+2026-12-30T22:36:35-0500 RUN ok seen=68 new=4 closed=0 open=28 total=3489 calls={'gecko': 10, 'dex': 5, 'errors': 4, '429': 9} 74.8s
