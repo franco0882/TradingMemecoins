@@ -3504,3 +3504,7 @@
 2026-12-31T14:05:35-0500 RUN ok seen=102 new=1 closed=1 open=23 total=3513 calls={'gecko': 5, 'dex': 5, 'errors': 0, '429': 0} 14.5s
 2026-12-31T14:10:35-0500 SIGNAL R-band/R 10M 7UxbedeQJMkdLNh7ZRcfikVFYG56b1kMxZ7ggoaDpump mc=198068 liq=30825 m5=269798 mcap_outside_R_range_300k-5M(below);event_unconfirmed(research must verify novel event+catalyst tree)
 2026-12-31T14:10:35-0500 RUN ok seen=102 new=1 closed=0 open=24 total=3514 calls={'gecko': 5, 'dex': 5, 'errors': 0, '429': 0} 14.5s
+2026-12-31T18:59:09-0500 SIGNAL R-band/R Katniss 5AMnPn7AR9WbK7rqikLh9cYb6YDCDtBRZKWYVwMPQKWJ mc=149388 liq=128444 m5=199588 mcap_outside_R_range_300k-5M(below);event_unconfirmed(research must verify novel event+catalyst tree)
+2026-12-31T18:59:09-0500 SIGNAL R-band/R 20267 H3GCCB2XyjsHAYELxtoYuJEqxXqDQvXUEDtwdFT3pump mc=147061 liq=30426 m5=2183 mcap_outside_R_range_300k-5M(below);event_unconfirmed(research must verify novel event+catalyst tree)
+2026-12-31T18:59:09-0500 SIGNAL R-band/R ENDLESS Bbt59EziCAZXNR5KPEiFssk7BGdrf29esHftZTDRVhXZ mc=120619 liq=27821 m5=0 mcap_outside_R_range_300k-5M(below);event_unconfirmed(research must verify novel event+catalyst tree)
+2026-12-31T18:59:09-0500 RUN ok seen=115 new=3 closed=7 open=20 total=3517 calls={'gecko': 5, 'dex': 5, 'errors': 0, '429': 0} 14.6s
