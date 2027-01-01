@@ -3564,3 +3564,11 @@
 2027-01-01T09:15:35-0500 SIGNAL B-shadow/B RUSH 7gdpFkBm5P1e4mDFCJRYkNtsUCo1u1dN9e6MH1pGpJ5r mc=43329 liq=42805 m5=14300 regime:B_paused_in_COLD;age_basis=pool
 2027-01-01T09:15:35-0500 SIGNAL B-shadow/B KILL 3RygPfq7DPmJCJZQtVcKKvzCaFjKw7Xi7sMuR39zpump mc=61142 liq=15240 m5=12569 regime:B_paused_in_COLD;age_basis=pool
 2027-01-01T09:15:35-0500 RUN ok seen=110 new=3 closed=3 open=28 total=3560 calls={'gecko': 5, 'dex': 5, 'errors': 0, '429': 0} 14.6s
+2027-01-01T16:10:03-0500 SIGNAL R-band/R VINE 6AJcP7wuLwmRYLBNbi825wgguaPsWzPBEHcHndpRpump mc=8745330 liq=1324450 m5=38927 mcap_outside_R_range_300k-5M(above);event_unconfirmed(research must verify novel event+catalyst tree)
+2027-01-01T16:10:03-0500 SIGNAL A-nearmiss/A LM H85jjTT6ixYy6vNB4N53Zz4tgdhvqgNLqoMk7zeMpump mc=289451 liq=38411 m5=38308 vol5m<50k;catalyst=unverified
+2027-01-01T16:10:03-0500 SIGNAL R-band/R LM H85jjTT6ixYy6vNB4N53Zz4tgdhvqgNLqoMk7zeMpump mc=289451 liq=38411 m5=38308 mcap_outside_R_range_300k-5M(below);event_unconfirmed(research must verify novel event+catalyst tree)
+2027-01-01T16:10:03-0500 SIGNAL B-shadow/B LP CVUkpv5MBQgopPutZGcujM9TbjV17Ae5teU2x4Aypump mc=132550 liq=22941 m5=18414 regime:B_paused_in_COLD;age_basis=pool
+2027-01-01T16:10:03-0500 SIGNAL R-band/R LP CVUkpv5MBQgopPutZGcujM9TbjV17Ae5teU2x4Aypump mc=132550 liq=22941 m5=18414 mcap_outside_R_range_300k-5M(below);event_unconfirmed(research must verify novel event+catalyst tree)
+2027-01-01T16:10:03-0500 SIGNAL R-band/R SII BoXy6RYTMj7zhStCMFDECJqpV3oqbH3wzACCo7Uzpump mc=130621 liq=22553 m5=9409 mcap_outside_R_range_300k-5M(below);event_unconfirmed(research must verify novel event+catalyst tree)
+2027-01-01T16:10:03-0500 SIGNAL R-band/R MARGARET 2QdssqtHorHBGmAwa65TjJ6k8K5ub6omZAYNnfdWpump mc=104665 liq=23250 m5=1715 mcap_outside_R_range_300k-5M(below);event_unconfirmed(research must verify novel event+catalyst tree)
+2027-01-01T16:10:04-0500 RUN ok seen=130 new=7 closed=12 open=23 total=3567 calls={'gecko': 5, 'dex': 5, 'errors': 0, '429': 0} 15.0s
