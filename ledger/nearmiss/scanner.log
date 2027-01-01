@@ -3519,3 +3519,8 @@
 2026-12-31T19:05:35-0500 RUN ok seen=110 new=4 closed=1 open=26 total=3524 calls={'gecko': 5, 'dex': 5, 'errors': 0, '429': 0} 14.6s
 2026-12-31T19:10:35-0500 SIGNAL A-nearmiss/A 2027 8LfGm2V7n27JRxdNuJsWoWJxHCwtDGZUxU3SU1wpump mc=559030 liq=70720 m5=28592 vol5m<50k;catalyst=unverified
 2026-12-31T19:10:35-0500 RUN ok seen=112 new=1 closed=0 open=27 total=3525 calls={'gecko': 5, 'dex': 5, 'errors': 0, '429': 0} 14.6s
+2026-12-31T19:15:35-0500 SIGNAL FULL-PASS/A RUNED SDgA4bVkJkR5vfx5N3RMf5UsNRBRW75vgZ2Nnjyu9Gj mc=59166 liq=103842 m5=274478 none_quant(all A volume/liquidity/price gates pass); catalyst=unverified(<10min X event not checked)
+2026-12-31T19:15:35-0500 SIGNAL B-shadow/B RUNED SDgA4bVkJkR5vfx5N3RMf5UsNRBRW75vgZ2Nnjyu9Gj mc=59166 liq=103842 m5=274478 regime:B_paused_in_COLD;age_basis=pool
+2026-12-31T19:15:35-0500 SIGNAL A-nearmiss/A JAHMYR A1TL2WTUNCwUkZk6P3BuC34pMojByYxTGtJzgp9Vhx8r mc=313237 liq=29634 m5=143728 liq<30k;catalyst=unverified
+2026-12-31T19:15:35-0500 SIGNAL B-shadow/B XENO H8G6Xx57nUK1TJeGD85HJC9fzfZkaL35bAuzYPKXNTy9 mc=26985 liq=36446 m5=10926 regime:B_paused_in_COLD;age_basis=pool
+2026-12-31T19:15:35-0500 RUN ok seen=112 new=4 closed=0 open=31 total=3529 calls={'gecko': 5, 'dex': 5, 'errors': 0, '429': 0} 14.6s
