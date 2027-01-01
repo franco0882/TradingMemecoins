@@ -3537,3 +3537,8 @@
 2027-01-01T00:40:35-0500 RUN ok seen=109 new=4 closed=0 open=25 total=3538 calls={'gecko': 5, 'dex': 5, 'errors': 0, '429': 0} 14.7s
 2027-01-01T00:45:34-0500 SIGNAL R-band/R Mogwarts 8WUHbm6582LAGJzXFwePBbBtVTDbj5G1XE4XY3Bopump mc=105253 liq=21089 m5=8339 mcap_outside_R_range_300k-5M(below);event_unconfirmed(research must verify novel event+catalyst tree)
 2027-01-01T00:45:34-0500 RUN ok seen=106 new=1 closed=0 open=26 total=3539 calls={'gecko': 5, 'dex': 5, 'errors': 0, '429': 0} 14.6s
+2027-01-01T00:50:35-0500 SIGNAL FULL-PASS/A QUANT EbPduxQhFfsmNDJcay3AZqxEUycR3hmNsmRAED279oku mc=242561 liq=157842 m5=270584 none_quant(all A volume/liquidity/price gates pass); catalyst=unverified(<10min X event not checked)
+2027-01-01T00:50:35-0500 SIGNAL B-shadow/B 2027NYC DVJVguZZDNb53Q9YT5irLHpqpbfpYLMd5J7b3LAW9hPK mc=40497 liq=43114 m5=17351 regime:B_paused_in_COLD;age_basis=pool
+2027-01-01T00:50:35-0500 SIGNAL B-shadow/B AINN GnVgGCYHUDPcySRGapHDzxer6B7wzJgrtBKyf7SYdcVs mc=42680 liq=41858 m5=13840 regime:B_paused_in_COLD;age_basis=pool
+2027-01-01T00:50:35-0500 SIGNAL B-shadow/B AGENT4 Gc96hfThh1WcsfHRQgkw9YkNaH8KvUuRbQTqowQSMpby mc=21904 liq=22972 m5=13533 regime:B_paused_in_COLD;age_basis=pool
+2027-01-01T00:50:35-0500 RUN ok seen=108 new=4 closed=2 open=28 total=3543 calls={'gecko': 5, 'dex': 5, 'errors': 0, '429': 0} 14.6s
