@@ -3542,3 +3542,12 @@
 2027-01-01T00:50:35-0500 SIGNAL B-shadow/B AINN GnVgGCYHUDPcySRGapHDzxer6B7wzJgrtBKyf7SYdcVs mc=42680 liq=41858 m5=13840 regime:B_paused_in_COLD;age_basis=pool
 2027-01-01T00:50:35-0500 SIGNAL B-shadow/B AGENT4 Gc96hfThh1WcsfHRQgkw9YkNaH8KvUuRbQTqowQSMpby mc=21904 liq=22972 m5=13533 regime:B_paused_in_COLD;age_basis=pool
 2027-01-01T00:50:35-0500 RUN ok seen=108 new=4 closed=2 open=28 total=3543 calls={'gecko': 5, 'dex': 5, 'errors': 0, '429': 0} 14.6s
+2027-01-01T08:56:41-0500 SIGNAL FULL-PASS/A DIABLO A6oPdSiPfooesLHUaf6q5dc6Zssri7nFoGhNrYL2pump mc=176773 liq=37815 m5=78768 none_quant(all A volume/liquidity/price gates pass); catalyst=unverified(<10min X event not checked)
+2027-01-01T08:56:41-0500 SIGNAL FULL-PASS/A SIR 9D1vMKCHxfQBju7bqTCMuYQTetGdkRZT4NZ3buHUpump mc=1517981 liq=92338 m5=60278 none_quant(all A volume/liquidity/price gates pass); catalyst=unverified(<10min X event not checked)
+2027-01-01T08:56:41-0500 SIGNAL R-band/R DIABLO A6oPdSiPfooesLHUaf6q5dc6Zssri7nFoGhNrYL2pump mc=176773 liq=37815 m5=78768 mcap_outside_R_range_300k-5M(below);event_unconfirmed(research must verify novel event+catalyst tree)
+2027-01-01T08:56:41-0500 SIGNAL A-nearmiss/A MARGARET 2QdssqtHorHBGmAwa65TjJ6k8K5ub6omZAYNnfdWpump mc=147438 liq=26903 m5=28854 vol5m<50k;liq<30k;catalyst=unverified
+2027-01-01T08:56:41-0500 SIGNAL R-band/R MARGARET 2QdssqtHorHBGmAwa65TjJ6k8K5ub6omZAYNnfdWpump mc=147438 liq=26903 m5=28854 mcap_outside_R_range_300k-5M(below);event_unconfirmed(research must verify novel event+catalyst tree)
+2027-01-01T08:56:41-0500 SIGNAL R-band/R Mango 3ZwcgPZqRaW9pph3DFDU2U4qbZhqNdPwnFDRFNPHSchU mc=124019 liq=190509 m5=27464 mcap_outside_R_range_300k-5M(below);event_unconfirmed(research must verify novel event+catalyst tree)
+2027-01-01T08:56:41-0500 SIGNAL R-band/R Opium AfAVzwz1m1wieeXu3w74AzqQvgisWN5WBPEkNTCtpump mc=132436 liq=25425 m5=20774 mcap_outside_R_range_300k-5M(below);event_unconfirmed(research must verify novel event+catalyst tree)
+2027-01-01T08:56:41-0500 SIGNAL B-shadow/B 2027 GCCmKBVxZNp1jXwkWxfgkMDJfmC7zGjvJ2UZKqX64bHE mc=54878 liq=52020 m5=17436 regime:B_paused_in_COLD;age_basis=pool
+2027-01-01T08:56:41-0500 RUN ok seen=113 new=8 closed=13 open=23 total=3551 calls={'gecko': 5, 'dex': 5, 'errors': 0, '429': 0} 14.6s
