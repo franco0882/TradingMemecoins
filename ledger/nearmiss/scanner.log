@@ -3580,3 +3580,8 @@
 2027-01-01T16:20:35-0500 SIGNAL R-band/R Hemmy 6gwYEDLbwyFVTdvAzqARSfaqrXxyaxitcYsAUB75pump mc=250381 liq=33815 m5=64502 mcap_outside_R_range_300k-5M(below);event_unconfirmed(research must verify novel event+catalyst tree)
 2027-01-01T16:20:35-0500 SIGNAL A-nearmiss/A FRONTIER 58QyXQ1UDgHh64EiTsCeevVM9cLPqBDNf3qZE6EdfUhZ mc=414355 liq=67319 m5=29147 vol5m<50k;catalyst=unverified
 2027-01-01T16:20:35-0500 RUN ok seen=126 new=4 closed=0 open=29 total=3573 calls={'gecko': 5, 'dex': 5, 'errors': 0, '429': 0} 14.6s
+2027-01-01T16:25:35-0500 SIGNAL B-shadow/B DECU t2HCnBCZTCYXix9AtjTMBNALoi9TuhJRLnhQeWDpump mc=99137 liq=20963 m5=199294 regime:B_paused_in_COLD;age_basis=pool
+2027-01-01T16:25:35-0500 SIGNAL A-nearmiss/A VINE 6AJcP7wuLwmRYLBNbi825wgguaPsWzPBEHcHndpRpump mc=8111442 liq=1272986 m5=39433 vol5m<50k;catalyst=unverified
+2027-01-01T16:25:35-0500 SIGNAL A-nearmiss/A AINN kYviW4zcJdkZ4ChbCurxr1aZPKCtSgWwLgqceqjpump mc=739519 liq=74003 m5=26116 vol5m<50k;catalyst=unverified
+2027-01-01T16:25:35-0500 SIGNAL R-band/R Opium AfAVzwz1m1wieeXu3w74AzqQvgisWN5WBPEkNTCtpump mc=102570 liq=23291 m5=5026 mcap_outside_R_range_300k-5M(below);event_unconfirmed(research must verify novel event+catalyst tree)
+2027-01-01T16:25:35-0500 RUN ok seen=127 new=4 closed=1 open=32 total=3577 calls={'gecko': 5, 'dex': 5, 'errors': 0, '429': 0} 14.6s
