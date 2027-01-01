@@ -3558,3 +3558,5 @@
 2027-01-01T09:05:35-0500 SIGNAL R-band/R AINN XqkgR3oLibFE3zS5CTw7CCkpZwW3UPDusuEkgHS7pfm mc=276978 liq=166515 m5=253111 mcap_outside_R_range_300k-5M(below);event_unconfirmed(research must verify novel event+catalyst tree)
 2027-01-01T09:05:35-0500 SIGNAL R-band/R FCR pUe7Uiqu4AuUL22nq1GQTouKAaMvPMEibNz9SqKUxxW mc=6759723 liq=117391 m5=0 mcap_outside_R_range_300k-5M(above);event_unconfirmed(research must verify novel event+catalyst tree)
 2027-01-01T09:05:35-0500 RUN ok seen=109 new=2 closed=0 open=28 total=3556 calls={'gecko': 5, 'dex': 5, 'errors': 0, '429': 0} 14.6s
+2027-01-01T09:10:35-0500 SIGNAL R-band/R Skip 2gHvWLhfxCvGktUMjnsUWWP6NLZEVNJ9RZ58fGqtmfyF mc=191324 liq=33793 m5=20859 mcap_outside_R_range_300k-5M(below);event_unconfirmed(research must verify novel event+catalyst tree)
+2027-01-01T09:10:35-0500 RUN ok seen=111 new=1 closed=1 open=28 total=3557 calls={'gecko': 5, 'dex': 5, 'errors': 0, '429': 0} 14.6s
