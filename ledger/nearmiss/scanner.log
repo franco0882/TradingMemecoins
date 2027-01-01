@@ -3551,3 +3551,7 @@
 2027-01-01T08:56:41-0500 SIGNAL R-band/R Opium AfAVzwz1m1wieeXu3w74AzqQvgisWN5WBPEkNTCtpump mc=132436 liq=25425 m5=20774 mcap_outside_R_range_300k-5M(below);event_unconfirmed(research must verify novel event+catalyst tree)
 2027-01-01T08:56:41-0500 SIGNAL B-shadow/B 2027 GCCmKBVxZNp1jXwkWxfgkMDJfmC7zGjvJ2UZKqX64bHE mc=54878 liq=52020 m5=17436 regime:B_paused_in_COLD;age_basis=pool
 2027-01-01T08:56:41-0500 RUN ok seen=113 new=8 closed=13 open=23 total=3551 calls={'gecko': 5, 'dex': 5, 'errors': 0, '429': 0} 14.6s
+2027-01-01T09:00:35-0500 SIGNAL FULL-PASS/A Mango 3ZwcgPZqRaW9pph3DFDU2U4qbZhqNdPwnFDRFNPHSchU mc=125600 liq=143041 m5=218838 none_quant(all A volume/liquidity/price gates pass); catalyst=unverified(<10min X event not checked)
+2027-01-01T09:00:35-0500 SIGNAL R-band/R DIABLO 5EtmCnB48Zy2AhPDVQJHgQPsvLshJGQSY6jheeBSnSD mc=106312 liq=89114 m5=137954 mcap_outside_R_range_300k-5M(below);event_unconfirmed(research must verify novel event+catalyst tree)
+2027-01-01T09:00:35-0500 SIGNAL A-nearmiss/A Opium AfAVzwz1m1wieeXu3w74AzqQvgisWN5WBPEkNTCtpump mc=167907 liq=28679 m5=30985 vol5m<50k;liq<30k;catalyst=unverified
+2027-01-01T09:00:35-0500 RUN ok seen=108 new=3 closed=0 open=26 total=3554 calls={'gecko': 5, 'dex': 5, 'errors': 0, '429': 0} 14.8s
