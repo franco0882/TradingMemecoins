@@ -3594,3 +3594,6 @@
 2027-01-01T21:00:35-0500 SIGNAL A-nearmiss/A WAR Bh48nmLMaSCZGGhDZbRchUyweTdSvm3iUWkTvHM9pump mc=173316 liq=29869 m5=41949 vol5m<50k;liq<30k;catalyst=unverified
 2027-01-01T21:00:35-0500 SIGNAL B-shadow/B FFD Ezg5RYGFCTYryrwd4nmKngLjQcyvGFbgccSVLFUypump mc=61512 liq=15520 m5=13830 regime:B_paused_in_COLD;age_basis=pool
 2027-01-01T21:00:35-0500 RUN ok seen=119 new=4 closed=0 open=26 total=3584 calls={'gecko': 5, 'dex': 5, 'errors': 0, '429': 0} 14.7s
+2027-01-01T21:05:35-0500 SIGNAL B-shadow/B Peace Avuer89eMypS9juvoG5cNq9WkxsSTcSB9XmqbFWbpump mc=102064 liq=20612 m5=101023 regime:B_paused_in_COLD;age_basis=pool
+2027-01-01T21:05:35-0500 SIGNAL R-band/R Peace Avuer89eMypS9juvoG5cNq9WkxsSTcSB9XmqbFWbpump mc=102064 liq=20612 m5=101023 mcap_outside_R_range_300k-5M(below);event_unconfirmed(research must verify novel event+catalyst tree)
+2027-01-01T21:05:35-0500 RUN ok seen=117 new=2 closed=1 open=27 total=3586 calls={'gecko': 5, 'dex': 5, 'errors': 0, '429': 0} 14.6s
