@@ -3604,3 +3604,6 @@
 2027-01-01T21:10:35-0500 SIGNAL A-nearmiss/A SOLC 9Dhqtqn6CbMobNBcEZVDD6MUNJjsxdx4RNrtKWAUSoLC mc=1207295 liq=107121 m5=31260 vol5m<50k;catalyst=unverified
 2027-01-01T21:10:35-0500 RUN ok seen=118 new=5 closed=3 open=29 total=3591 calls={'gecko': 5, 'dex': 5, 'errors': 0, '429': 0} 14.6s
 2027-01-01T21:15:35-0500 RUN ok seen=119 new=0 closed=0 open=29 total=3591 calls={'gecko': 5, 'dex': 5, 'errors': 0, '429': 0} 14.6s
+2027-01-02T03:48:20-0500 SIGNAL R-band/R faucet Agne7J18exq23mUenNYEEZkHQgYSuRheMa3npQ32Bkd3 mc=102940 liq=45505 m5=3541 mcap_outside_R_range_300k-5M(below);event_unconfirmed(research must verify novel event+catalyst tree)
+2027-01-02T03:48:20-0500 SIGNAL R-band/R Willow 8WnK5psDf7sXY1fCWB6LyLH5pkZfGfTqw2ChkpMbpump mc=265371 liq=35329 m5=545 mcap_outside_R_range_300k-5M(below);event_unconfirmed(research must verify novel event+catalyst tree)
+2027-01-02T03:48:20-0500 RUN ok seen=115 new=2 closed=13 open=18 total=3593 calls={'gecko': 5, 'dex': 5, 'errors': 0, '429': 0} 14.6s
