@@ -3627,3 +3627,4 @@
 2027-01-02T10:55:33-0500 RUN ok seen=113 new=1 closed=0 open=25 total=3605 calls={'gecko': 5, 'dex': 4, 'errors': 0, '429': 0} 13.4s
 2027-01-02T11:00:35-0500 SIGNAL FULL-PASS/A LiveWar WPfpNadfcFbnuJqCWUakmNRMcTyXtw8o1q3o7XVJ9Eo mc=226705 liq=157555 m5=245000 none_quant(all A volume/liquidity/price gates pass); catalyst=unverified(<10min X event not checked)
 2027-01-02T11:00:35-0500 RUN ok seen=115 new=1 closed=0 open=26 total=3606 calls={'gecko': 5, 'dex': 5, 'errors': 0, '429': 0} 14.6s
+2027-01-02T11:05:34-0500 RUN ok seen=111 new=0 closed=1 open=25 total=3606 calls={'gecko': 5, 'dex': 4, 'errors': 0, '429': 0} 13.4s
