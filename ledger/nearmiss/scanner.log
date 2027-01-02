@@ -3623,3 +3623,5 @@
 2027-01-02T10:53:48-0500 SIGNAL R-band/R Greg 29n419Snr2pFg9s8wUqb9xAL4tnwF5Axr6qjjWLBpump mc=189327 liq=30795 m5=2319 mcap_outside_R_range_300k-5M(below);event_unconfirmed(research must verify novel event+catalyst tree)
 2027-01-02T10:53:48-0500 SIGNAL R-band/R GROKBOY 3uNM6kPk8QKut216se7wpJJ5gVhjycuJtgE5gCjjpump mc=119081 liq=24252 m5=1383 mcap_outside_R_range_300k-5M(below);event_unconfirmed(research must verify novel event+catalyst tree)
 2027-01-02T10:53:48-0500 RUN ok seen=115 new=8 closed=5 open=24 total=3604 calls={'gecko': 5, 'dex': 4, 'errors': 0, '429': 0} 13.4s
+2027-01-02T10:55:33-0500 SIGNAL R-band/R CREATE 8sxXWBdybdDgbT34Pea2Rj2L6vtvJUPkNEdgdNZopump mc=280896 liq=50186 m5=4865 mcap_outside_R_range_300k-5M(below);event_unconfirmed(research must verify novel event+catalyst tree)
+2027-01-02T10:55:33-0500 RUN ok seen=113 new=1 closed=0 open=25 total=3605 calls={'gecko': 5, 'dex': 4, 'errors': 0, '429': 0} 13.4s
